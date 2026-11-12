@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-11T05:18:06Z",
+ "checked": "2026-11-12T14:24:39Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -2304,6 +2304,48 @@
      ]
     }
    ]
+  },
+  "haskala-net": {
+   "title": "haskala.net – Haskala in Biographies",
+   "stable": "2026-11-12",
+   "replaces": [],
+   "replaced_by": [],
+   "withdrawn": null,
+   "catalogues": [],
+   "versions": [
+    {
+     "version": "2026-11-12",
+     "issued": "2026-11-12",
+     "status": "stable",
+     "files": [
+      {
+       "path": "haskala-net-gnd-2019.ttl.gz",
+       "bytes": 632,
+       "sha256": "4adc224fe2a7cb9f7342016b4a1f475b64ef27dc2cd9204cb255028f4948b863",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "haskala-net.ttl.gz",
+       "bytes": 110714,
+       "sha256": "faa46080db126bfd6c7172408dade11e37867832887c4e3a0be7a94a0940e2ee",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "haskala-net-meta.ttl.gz",
+       "bytes": 2968,
+       "sha256": "a6963f6d0677db1c59e2a43cf14f5bd12f55cbc1735e71d4759860d7d01c5054",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    }
+   ],
+   "unlisted": true
   },
   "hhkeydocs": {
    "title": "Hamburger Schlüsseldokumente zur deutsch-jüdischen Geschichte",
