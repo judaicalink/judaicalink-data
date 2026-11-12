@@ -8,6 +8,7 @@ example = "http://data.judaicalink.org/data/haskala-net/person/beer"
 namespaces = ["haskala-net", "haskala"]
 stable = "2026-11-12"
 kind = "records"
+unlisted = "It will be published once the University of Potsdam, which runs haskala.net, has seen it."
 method = ["scraped", "rule-based", "curated"]
 
 [identity]   # the properties that state identity, and towards which sources (decision 0032)
@@ -74,3 +75,106 @@ copied.
 
 The 32 persons of haskala.net were part of the dataset `haskala` until its version 2026-10-12 (from a list of 2019);
 their IRIs are replaced by the persons of this dataset, and their GND links carried over.
+
+### How the data looks
+
+Examples from version 2026-11-12, in Turtle (`jl:` is <http://data.judaicalink.org/ontology/>; `skos:`, `foaf:`,
+`dcterms:`, `schema:`, `rdfs:` and `owl:` as usual). Long lists and texts are cut short here, marked `…`.
+
+A **person**, with the facts as the header line of the page gives them, the beginning of the biography, the picture
+on the site (linked, not copied) and every page that describes the person, at Potsdam and in the Internet Archive:
+
+```turtle
+<http://data.judaicalink.org/data/haskala-net/person/beer>
+    a foaf:Person ;
+    skos:prefLabel "Peter Beer" ;
+    skos:altLabel "פטר באר" ;
+    jl:birthDate "1764" ;
+    jl:birthLocation "Neu-Bydžov" ;
+    jl:deathDate "1838" ;
+    jl:deathLocation "Prag" ;
+    jl:occupation "Gelehrter" , "Lehrer" , "Schriftsteller" ;
+    jl:hasAbstract "Mit 13 Jahren ging Beer nach Prag und von da nach Preßburg; an beiden Orten studierte er den Talmud. Dann aber wich er von den traditionellen Wegen ab und ging nach Wien, wo sich u. a. Sonnenfels seiner annahm und ihn stark beeinflusste. … befasst. […]"@de ;   # up to 900 characters
+    foaf:depiction <https://www.uni-potsdam.de/fileadmin/projects/haskala/migrated_contents/Beer_-_Bildqueer.jpg> ;
+    jl:describedAt <https://www.uni-potsdam.de/de/haskala/haskala-in-biographien/beer> ,
+                   <https://web.archive.org/web/20180515000321/http://www.haskala.net/autoren/beer01.html> ,
+                   <https://web.archive.org/web/20090629032318/http://www.haskala.net/autoren/beer01/biographie.html> ;   # …
+    jl:hasPublication <http://data.judaicalink.org/data/haskala-net/work/beer/9> ;   # … (23 works)
+    owl:sameAs <https://d-nb.info/gnd/117582085> .   # from the list of 2019 (file haskala-net-gnd-2019.ttl.gz)
+
+<https://www.uni-potsdam.de/fileadmin/projects/haskala/migrated_contents/Beer_-_Bildqueer.jpg>
+    dcterms:description "Peter Beer, Kupferstich, um 1900" ;
+    dcterms:source "Foto: The Jewish National and University Library, Jerusalem" .
+```
+
+A **work** of the bibliography, as the entry reads, under the heading of its part of the bibliography, with the
+pages that list it (here the current one, and the bibliography as archived in 2007 and 2009):
+
+```turtle
+<http://data.judaicalink.org/data/haskala-net/work/beer/9>
+    a schema:CreativeWork ;
+    skos:prefLabel "דת ישראל, oder, Das Judenthum, das ist: Versuch einer Darstellung aller wesentlichen Glaubens- Sitten- und Ceremoniallehren heutiger Juden …" ;
+    dcterms:bibliographicCitation "דת ישראל, oder, Das Judenthum, das ist: Versuch einer Darstellung aller wesentlichen Glaubens- Sitten- und Ceremoniallehren heutiger Juden …" ;
+    dcterms:type "Bücher" ;
+    jl:describedAt <https://www.uni-potsdam.de/de/haskala/haskala-in-biographien/beer> ,
+                   <https://web.archive.org/web/20090629114337/http://www.haskala.net/autoren/beer01/bibliographie.html> .   # …
+```
+
+**Literature** about the person (with the links of the entry), and an entry that only the archived pages have:
+
+```turtle
+<http://data.judaicalink.org/data/haskala-net/work/beer/2>
+    a schema:CreativeWork ;
+    skos:prefLabel "Hecht, Louise: Beer, Peter, in: The YIVO Encyclopedia of Jews from Eastern Europe, letzter Zugriff (7. Dez. 2017]." ;
+    dcterms:type "Literatur" ;
+    dcterms:subject <http://data.judaicalink.org/data/haskala-net/person/beer> ;
+    rdfs:seeAlso <http://www.yivoencyclopedia.org/article.aspx/Beer_Peter> .   # …
+
+<http://data.judaicalink.org/data/haskala-net/work/haskala.net/autoren/herz01/bibliographie/1>
+    a schema:CreativeWork ;
+    skos:prefLabel "7. Grundriß aller medicinischen Wissenschaften, Berlin 1782." ;
+    dcterms:type "Bücher" ;
+    jl:describedAt <https://web.archive.org/web/20091209014442/http://www.haskala.net/autoren/herz01/bibliographie.html> .   # …
+```
+
+The **article** of the lexicon, with its authors and the citation the site asks for:
+
+```turtle
+<http://data.judaicalink.org/data/haskala-net/article/beer>
+    a foaf:Document ;
+    dcterms:title "Peter Beer. Biographie und Bibliographie" ;
+    dcterms:creator "Vladek Viehmann" , "Andreas Kennecke" ;
+    dcterms:bibliographicCitation "Vladek Viehmann und Andreas Kennecke: Peter Beer. Biographie und Bibliographie, in: haskala.net. Das online-Lexikon zur jüdischen Aufklärung / hg. von Christoph Schulte, URL<>, letzter Zugriff [Datum, Uhrzeit]." ;
+    foaf:primaryTopic <http://data.judaicalink.org/data/haskala-net/person/beer> ;
+    jl:describedAt <https://www.uni-potsdam.de/de/haskala/haskala-in-biographien/beer> .   # …
+```
+
+A **text** edited on a page of its own, and a **portrait**:
+
+```turtle
+<http://data.judaicalink.org/data/haskala-net/work/bendavid/material/quelle>
+    a schema:CreativeWork ;
+    skos:prefLabel "Lazarus Bendavid - Autobiographie (1806)" ;
+    dcterms:creator <http://data.judaicalink.org/data/haskala-net/person/bendavid> ;
+    dcterms:bibliographicCitation "Bildnisse jetztlebender Berliner Gelehrten mit Ihren Selbstbiographieen. Zweite Sammlung, hrsg. von M.S. Lowe, Berlin 1806, S. 1-72." ;
+    rdfs:seeAlso <http://gdz.sub.uni-goettingen.de/dms/load/img/?PID=PPN756272378%7CLOG_0006&physid=PHYS_0006> ;
+    jl:describedAt <https://www.uni-potsdam.de/de/haskala/haskala-in-biographien/bendavid/material/quelle> ,
+                   <https://web.archive.org/web/20160304234846/http://www.haskala.net/autoren/bendavid01/autobiographie.html> .   # …
+
+<http://data.judaicalink.org/data/haskala-net/work/haskala-in-bildern/portraitherz>
+    a schema:CreativeWork ;
+    skos:prefLabel "Anna D. Therbusch: Portrait der Henriette Herz [Ausschnitt], Berlin 1778" ;
+    dcterms:type "Portrait" ;
+    dcterms:subject <http://data.judaicalink.org/data/haskala-net/person/henriette-herz> ;
+    foaf:depiction <https://www.uni-potsdam.de/fileadmin/projects/haskala/migrated_contents/Teaser_Herz__1778__I.jpg> ;
+    jl:describedAt <https://www.uni-potsdam.de/de/haskala/haskala-in-bildern/portraitherz> ,
+                   <https://web.archive.org/web/20180312165951/http://www.haskala.net/portraits/portraethenrietteherz.html> .   # …
+```
+
+The IRI of 2019 is replaced by the person:
+
+```turtle
+<http://data.judaicalink.org/data/haskala/Peter_Beer>
+    dcterms:isReplacedBy <http://data.judaicalink.org/data/haskala-net/person/beer> .
+```
+

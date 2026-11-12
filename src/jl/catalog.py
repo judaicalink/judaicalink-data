@@ -275,6 +275,7 @@ DATASET = {
     "identity": (lambda v: isinstance(v, dict) and all(is_str_list(x) for x in v.values()),
                  "a table: property -> list of sources (decision 0032)"),
     "several_per_entity": TEXT,   # why several records of the dataset may belong to one entity (0032)
+    "unlisted": TEXT,   # why the dataset is not listed yet: its page only by direct link (decision 0048)
 }
 REQUIRED = ("slug", "title", "author", "license")
 PRUNING = "0041"   # the decision a changelog entry refers to when it records a pruned version

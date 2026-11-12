@@ -48,6 +48,7 @@ is ready; Frankfurt gets the catalogue and its documentation and adapts their sy
 | `generator` | table `repo`, `path`: the generator folder of the dataset in judaicalink-data (`generators/<slug>`), which documents the history of its generators and holds the maintained generator |
 | `stable` | version id of the recommended version (see below) |
 | `withdrawn` | reason, if the dataset should no longer be used (e.g. a test index) |
+| `unlisted` | reason why the dataset is not listed yet: its versions are in the store and its page is on the sites, but only by direct link ([0048](0048-unlisted-datasets.md)) |
 | `aliases` | former URLs of the dataset's page on our sites, list of site-relative paths (Hugo redirects them to `/datasets/<slug>/`, so old links keep working) |
 | `[files]` | descriptions of files, table path → text; only where a file needs one (the usual data file and `-meta` file are described by the dataset) |
 

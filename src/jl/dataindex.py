@@ -89,6 +89,8 @@ def update(assume=None, out=print, pause=0.3):
         if listed or versions:
             datasets[slug] = {"title": e.title, "stable": e.stable, "replaces": as_list(e.data.get("replaces")),
                               "replaced_by": cat.replaced_by(slug), "withdrawn": e.withdrawn, "catalogues": listed, "versions": versions}
+            if e.data.get("unlisted"):
+                datasets[slug]["unlisted"] = True   # its page only by direct link (decision 0048)
         out(f"{slug}: catalogues {', '.join(listed) or '-'}; versions with files {len(versions)}")
     for w in warnings:
         out("warning: " + w)
@@ -101,6 +103,15 @@ def update(assume=None, out=print, pause=0.3):
 
 def write(index, path=INDEX):
     path.write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+# Hugo front matter of the copy of an unlisted entry (decision 0048)
+UNLISTED = """
+[build]   # set by jl sync-site: the entry is unlisted (decision 0048)
+  list = "never"
+[sitemap]
+  disable = true
+"""
 
 
 def sync(site, index_path=INDEX, add=(), out=print):
@@ -117,6 +128,11 @@ def sync(site, index_path=INDEX, add=(), out=print):
             continue
         text = e.path.read_text(encoding="utf-8")
         end = text.index("+++", 3) + 3
+        if e.data.get("unlisted"):
+            # rendered, but in no list, the sitemap or a search engine (decision 0048): Hugo's build options, set by
+            # the copy, not in the entry
+            text = text[:end - 3] + UNLISTED + text[end - 3:]
+            end = text.index("+++", 3) + 3
         new = text[:end] + "\n" + COPY_NOTE.format(slug=slug) + text[end:].lstrip("\n")
         target = content / f"{slug}.md"
         old = target.read_text(encoding="utf-8") if target.exists() else None
