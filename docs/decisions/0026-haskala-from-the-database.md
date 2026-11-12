@@ -1,6 +1,6 @@
 # 0026 haskala from the Drupal database, true to the database
 
-Status: accepted · Date: 2026-10-13
+Status: accepted, amended by [0047](0047-haskala-net-a-dataset-of-its-own.md) (haskala.net) · Date: 2026-10-13
 
 ## Context
 
