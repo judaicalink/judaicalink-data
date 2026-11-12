@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-12T14:24:39Z",
+ "checked": "2026-11-12T15:35:56Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -2311,7 +2311,9 @@
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
-   "catalogues": [],
+   "catalogues": [
+    "web"
+   ],
    "versions": [
     {
      "version": "2026-11-12",
@@ -2328,16 +2330,16 @@
       },
       {
        "path": "haskala-net.ttl.gz",
-       "bytes": 110714,
-       "sha256": "faa46080db126bfd6c7172408dade11e37867832887c4e3a0be7a94a0940e2ee",
+       "bytes": 111376,
+       "sha256": "240813885941f422cde09df34e4ad668d699485d0ef4ad61418f317d677d424b",
        "locations": [
         "archive"
        ]
       },
       {
        "path": "haskala-net-meta.ttl.gz",
-       "bytes": 2968,
-       "sha256": "a6963f6d0677db1c59e2a43cf14f5bd12f55cbc1735e71d4759860d7d01c5054",
+       "bytes": 5201,
+       "sha256": "d654bdba6c86aebb4aa12dcd07050c798d35fb850ff7c3f0297f5aeaf19c9d06",
        "locations": [
         "archive"
        ]
