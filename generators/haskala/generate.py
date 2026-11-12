@@ -29,8 +29,8 @@ with skos:prefLabel; terms skos:Concept with skos:prefLabel, skos:inScheme, skos
 From 2019-07-01: its 194 persons of the library are dcterms:isReplacedBy the person node of their page (matched by
 the page address, which Drupal treats without case); their GND links, from the 2019 working list and not in the
 database, go to the new IRIs (haskala-gnd-2019.ttl.gz). The 32 persons of haskala.net (biographies of the University
-of Potsdam, not in the database) keep their IRIs and their 2019 triples, with their occupations from Haskala_net.ttl
-of 2025-03-24 (one value per occupation) and without empty values (haskala-net.ttl.gz).
+of Potsdam, not in the database) are left out: they are in the dataset haskala-net since its first version (decision
+0047), which replaces their 2019 IRIs.
 """
 
 import html
@@ -49,7 +49,6 @@ drupal = load_shared("haskala", "drupal_sql")
 INPUTS = {
     "drupal": "inputs:haskala/drupal-2015-04-20/haskala-drupal-2015-04-20.sql.gz",
     "previous": "haskala/2019-07-01",
-    "net": "haskala/2025-03-24/Haskala_net.ttl.gz",
     "pages": "inputs:haskala/wayback-books-2026-10-13",   # fetched by fetch_wayback.py
 }
 PARAMS = {}
@@ -448,13 +447,12 @@ def generate(run):
     old = defaultdict(list)
     for s, p, o in run.triples("previous", file="Haskala_enriched.ttl.gz"):
         old[str(s)].append((s, p, o))
-    gnd, net = set(), set()
+    gnd = set()
     for s, ts in sorted(old.items()):
         pages = [key(unquote(str(o).split("haskala-library.net/", 1)[1]).strip("/")) for _s, p, o in ts
                  if p == OWL + "sameAs" and "haskala-library.net/people/" in str(o)]
         if not pages:
-            net.update(tr for tr in ts if not (isinstance(tr[2], Literal) and not tr[2].value.strip()))
-            n["2019 persons of haskala.net"] += 1
+            n["2019 persons of haskala.net (left out)"] += 1
             continue
         nids = sorted({by_alias[a] for a in pages if a in by_alias})
         if not nids:
@@ -473,25 +471,13 @@ def generate(run):
                 m = re.fullmatch(r"https?://d-nb\.info/gnd/([0-9X-]+)", str(o)) if p == OWL + "sameAs" else None
                 if m:
                     gnd.add((IRI(new), IRI(OWL + "sameAs"), IRI("http://d-nb.info/gnd/" + m.group(1))))
-    net_persons = {s for s, _p, _o in net}
-    for s, p, o in run.triples("net"):
-        if p != JLO + "Occupation":
-            continue
-        if s not in net_persons:
-            raise GeneratorError(f"{s}: a haskala.net person not among the 2019 persons of haskala.net")
-        for v in o.value.split(","):
-            if v.strip():
-                net.add((s, IRI(JLO + "occupation"), Literal(v.strip())))
-                n["haskala.net occupations"] += 1
-
     for k, c in sorted(n.items()):
         run.log(f"{k}: {c:,}")
     run.note(f"{sum(c for k, c in n.items() if k.startswith('nodes ') and 'left out' not in k):,} nodes, "
              f"{n['terms']} terms, {n['field values']:,} field values, {n['field instances']} field instances; "
              f"{n['VIAF links']} VIAF links. 2019: {n['2019 persons replaced']} persons replaced, "
-             f"{len(gnd)} GND links carried over, {n['2019 persons of haskala.net']} haskala.net persons kept "
-             f"({n['haskala.net occupations']} occupations).")
+             f"{len(gnd)} GND links carried over; {n['2019 persons of haskala.net (left out)']} haskala.net persons "
+             f"left out (dataset haskala-net).")
     run.write_turtle("haskala.ttl.gz", data)
     run.write_turtle("haskala-vocabulary.ttl.gz", schema)
     run.write_turtle("haskala-gnd-2019.ttl.gz", gnd)
-    run.write_turtle("haskala-net.ttl.gz", net)

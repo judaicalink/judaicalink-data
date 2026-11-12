@@ -61,6 +61,8 @@ so that it could be rebuilt from the data without a particular portal (decided 2
   2019 working list, not in the database) are carried over to the nodes (`haskala-gnd-2019.ttl.gz`). The 32 persons
   of haskala.net (biographies of the University of Potsdam, a different source) keep their IRIs and 2019 triples,
   with their occupations from `Haskala_net.ttl` of 2025-03-24, one value per occupation (`haskala-net.ttl.gz`).
+- From 2026-11-12 (decision 0047): the haskala.net persons are left out; they are the dataset `haskala-net`, made
+  from the pages of haskala.net, which replaces their 2019 IRIs. The input `Haskala_net.ttl` is no longer read.
 
 Not done: the duplicates of the database (several nodes for one person) stay as they are; the names, dates and places
 of the 2019 GND enrichment are not carried over (they come from the GND, which the entity pages join through
