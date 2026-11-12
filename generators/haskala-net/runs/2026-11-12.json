@@ -1,0 +1,3304 @@
+{
+ "slug": "haskala-net",
+ "run": "run-20261112T152811Z",
+ "generator": "generators/haskala-net/generate.py",
+ "commit": "24f6177c27228206013e2743bf1ef43c0ba7f4ba",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {},
+ "input_overrides": [],
+ "started": "2026-11-12T15:28:11Z",
+ "pinned": {
+  "previous": "the haskala.net persons of 2019, whose IRIs this dataset replaces and whose GND links it carries over"
+ },
+ "shared_code": [
+  "generators/haskala-net/pages.py"
+ ],
+ "inputs": [
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/abbildungsverzeichnis.html",
+   "file": "abbildungsverzeichnis.html",
+   "sha256": "e3f61593540720e40a8af6c425d17ae6a2c09ee892cae2ec56e66984cea90ebd",
+   "bytes": 79152
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-im-raum/vom-dachstuben-salon-zur-synagoge.html",
+   "file": "vom-dachstuben-salon-zur-synagoge.html",
+   "sha256": "0fce5f505548b365b36ab252a4973b1e244a118afb8c2c958826cc40b35295bf",
+   "bytes": 91092
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-bildern.html",
+   "file": "haskala-in-bildern.html",
+   "sha256": "627ccd150cb894e56492e2765108e47663473aef0b341d025c52209767f027a7",
+   "bytes": 77641
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-bildern/portrait-isaac-daniel-itzig.html",
+   "file": "portrait-isaac-daniel-itzig.html",
+   "sha256": "f624218b303ba522b659419e5f32d5ce79a78afc2782f19666a2b92412bb3abf",
+   "bytes": 83053
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-bildern/portrait-marcus-herz.html",
+   "file": "portrait-marcus-herz.html",
+   "sha256": "094be4f740f015bb9962a6b1d6bc34e25bfc6fd021ff2235939a29f5089f26ae",
+   "bytes": 84645
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-bildern/portraitherz.html",
+   "file": "portraitherz.html",
+   "sha256": "9ad0daa05ece7b086069f43a5bf3b677c8dfb4e6e03bbb8a7f96683b1a8eaabc",
+   "bytes": 89486
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-bildern/portraititzigs.html",
+   "file": "portraititzigs.html",
+   "sha256": "e478f9ad56b994463ecf2dbfa45b6cad53c2b24a29f8cbf11d9e44d2087d400c",
+   "bytes": 86095
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-bildern/portraitlevi.html",
+   "file": "portraitlevi.html",
+   "sha256": "86e28682fa5781ef44043394a16b47bdb37a0132489ba7f56db2005c9ce38029",
+   "bytes": 79148
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien.html",
+   "file": "haskala-in-biographien.html",
+   "sha256": "08dec32e1c2bfb1d641d35589555ac4489fe9d0cdcfc43f54a7983b8f55088b1",
+   "bytes": 82329
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/alexander.html",
+   "file": "alexander.html",
+   "sha256": "2e0218f6ba97d442c044ba80f6fe0b00628fe889992398a3034755bf84dcaffc",
+   "bytes": 70368
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/ascher.html",
+   "file": "ascher.html",
+   "sha256": "128371688addae7bad1452449546c42a4ea35478aaeffaabf282d14496274f91",
+   "bytes": 82434
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/beer.html",
+   "file": "beer.html",
+   "sha256": "07ad7e705325ba04ecf81d8199a48ed4bb07061f37a59a9ccaa8753e877364fb",
+   "bytes": 76061
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/bendavid.html",
+   "file": "bendavid.html",
+   "sha256": "3b1217f09670b1d6744357c66e93c031fd7dc51fc76569dddacb2f5b8a5343cd",
+   "bytes": 88299
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/bendavid/material/bourel-bibliographie.html",
+   "file": "bourel-bibliographie.html",
+   "sha256": "f2e4e3e8680e63ea8920353976be05f1aa8d93b0755d43f6706f27a7605ee408",
+   "bytes": 76442
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/bendavid/material/guttmann1917.html",
+   "file": "guttmann1917.html",
+   "sha256": "d6102b26a1e8f65bbc7e28395bb508d0271b8d9449459f6da6b5f74a59939be5",
+   "bytes": 213346
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/bendavid/material/quelle.html",
+   "file": "quelle.html",
+   "sha256": "53a0de57317110658a943f3bf032d984578ba053e3701c6894169d2b9b1101ae",
+   "bytes": 132959
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/berlin.html",
+   "file": "berlin.html",
+   "sha256": "d0e9933231eb32c0bc3111a426ad5e4d4417a271db8ebcc81418405d7e7926e9",
+   "bytes": 66790
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/bjeitteles.html",
+   "file": "bjeitteles.html",
+   "sha256": "11b0cdaa59e07afb7c6e6b6dee4e61d0b0034bfabe88231a27c945f69a1bce69",
+   "bytes": 70156
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/bloch.html",
+   "file": "bloch.html",
+   "sha256": "45ab9fc005d8bee7adaf440c63676312613910ad04b08e9d9b2fb672c3b419c1",
+   "bytes": 80853
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/david-oppenheimer.html",
+   "file": "david-oppenheimer.html",
+   "sha256": "38dd7e13827de46d5d51ccb67ef23806c2c83253b0b930b9797c1f28182a0e2c",
+   "bytes": 71219
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/david-oppenheimer/frankel1917.html",
+   "file": "frankel1917.html",
+   "sha256": "7e78d14d7c5f16d62014493dca3732b12e0cbc4465857cd65420fc5c3dc07f65",
+   "bytes": 88682
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/euchel.html",
+   "file": "euchel.html",
+   "sha256": "b4d29d0e0340ac922f01cf2b8ab976e71b111097adcc89ec218a747bfbc2e9c6",
+   "bytes": 96308
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/friedlaender.html",
+   "file": "friedlaender.html",
+   "sha256": "6cbe05cd1e971a488dffe79c7e885aafd50a31522f21c0147a20530c109fac6e",
+   "bytes": 114179
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/friedlaender/frankel1917.html",
+   "file": "frankel1917.html",
+   "sha256": "ae7f2d34a0e6410d494fcf1463a8dcf2d74451569fe3d5ba807717f31afce72b",
+   "bytes": 117635
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/gumpertz.html",
+   "file": "gumpertz.html",
+   "sha256": "69d3e8c717253401c1d841318b9e1b3ff557fa7d7a88dbe6ca0e01007e039691",
+   "bytes": 91859
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/gumpertz/briefe.html",
+   "file": "briefe.html",
+   "sha256": "9fec5ebf717b329d5b56072d0cf9aee2397c1c4ec648a1f9078caf66a1700ddf",
+   "bytes": 86506
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/halle-wolfsohn.html",
+   "file": "halle-wolfsohn.html",
+   "sha256": "ff5c2c7465abf43f01e548518003d8069466f894515eacca572e7b0b2358aead",
+   "bytes": 115661
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/henriette-herz-1.html",
+   "file": "henriette-herz-1.html",
+   "sha256": "e4bcd2d356042f85e252f919ab2fd65785fd9d6ea63ed2c2b85a55ce0a7900af",
+   "bytes": 86099
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/henriette-herz.html",
+   "file": "henriette-herz.html",
+   "sha256": "8b3222609130de45ceb393d67112794813ce2ef85287007020eb7d14df4805f0",
+   "bytes": 85489
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/homberg.html",
+   "file": "homberg.html",
+   "sha256": "714581b1e9d32295e7fe2ff1e1d32df0118b583e4432e53e7873670f628dc01e",
+   "bytes": 72914
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/hwessely.html",
+   "file": "hwessely.html",
+   "sha256": "a4418f8fde5e0f776d3bf04e6309986277f0f1e82d145c8a3d95cab0d40e9df5",
+   "bytes": 71325
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/ijeitteles.html",
+   "file": "ijeitteles.html",
+   "sha256": "b6a502f1ec6dc3b7fe8000271854f150ee2db66147a2900e4efc8667c82b1df0",
+   "bytes": 70748
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/isaac-daniel-itzig.html",
+   "file": "isaac-daniel-itzig.html",
+   "sha256": "172ff6f6bf6932c0c7abe73265ecaebaa605e7affa7f55b64483f04affbd6d71",
+   "bytes": 84641
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/isaac-daniel-itzig/bibliographie.html",
+   "file": "bibliographie.html",
+   "sha256": "8c30055972db01840d6a46357ae929dd4f1b7970e2f7b0974352df2a63c8bc5d",
+   "bytes": 72997
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/isaac-daniel-itzig/das-itzig-palais.html",
+   "file": "das-itzig-palais.html",
+   "sha256": "362e73deaabfd0ce4bc6b39d30cf9fe8ad25ee10017c13be291a64120d9c429f",
+   "bytes": 69314
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/isaac-daniel-itzig/naturalisationspatent.html",
+   "file": "naturalisationspatent.html",
+   "sha256": "ee2e66332240ca0118635b732b9b51baa1be6ef04a07956b971480a5e81ef1e6",
+   "bytes": 77718
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/kuh.html",
+   "file": "kuh.html",
+   "sha256": "623ca8091cc9827418f2b5aa22b18eab5a584b3570d1879c0e990eec336c3b08",
+   "bytes": 70929
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/levi-1.html",
+   "file": "levi-1.html",
+   "sha256": "ada41c22618462d1a7920be618c9a01c46c6ae1d1513e8accb679afdbce3f1ad",
+   "bytes": 77055
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/levi-1/bibliographie.html",
+   "file": "bibliographie.html",
+   "sha256": "14d9ac20c68022ff062d61031caf6d5cd181d2634bc14e68c6caa8ab38df54ee",
+   "bytes": 103363
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/levi.html",
+   "file": "levi.html",
+   "sha256": "b4eb51015c27cf830f1b0fae778ba96aabd02ee5a72876dc42ce7d03e1e93c26",
+   "bytes": 84365
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/maimon.html",
+   "file": "maimon.html",
+   "sha256": "4a17c48365c082854f3d7752327d8fe31fdf0659aa296327b30c91dba21aee3a",
+   "bytes": 71409
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/mendel-breslau.html",
+   "file": "mendel-breslau.html",
+   "sha256": "92d54d2768b9e831cdfa92e562c2d0ef8cb8f9a948939bd120e34ae363194f1d",
+   "bytes": 66893
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/mendelssohn.html",
+   "file": "mendelssohn.html",
+   "sha256": "33eec46408171113cb93e1d561da4d92fd32146035571541bf36df3ac0ef1442",
+   "bytes": 101158
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/mherz.html",
+   "file": "mherz.html",
+   "sha256": "9450aa77f18eeaaf8a473c57af62699ce12b8740ada85d1fff7a1480b0017cb4",
+   "bytes": 94847
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/moses-hirschel.html",
+   "file": "moses-hirschel.html",
+   "sha256": "93a8b075d07fe020191123f3174566ee83ce9179c2ce904951af2a4b6c06bd24",
+   "bytes": 98612
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/mwessely.html",
+   "file": "mwessely.html",
+   "sha256": "e387118d3e7ca04d53108b9a5aa2547fb3ff0d9b73d3421ed0675d8c05aef144",
+   "bytes": 67934
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/neumann.html",
+   "file": "neumann.html",
+   "sha256": "9548c6aaf3c922092d0fb26bcdc6be487cf0a4c7a949ba65d961bb54e6b77399",
+   "bytes": 73563
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/philipson.html",
+   "file": "philipson.html",
+   "sha256": "93bf80b6a8d04869010ce2803bf5025bc19990d1be9b82705deefb9b237a1480",
+   "bytes": 89814
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/sabattia-j-wolff.html",
+   "file": "sabattia-j-wolff.html",
+   "sha256": "2b80e077a4cf41813064bc3feb82b20d1b55f8de26e6092f6248aabd49eea36e",
+   "bytes": 106478
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken.html",
+   "file": "freymuethige-gedanken.html",
+   "sha256": "8b6efaa80c35811e1f00e784629030c92da2d40ed7c4cfa737b1b12d44d808a6",
+   "bytes": 137815
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken/quellenkommentar.html",
+   "file": "quellenkommentar.html",
+   "sha256": "0326f9c7d2b962eed7a64d555bdbf28f608668a5ebf362d5924e144fa587f54f",
+   "bytes": 81329
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/salomon-pappenheim.html",
+   "file": "salomon-pappenheim.html",
+   "sha256": "f494388f486ad04f4614b5682eb4491c36435488711d7d943ce83ba30adb50fc",
+   "bytes": 71613
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/satanow.html",
+   "file": "satanow.html",
+   "sha256": "da0f014255460aaaaab6b02a71eb31f74e865907d3a064ba9cb0173a98af7fe4",
+   "bytes": 70076
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/ulmann.html",
+   "file": "ulmann.html",
+   "sha256": "a89bb17e9541bdf165079aa390442f72c785f04014cc3f5be1d22c240290686d",
+   "bytes": 83679
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-biographien/wolf-davidsohn.html",
+   "file": "wolf-davidsohn.html",
+   "sha256": "bac832e2745034e6f24b36cb51fe4b4cf1e4cd3bf90e4753a9f74e822a3488ad",
+   "bytes": 69513
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-der-forschung.html",
+   "file": "haskala-in-der-forschung.html",
+   "sha256": "860f9c6c2ac899bc5e7d48a154a16e8bf33a4b3ea5fecd2c0872415937f2c0b5",
+   "bytes": 70197
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-der-forschung/2016-2018-dfg-haskala-im-dialog.html",
+   "file": "2016-2018-dfg-haskala-im-dialog.html",
+   "sha256": "e9174886467e8a9abfb3054a14b7cc2f88a1f0bd57ed04da322fa2e5f8429b61",
+   "bytes": 73519
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-der-forschung/2018-mendelssohn-symposien.html",
+   "file": "2018-mendelssohn-symposien.html",
+   "sha256": "327860d9c3fb8a0c78d6c4efeda47900a67356545713f69914144be5154fab03",
+   "bytes": 71035
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-der-forschung/euchel-tagung.html",
+   "file": "euchel-tagung.html",
+   "sha256": "ef80b042d3854f20abce7f0b0dcb698775b32010d78ff8c7e0844507e590812b",
+   "bytes": 90065
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/haskala-in-wenigen-worten.html",
+   "file": "haskala-in-wenigen-worten.html",
+   "sha256": "835f4b760f4372d32ddf39519577f2ea19cd1a79705a3e8235a578c5828194c1",
+   "bytes": 70507
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/impressum.html",
+   "file": "impressum.html",
+   "sha256": "8fa3203a974503f4b6d832deb1c89949d2b7bebe2710c964595e6da66c5e4488",
+   "bytes": 50364
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/index.html",
+   "file": "index.html",
+   "sha256": "a636c67db6ca991501b9ac6217642f3e2fc589d163b05a4ce963e368d573f15a",
+   "bytes": 84047
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/projektmitarbeiterinnen.html",
+   "file": "projektmitarbeiterinnen.html",
+   "sha256": "4616ad1ac7ff3816bf0f65fce341d438c191efbd183706568b5ec006dde4f8cb",
+   "bytes": 79309
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/projektmitarbeiterinnen/nachruf.html",
+   "file": "nachruf.html",
+   "sha256": "9f9daeb9417e2165b1ffc0c636880e7e4eabd780f1a230f2741c367505a9c2bf",
+   "bytes": 70147
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/de/haskala/sitemap.html",
+   "file": "sitemap.html",
+   "sha256": "b7252526333a6566958bd2de9126b2698c2809410bfd60069157b19cdfc91eeb",
+   "bytes": 56968
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/abbildungsverzeichnis.html",
+   "file": "abbildungsverzeichnis.html",
+   "sha256": "0616e1481a74bc424ac47340379d99cf6a9a8a00533255fdf7d3ebeb30117244",
+   "bytes": 79670
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-im-raum/vom-dachstuben-salon-zur-synagoge.html",
+   "file": "vom-dachstuben-salon-zur-synagoge.html",
+   "sha256": "7a11976203809e6a25fd58041ebca4f624afe877ff8d36f7b0832e1920d2138d",
+   "bytes": 91674
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-bildern.html",
+   "file": "haskala-in-bildern.html",
+   "sha256": "6dd10d1c5a76d0853a0e61836993b9fa287fc70b0c83750b6ac2217223545e36",
+   "bytes": 78153
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-bildern/portrait-isaac-daniel-itzig.html",
+   "file": "portrait-isaac-daniel-itzig.html",
+   "sha256": "1b45c71f4137d7b59d6db60873fdbef95752037d725438dd07cd32040b7aa0a9",
+   "bytes": 83629
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-bildern/portrait-marcus-herz.html",
+   "file": "portrait-marcus-herz.html",
+   "sha256": "7bdf506519aac0678a0543de0813416e1b095a2579ebb863d1cde642e16bc071",
+   "bytes": 85205
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-bildern/portraitherz.html",
+   "file": "portraitherz.html",
+   "sha256": "ea9105a1216e8aa5d76422ed55925058618aa55924bc258c9691bb9060ff1a65",
+   "bytes": 90036
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-bildern/portraititzigs.html",
+   "file": "portraititzigs.html",
+   "sha256": "ad7b0a1b2c014369775958d489513cc195885157f8bab9be166b75d10dd2644e",
+   "bytes": 86647
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-bildern/portraitlevi.html",
+   "file": "portraitlevi.html",
+   "sha256": "39d2a92ea2de7a3a17a5e6d134d5580eecb3fd22ecb38754dda742c3d1a2ce0c",
+   "bytes": 79690
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien.html",
+   "file": "haskala-in-biographien.html",
+   "sha256": "60021d686296ccae0ffdc3d6af2fe359b84ed84de595782ad25d61d1c2a33771",
+   "bytes": 82849
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/alexander.html",
+   "file": "alexander.html",
+   "sha256": "9f04cb3c2086da601e5c11a17d3aec77856cebff7a562ae0f11c25c04d61c249",
+   "bytes": 70908
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/ascher.html",
+   "file": "ascher.html",
+   "sha256": "94ab0918d51178246f0549b98d8db98e32a2ed1a3448b25b1aa2613db6717de3",
+   "bytes": 82968
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/beer.html",
+   "file": "beer.html",
+   "sha256": "57f37562458e3da88e133724d8f456b30446f37c1fe0bcfa9dcf9ba3ac156a2c",
+   "bytes": 76593
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/bendavid.html",
+   "file": "bendavid.html",
+   "sha256": "fed50ab777ffda6077407561203fb0bb4080a489b9011517920d17833f238167",
+   "bytes": 88839
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/bendavid/material/bourel-bibliographie.html",
+   "file": "bourel-bibliographie.html",
+   "sha256": "501a8bf4eef2a418135db20ef6135c49fe3a6f47dd74fe5a0b930c6b98aaa71f",
+   "bytes": 77040
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/bendavid/material/guttmann1917.html",
+   "file": "guttmann1917.html",
+   "sha256": "531e256a46ec8ddcf2cf11575ac240a805451d72dd8fd9c728c7efe9c941b439",
+   "bytes": 213928
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/bendavid/material/quelle.html",
+   "file": "quelle.html",
+   "sha256": "30a3fc28364077e5fcd4100c384da52c578540d8c7b2adb3171892be5523eb65",
+   "bytes": 133529
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/berlin.html",
+   "file": "berlin.html",
+   "sha256": "353a733132aac2d9ca7f2c9ebfb889e0e7264cf5565feb491d3546bb9f0874c9",
+   "bytes": 67324
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/bjeitteles.html",
+   "file": "bjeitteles.html",
+   "sha256": "e73d965b19c3ffddc312141a0b756f7f506a206506e2ac6c7fb191d1b6f19891",
+   "bytes": 70698
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/bloch.html",
+   "file": "bloch.html",
+   "sha256": "dc50fd4ba98ed0a0943e63e4748479dc6cd121a5b67db6e3c0ad9fb24181fc22",
+   "bytes": 81387
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/david-oppenheimer.html",
+   "file": "david-oppenheimer.html",
+   "sha256": "df18c6a9dce56b269f0bbf908a9bb9a9cfabd30064ac82e1d3d79e5b87578af2",
+   "bytes": 71775
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/david-oppenheimer/frankel1917.html",
+   "file": "frankel1917.html",
+   "sha256": "ee6deffd8338d387c8d857b7515d9da155e5bca51501c7f02a6fa668c5a38611",
+   "bytes": 89262
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/euchel.html",
+   "file": "euchel.html",
+   "sha256": "0a869452e32b6cb39cdb39ccf35ed47f463c96faeaf93b189e5d24bea60b2a6a",
+   "bytes": 96842
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/friedlaender.html",
+   "file": "friedlaender.html",
+   "sha256": "497e6a9ed28b00f99801c6691fc71900229c65ac942aee73a36e9775d78586cc",
+   "bytes": 114727
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/friedlaender/frankel1917.html",
+   "file": "frankel1917.html",
+   "sha256": "b1b68aee8f45c9a7897716af64615cf6600ddcba4826dc0c1bc13a69ef1dcc17",
+   "bytes": 118205
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/gumpertz.html",
+   "file": "gumpertz.html",
+   "sha256": "bc734c5fed513537e0ed29b6aea0b8401fa72cbffdc115b5ba3f0146161a8f3f",
+   "bytes": 92397
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/gumpertz/briefe.html",
+   "file": "briefe.html",
+   "sha256": "fdc314c42cc3f3dc656d536706712d56436400c2e0e766ecf7207f4b4b4759f3",
+   "bytes": 87058
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/halle-wolfsohn.html",
+   "file": "halle-wolfsohn.html",
+   "sha256": "49b0d59acbf47164dd871389b94439f3afb44113e4c7b35775c723cd1e476f3c",
+   "bytes": 116211
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/henriette-herz-1.html",
+   "file": "henriette-herz-1.html",
+   "sha256": "c57cd5b1fe24146807e35e6f7412e4687f6e62a8d19393fcba54a2b32c6002da",
+   "bytes": 86653
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/henriette-herz.html",
+   "file": "henriette-herz.html",
+   "sha256": "b1653ff5f56d47d0bef7be9eac0fea18f01f3204679841bd2c3401989285c761",
+   "bytes": 86041
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/homberg.html",
+   "file": "homberg.html",
+   "sha256": "34b822ff992cb4d3c057801895bef7631ac0c8bac3710c4fd3157c16b2fdf2ac",
+   "bytes": 73452
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/hwessely.html",
+   "file": "hwessely.html",
+   "sha256": "3c79bcc5807222db9240b57b8455a7dcc7f8bb1b850bc963d34b4221155848be",
+   "bytes": 71865
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/ijeitteles.html",
+   "file": "ijeitteles.html",
+   "sha256": "72de933ace27c258b0fe8adcd385877cbdda2cf19ead976881e3fc2f61074c10",
+   "bytes": 71290
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/isaac-daniel-itzig.html",
+   "file": "isaac-daniel-itzig.html",
+   "sha256": "6fbe37d5ab96acfec01df843383cd674b5d0c448b9ccd655b80e6caf162e66a3",
+   "bytes": 85201
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/isaac-daniel-itzig/bibliographie.html",
+   "file": "bibliographie.html",
+   "sha256": "250ed3664addbd0fa2a11d685e537ce40e8f8bb0dd0620e42307d232f53b7be6",
+   "bytes": 73583
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/isaac-daniel-itzig/das-itzig-palais.html",
+   "file": "das-itzig-palais.html",
+   "sha256": "96ddeaa1bf6d6c6c74b2feab0a4e506f222fce664f75d032de7ff0c3ccba4193",
+   "bytes": 69906
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/isaac-daniel-itzig/naturalisationspatent.html",
+   "file": "naturalisationspatent.html",
+   "sha256": "c68279d6547e989294d506c72635cfdf1912223faffa1de52ea483a2d9087107",
+   "bytes": 78320
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/kuh.html",
+   "file": "kuh.html",
+   "sha256": "ff0d25fbdbaa3f0d856d14c0698c92721137e078c38c37bac2f135026189c8ff",
+   "bytes": 71457
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/levi-1.html",
+   "file": "levi-1.html",
+   "sha256": "a35d5ef00dd167005088ea2a40283b992426381387a72c5954209e9c35e112c8",
+   "bytes": 77591
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/levi-1/bibliographie.html",
+   "file": "bibliographie.html",
+   "sha256": "9ed3ae44a5c87da8423dd3982a10cc9473d3456fb941963e18e0fc30a0527629",
+   "bytes": 103925
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/levi.html",
+   "file": "levi.html",
+   "sha256": "041401992fdf2da799740e0d4ba98c86858080433015bdc06fd523b84a60ac85",
+   "bytes": 84897
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/maimon.html",
+   "file": "maimon.html",
+   "sha256": "7dae3cece24b42ed2caac3ff055c92f70ba2c33bb5ae36c666256bed93dd856e",
+   "bytes": 71945
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/mendel-breslau.html",
+   "file": "mendel-breslau.html",
+   "sha256": "16611bb8b8e335e253a090c189ded8f83041caaa45701712a921dae961cf6ad9",
+   "bytes": 67443
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/mendelssohn.html",
+   "file": "mendelssohn.html",
+   "sha256": "ca0755642e342d59cae7023b055448a304a630a06587fb77f900968b89c2281f",
+   "bytes": 101704
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/mherz.html",
+   "file": "mherz.html",
+   "sha256": "4d38aad35bd85e45f841a38876c356984ae2bc06a5f27bf1544a5aabeba49be6",
+   "bytes": 95379
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/moses-hirschel.html",
+   "file": "moses-hirschel.html",
+   "sha256": "110a18949f829b598c61fb31c6efda92b6d6e230634fc130a4fcef392758670f",
+   "bytes": 99162
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/mwessely.html",
+   "file": "mwessely.html",
+   "sha256": "156c3fa8406ef1c12a5f2d16389fcfd1849dc884e2602e44c4cfff55c3a513c1",
+   "bytes": 68472
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/neumann.html",
+   "file": "neumann.html",
+   "sha256": "d3c5fc4b6f19b4aa1ed9ac8f49256e7fd3a9182f341391651628a4a93f543a74",
+   "bytes": 74099
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/philipson.html",
+   "file": "philipson.html",
+   "sha256": "c338bdf1798fdade792c28c63d760b51ae644a96f28b89deb0c8c452794b4d15",
+   "bytes": 90358
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/sabattia-j-wolff.html",
+   "file": "sabattia-j-wolff.html",
+   "sha256": "b97373291a7f9da519895d2471685f28f1bd03009417e7330c0cb6d246520e22",
+   "bytes": 107032
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken.html",
+   "file": "freymuethige-gedanken.html",
+   "sha256": "2a7dcbc9efaf0756132227d2d6c194773e626816888b0f2f3c260b2f581dae8d",
+   "bytes": 138413
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken/quellenkommentar.html",
+   "file": "quellenkommentar.html",
+   "sha256": "3300fca407e829f0e539161e198a412366bc45c78967f8127739fe4f0252a9cb",
+   "bytes": 81961
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/salomon-pappenheim.html",
+   "file": "salomon-pappenheim.html",
+   "sha256": "63603b1b27085d95b6eca413d78b6f40312ddf2d7d722359e784eddb415c4b50",
+   "bytes": 72173
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/satanow.html",
+   "file": "satanow.html",
+   "sha256": "cb8c0934cd08fd68b23a05795d7b537be54567111e7455c72c7fb6716249ac7e",
+   "bytes": 70612
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/ulmann.html",
+   "file": "ulmann.html",
+   "sha256": "c1a3bff7f455542b7d3c87e5bd7a42a6430359d30ff560143a2656e572432108",
+   "bytes": 84213
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-biographien/wolf-davidsohn.html",
+   "file": "wolf-davidsohn.html",
+   "sha256": "8f2b33c1dbe287fabc22324e74460d0c74269b2905a70301c54fc67e32593ff5",
+   "bytes": 70063
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-der-forschung.html",
+   "file": "haskala-in-der-forschung.html",
+   "sha256": "2b15d64e77063df4f4acd1c9a70ddd757ca73d3766a355b825e3512b466dbe62",
+   "bytes": 70723
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-der-forschung/2016-2018-dfg-haskala-im-dialog.html",
+   "file": "2016-2018-dfg-haskala-im-dialog.html",
+   "sha256": "6fd34697c2a9a621d4acf12d628cbff7b73ccf94ca20b03b014c3d4003d58ea6",
+   "bytes": 74109
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-der-forschung/2018-mendelssohn-symposien.html",
+   "file": "2018-mendelssohn-symposien.html",
+   "sha256": "05aa01f8ea15616601c291dfe775ef53588edf67673e2e3bb6e78fbf11c73d4e",
+   "bytes": 71615
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-der-forschung/euchel-tagung.html",
+   "file": "euchel-tagung.html",
+   "sha256": "bb59d0f52cfbd2fa0a37169ace886afdd219be1f70fad6ecb717b9af15cdf4b2",
+   "bytes": 90617
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/haskala-in-wenigen-worten.html",
+   "file": "haskala-in-wenigen-worten.html",
+   "sha256": "afb156c9ba475f1c648a166559eb9bef41bbdd00151f2f39f5149c7ec204a91e",
+   "bytes": 71035
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/impressum.html",
+   "file": "impressum.html",
+   "sha256": "e3f6a2fea4d89756b6dd8472dd8d91ba644f8a1867022e6f70201e528d2c9745",
+   "bytes": 50858
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/index.html",
+   "file": "index.html",
+   "sha256": "1a04016fdf193b81258740b71ee8b93ef4c1006dcb56230bad33d50ba11bc9b8",
+   "bytes": 84678
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/projektmitarbeiterinnen.html",
+   "file": "projektmitarbeiterinnen.html",
+   "sha256": "8e78883f0db8e80104a74f6d073472e19ea99df167782bea96eda05331ac354a",
+   "bytes": 79893
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/projektmitarbeiterinnen/nachruf.html",
+   "file": "nachruf.html",
+   "sha256": "313e996401a217bc7aec808afd6b1db270e2d07c0c8c155583337ebe075ec6e3",
+   "bytes": 70685
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/en/haskala/sitemap.html",
+   "file": "sitemap.html",
+   "sha256": "dfa291249d59668ceb2adb093a0a91d027db0cf55540703642bd7abda395b207",
+   "bytes": 57336
+  },
+  {
+   "name": "potsdam",
+   "ref": "inputs:haskala-net/potsdam-2026-11-12/manifest.tsv",
+   "file": "manifest.tsv",
+   "sha256": "191751462fc755a38efe240a80b93972080b58825f48a647b1edf838cc4ac1c9",
+   "bytes": 24518
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/cdx.json",
+   "file": "cdx.json",
+   "sha256": "00747d34afedcd3cf95fd0af90c6313d0adfc51efe963c246b95495328c08e74",
+   "bytes": 261410
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/manifest.tsv",
+   "file": "manifest.tsv",
+   "sha256": "d0da28b8b4ca31f516e56f2efd2f060aaa061e580cb24fde33649f0218567aab",
+   "bytes": 106371
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-1.html",
+   "file": "page-1.html",
+   "sha256": "3a6eb6840e42dedd3b3656ae17186aee7db2e3503df28a10d0debfc61697dd82",
+   "bytes": 4967
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-10.html",
+   "file": "page-10.html",
+   "sha256": "067df7d22d4d3874ae302a9704a77a17cd5a6c26f29fd93b76d9547e326e1349",
+   "bytes": 13636
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-100.html",
+   "file": "page-100.html",
+   "sha256": "b650897fe48327617122ce65289ada4f3b8766d0962c64130c306ab9ce6c25a1",
+   "bytes": 121974
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-101.html",
+   "file": "page-101.html",
+   "sha256": "1ec4dc3b2e20e7b3c05e6253def59f31a04e5bd3894bcfb7480f9c0c2d150930",
+   "bytes": 121980
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-102.html",
+   "file": "page-102.html",
+   "sha256": "ce46d5be2fd42fde59f90cbe203b85c25b4821253a49023c03c6868571c51323",
+   "bytes": 176249
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-103.html",
+   "file": "page-103.html",
+   "sha256": "5bd589e833946bb1202b39a3aaa526d77bc01247967b521f66bfad7b48a8de12",
+   "bytes": 121980
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-104.html",
+   "file": "page-104.html",
+   "sha256": "b2901352b8119afd5d36b9a78aa7b3a95e7c1854b63b805c99a39c29028ba804",
+   "bytes": 121978
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-105.html",
+   "file": "page-105.html",
+   "sha256": "b3bc5fef6a744fbc6e66cefb8aa6c7a11f95ae7d67e7750dd6030827d16fdcf1",
+   "bytes": 121975
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-106.html",
+   "file": "page-106.html",
+   "sha256": "c4eb5c7f2e3f45a342349ebc65305064f0e74183fb48acfc60d248d7eca9c38d",
+   "bytes": 175851
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-107.html",
+   "file": "page-107.html",
+   "sha256": "40711afc4dda888dcbebb8554042553da27ff8facf8befdae254c73b2f0b5d57",
+   "bytes": 121974
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-108.html",
+   "file": "page-108.html",
+   "sha256": "c2859b7ce68d8a538b11f1018f1b5cd9f9996d7b5117e027eb75b3afdc3bcd9d",
+   "bytes": 121977
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-109.html",
+   "file": "page-109.html",
+   "sha256": "0414523f21fa40609926b7a452130a7000ad35f243e0f2320c775f1aa98842dc",
+   "bytes": 121980
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-11.html",
+   "file": "page-11.html",
+   "sha256": "ab193bfe9d5cd8f149df4641f84084a5e13c5b386b630acf6bff36d42a9731ab",
+   "bytes": 13484
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-110.html",
+   "file": "page-110.html",
+   "sha256": "62d8407d9a8c11fe00b6946652f7b61b5d83e17983dcb3d45bf53be7d9fe862d",
+   "bytes": 121977
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-111.html",
+   "file": "page-111.html",
+   "sha256": "fc7cd23310d7103652257199a9559e1f74d25f68660e37e85fe14fde3f7de583",
+   "bytes": 121976
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-112.html",
+   "file": "page-112.html",
+   "sha256": "f890d5bced30a446c510c8e4959754eb73ca551e185fdd721c09712eb2435721",
+   "bytes": 121978
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-113.html",
+   "file": "page-113.html",
+   "sha256": "b88d7f316643657494103855eff8f21fdccef8aab1c522c018c479650cc6732f",
+   "bytes": 121984
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-114.html",
+   "file": "page-114.html",
+   "sha256": "ab958e54361041f951211a3d7f8193bd5a445b9609057bb80c96c30bc6754c4f",
+   "bytes": 174242
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-115.html",
+   "file": "page-115.html",
+   "sha256": "f09620fd760d082ab65158ae1d89e90da17286b8467637a9d28135b463bceec5",
+   "bytes": 121986
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-116.html",
+   "file": "page-116.html",
+   "sha256": "2047786de240d1110a0b8c9146f6f93daba83a3a0976f667e8ea62a98de82b2d",
+   "bytes": 121978
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-117.html",
+   "file": "page-117.html",
+   "sha256": "240471ed536264f03b287ceedea11819e95ad06c2ff51405c45bf6fba947a0f5",
+   "bytes": 121981
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-118.html",
+   "file": "page-118.html",
+   "sha256": "34e741a81ae48d3f077d4ea99b12cb6a5eeca28ab6abdd64c238233edc088bcb",
+   "bytes": 174214
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-119.html",
+   "file": "page-119.html",
+   "sha256": "a3fd4fba0e06d996a59074fb9b5169cd084bcf302caa77c7d44bee2ea6e35232",
+   "bytes": 121980
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-12.html",
+   "file": "page-12.html",
+   "sha256": "8f91a3ebc34c9aba3ccedc84dc9e9853af1400f63d47970d676541ca92d6326b",
+   "bytes": 9814
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-120.html",
+   "file": "page-120.html",
+   "sha256": "f18d9cd564dd614a1a6892d92ff053f21f455a15ecd2ce056d05adc26c81a401",
+   "bytes": 174219
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-121.html",
+   "file": "page-121.html",
+   "sha256": "1981ff06af14f5a2c8728750875474e1a0124ef7061ae7514637a664d6bbcdb6",
+   "bytes": 121976
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-122.html",
+   "file": "page-122.html",
+   "sha256": "1a98aef9664daad8329dcaaa329d9fbf86ecd119397874928822d603d091721f",
+   "bytes": 120353
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-123.html",
+   "file": "page-123.html",
+   "sha256": "aeb92fd66725c47320017340112775564ab73b728e6dbcfc0f54acf8a0e5c97f",
+   "bytes": 128071
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-124.html",
+   "file": "page-124.html",
+   "sha256": "eb1a47c2e897db965ae9d7283e4ea0c100d76d6cf3095649531ffa130dfbea88",
+   "bytes": 120045
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-125.html",
+   "file": "page-125.html",
+   "sha256": "e4b2c8d27e583b9ef1186dc91e711ac41755b7802478ab0010e80c1b1e214267",
+   "bytes": 127190
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-126.html",
+   "file": "page-126.html",
+   "sha256": "b2c9e9bfbdcc11beb3c8cdb8fe99d2ebc266f117467974230cb8440c30e4d48d",
+   "bytes": 112231
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-127.html",
+   "file": "page-127.html",
+   "sha256": "874ffae35bc6a7bd2507e341a8bc03cff18358ded25db530313aefb05a27ae33",
+   "bytes": 124296
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-128.html",
+   "file": "page-128.html",
+   "sha256": "625845c3cba5dffb4fc904851d21c3b48c33938d96b80f7bd51b1a1b6676950a",
+   "bytes": 136302
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-129.html",
+   "file": "page-129.html",
+   "sha256": "473b2502d58be1ca6d50d0872d4f25ddff8a5971e6f0a7d32e4f4958a35332e6",
+   "bytes": 138613
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-13.html",
+   "file": "page-13.html",
+   "sha256": "068ba5aabf6add670588661f9b9e09b0a5e96323e7cd289168feed8471c7442e",
+   "bytes": 15978
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-130.html",
+   "file": "page-130.html",
+   "sha256": "56bb77a7d12cc23def1be7f797aa15ccdf8a8e55d9b9652575afb5f0480d3583",
+   "bytes": 120350
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-131.html",
+   "file": "page-131.html",
+   "sha256": "1a87e114758cda7e02f81a761a814252ecb5cf8e9ec820de82b8050139087485",
+   "bytes": 127568
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-132.html",
+   "file": "page-132.html",
+   "sha256": "2a41bd7a922c3525eac6c9984c979369b02a40747be2f446caf6bc4e7a79441e",
+   "bytes": 133640
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-133.html",
+   "file": "page-133.html",
+   "sha256": "62a5e0d31ce49d980b4eeb7fb64a7152dca064e3550e28b4091484b0c08c4c38",
+   "bytes": 168611
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-134.html",
+   "file": "page-134.html",
+   "sha256": "fa575ee1a346e185c3cbdeae87a5cfef2c38b91d654a745affc25986b0342621",
+   "bytes": 145045
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-135.html",
+   "file": "page-135.html",
+   "sha256": "af86f1cbac91ab6fb2b7aa0dedcc881d50dc4e255cc4accf8ffa7c8ef860537d",
+   "bytes": 123513
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-136.html",
+   "file": "page-136.html",
+   "sha256": "33a18c81c951a2d747f55f477166cfb09317861035451dbd4a8f57a83f04ea41",
+   "bytes": 124757
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-137.html",
+   "file": "page-137.html",
+   "sha256": "7e8059d2bab793c14077b1c15f714ca9d57e4bd25085b8d8bc7374b0c5188b85",
+   "bytes": 131978
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-138.html",
+   "file": "page-138.html",
+   "sha256": "0ef3b4a9dd00fde5d0681eed6cc575b86a73746169272f91b383a56ab60f0723",
+   "bytes": 122462
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-139.html",
+   "file": "page-139.html",
+   "sha256": "4d6f6311bab5378627aaf4d9b2c57b9d92ea36576cbfe46626961215c49b22b0",
+   "bytes": 119536
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-14.html",
+   "file": "page-14.html",
+   "sha256": "bc988ad223a4fa5482a994edfe0292237b3dc5829811cf24b4057f1772da5ac8",
+   "bytes": 13519
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-140.html",
+   "file": "page-140.html",
+   "sha256": "1958df792d6fb0985962cd63bdd8665f19d03048fdbdd33ef18ac87beb26c403",
+   "bytes": 121161
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-141.html",
+   "file": "page-141.html",
+   "sha256": "7b1e6bb80ce4dd743aa50c8ba40d5c689a14fe305fe931aea837cdc835e94e9d",
+   "bytes": 120382
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-142.html",
+   "file": "page-142.html",
+   "sha256": "a2adf93befdacf470fd244ed069cd85b1c8dadb731bea37afff43aa7910760f4",
+   "bytes": 119649
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-143.html",
+   "file": "page-143.html",
+   "sha256": "70a8c44d876097e8d8581eead8cf7abc56cdab7adec28e5fad4dd7cbcc9a6783",
+   "bytes": 122392
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-144.html",
+   "file": "page-144.html",
+   "sha256": "a28bff02b4c602fd0fa25818aa3ab5b0d7885a4c04103b07a265f7a7abef02f0",
+   "bytes": 122028
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-145.html",
+   "file": "page-145.html",
+   "sha256": "e2ea1c367589f8e0a2ac31229b6f0bb3534a67902e632ae0aa9908182eb54520",
+   "bytes": 119576
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-146.html",
+   "file": "page-146.html",
+   "sha256": "692ec81b38499e16f157bbdd3391b8419da9fee18f19533a834e3450b4fc876c",
+   "bytes": 125448
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-147.html",
+   "file": "page-147.html",
+   "sha256": "02f1a832cd9614038f33911fb0b21451cba7ece6af6fed729b4322feabea7ca9",
+   "bytes": 119504
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-148.html",
+   "file": "page-148.html",
+   "sha256": "38759c50faee62e2c91c4f30b35413e95eb16e8b31148e991b397ffc49f57f5d",
+   "bytes": 127784
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-149.html",
+   "file": "page-149.html",
+   "sha256": "1a68672aa5f2acfb2eaccbd972286c0912d80d048ba1b3153a3e56f182fefe5d",
+   "bytes": 120380
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-15.html",
+   "file": "page-15.html",
+   "sha256": "7a44f154decbd1dcf0682e6d50fc761c7510153f2980a5985198d6f4b1e03260",
+   "bytes": 10042
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-150.html",
+   "file": "page-150.html",
+   "sha256": "6082e3affcb0bec88098d99d2f27c99522e6d5c8507966be768f512a9dc93d5b",
+   "bytes": 163544
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-151.html",
+   "file": "page-151.html",
+   "sha256": "835fbd5bb654d0e9f4cf34c667f21c69cd4e906df93a3f2ed4e68c010a59c516",
+   "bytes": 122224
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-152.html",
+   "file": "page-152.html",
+   "sha256": "9f219e561a9fc8640377eef12e5051d5f3ce660230be036691fa2fc860b6d735",
+   "bytes": 120688
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-153.html",
+   "file": "page-153.html",
+   "sha256": "3eb432d7753c5a7076a308417923c255fad14474edecda1462bd9a1ad5b15e58",
+   "bytes": 120513
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-154.html",
+   "file": "page-154.html",
+   "sha256": "518eb18fbcbdca7491282634519e2186e15d70dc5de2833ae55696a5171744b3",
+   "bytes": 117851
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-155.html",
+   "file": "page-155.html",
+   "sha256": "dca4352e3e3691426c381a1933dc693f2cbbbb20bef9423c46d4f9abd88bfa74",
+   "bytes": 119491
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-156.html",
+   "file": "page-156.html",
+   "sha256": "649a4a18f41d921ff4c196b0cc29179f683b483555e459cfce75d45e0adcbe60",
+   "bytes": 116612
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-157.html",
+   "file": "page-157.html",
+   "sha256": "0a20a2ae7e76a6d59d8192db7c80e097991770b92d323354d41e422fb0b1170b",
+   "bytes": 112231
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-158.html",
+   "file": "page-158.html",
+   "sha256": "27e1bf7f16838eb3fa71e6604c7c36d4d8e9a5c041052bae36dd99f006423924",
+   "bytes": 125528
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-159.html",
+   "file": "page-159.html",
+   "sha256": "25b629d2973f64daaa2bdef5158d8d7ea6751f850fb157398615da131c52b9a2",
+   "bytes": 124204
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-16.html",
+   "file": "page-16.html",
+   "sha256": "c7ea92d60d570cc4401205f18223f97f1a499be3a8d1dee6053711e2a9b4fb0b",
+   "bytes": 18261
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-160.html",
+   "file": "page-160.html",
+   "sha256": "0764a273c7383e9257d50baf59d26ead5ada1492d80c3ea7fa38bbfb37d5567c",
+   "bytes": 125619
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-161.html",
+   "file": "page-161.html",
+   "sha256": "99a71140aab9147130944b8fa98337242a0b3253fa5584557b7d12202fcbb0be",
+   "bytes": 122707
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-162.html",
+   "file": "page-162.html",
+   "sha256": "3c40a5df6977c742ecf2aeb002758e054f82e4945f11feadc948e1c1c7762f65",
+   "bytes": 122567
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-163.html",
+   "file": "page-163.html",
+   "sha256": "7588315085ded87bdd2c1c1be6e8c7bd4b01edaf3c05a8de39c0343fda90e1f3",
+   "bytes": 117988
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-164.html",
+   "file": "page-164.html",
+   "sha256": "35b490b4f59cc84267dca4bfa37a8f47ed083b1a8b6422196af8a848921a0876",
+   "bytes": 112581
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-165.html",
+   "file": "page-165.html",
+   "sha256": "1fb205f56c2142524598b20831266389e7e734e32e2c899f4db9f4a9ac579c5d",
+   "bytes": 120727
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-166.html",
+   "file": "page-166.html",
+   "sha256": "22a18b70707b5d00d3de27c9899fd5bf36afcce8fbc091f4cae87c05be720999",
+   "bytes": 122075
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-167.html",
+   "file": "page-167.html",
+   "sha256": "a21221e89621fb169b98381991761bf6be4d8256c037eb32f7dfb42562cbdac1",
+   "bytes": 120286
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-168.html",
+   "file": "page-168.html",
+   "sha256": "5afe7291787659bc721e852be1bd9782869cb351b3d318e0a5f7679f2ea970b2",
+   "bytes": 125613
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-169.html",
+   "file": "page-169.html",
+   "sha256": "801a916c7b27216bb664f19ec6f23c16e6e1860ab1cdd2389d3a89621d34e81e",
+   "bytes": 122161
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-17.html",
+   "file": "page-17.html",
+   "sha256": "62332908a0ac2c7601e4c6647db9a43f1ab1c35cb04f013fef888ca49a3bab16",
+   "bytes": 15175
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-170.html",
+   "file": "page-170.html",
+   "sha256": "34b1405738f0b988bf3689a03d2107ab4c30eff55425a262784bc83c0c32a1c7",
+   "bytes": 121954
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-171.html",
+   "file": "page-171.html",
+   "sha256": "29839084fd53fd35e931fa4d056ccd0b7c4934a4442c199fe33eb0111e89dc61",
+   "bytes": 126882
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-172.html",
+   "file": "page-172.html",
+   "sha256": "90bf6dc007053d16c133085bc71992d2c884ccb8c701e7ed715e2545cbc13d53",
+   "bytes": 117827
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-173.html",
+   "file": "page-173.html",
+   "sha256": "6474d9b52ef379760b38cbc0bd37280bd52f630c472ce01e64bb207dedbfac67",
+   "bytes": 123325
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-174.html",
+   "file": "page-174.html",
+   "sha256": "d1cc1387dbe32041fac534ea04e50da6de0db24658af21399f9205527a11952b",
+   "bytes": 122527
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-175.html",
+   "file": "page-175.html",
+   "sha256": "8b46f43eae3b28a12e7f12977f2ff61ad30a558be04852b2c2aad531b718e053",
+   "bytes": 121063
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-176.html",
+   "file": "page-176.html",
+   "sha256": "9b85112a3acf79bc7f50d2cdeb36c12178ad1b30ec6222b90b2958cf6f81a22d",
+   "bytes": 140136
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-177.html",
+   "file": "page-177.html",
+   "sha256": "b7dcf040578c8f4cf0a5202628b45395521902459e89c3a64a824e0c2893fac7",
+   "bytes": 120682
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-178.html",
+   "file": "page-178.html",
+   "sha256": "b2968fc8f19186c22039fe31c4a96a76dbfb4ec816b5c2a54528a79b07111d23",
+   "bytes": 64637
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-179.html",
+   "file": "page-179.html",
+   "sha256": "b4f49cae2300ecb29a5ddd620b71985bf47523509980b7c1bb19a9d6b5a488a3",
+   "bytes": 125497
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-18.html",
+   "file": "page-18.html",
+   "sha256": "766316fe719c978ff34199f319d7b4f6c894a0785edeb2740c60b8f761741d0a",
+   "bytes": 9772
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-180.html",
+   "file": "page-180.html",
+   "sha256": "d00c85c0138ccba41745f6f7b29014017362f6c4d013043ea9bd049000a08ba2",
+   "bytes": 131151
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-181.html",
+   "file": "page-181.html",
+   "sha256": "74a75b7940b858d8f5879109f1b82bf51c5f4b1d7ccc62e3ff41fa16bb5617fd",
+   "bytes": 160967
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-182.html",
+   "file": "page-182.html",
+   "sha256": "adf377f4741d7aa8c76623638d39aee4457b4e1e182cecdf2dab9d1a592bddcf",
+   "bytes": 116958
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-183.html",
+   "file": "page-183.html",
+   "sha256": "c343d4f56c85bf19b24da53e985951135fbb1fe9f7796f91e5c3d23c10baeb4a",
+   "bytes": 117708
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-184.html",
+   "file": "page-184.html",
+   "sha256": "8f8179f6bde6a766efebc8709fc3c4fc6fbcdab1a7f204ef007940b8e924a396",
+   "bytes": 119373
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-185.html",
+   "file": "page-185.html",
+   "sha256": "3800d1d2b75bf6401b02f5315736b1f190de07bd0d4adc9a74d02a4336980a09",
+   "bytes": 115515
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-186.html",
+   "file": "page-186.html",
+   "sha256": "d6693654079e7e9e53050f17c7636d677528253dfb120d51fe7b929007ac1fd4",
+   "bytes": 120265
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-187.html",
+   "file": "page-187.html",
+   "sha256": "07bfc9da3e452944a44908aabcdc3889c5ba08a1dd1a6081cd77aa53977c423c",
+   "bytes": 118091
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-188.html",
+   "file": "page-188.html",
+   "sha256": "f60eccdce5cbd1c426522143054f0e51aa874336642a0945d0da541de9e7715d",
+   "bytes": 117701
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-189.html",
+   "file": "page-189.html",
+   "sha256": "4e346289999ba4f0d2c18869e36d9d3f2a6dfed7890f819acac6b16a3b947f39",
+   "bytes": 67146
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-19.html",
+   "file": "page-19.html",
+   "sha256": "97ca505b7459c196636bee3de1ae236a96187cf2b68fd14ce6b31642b27e3784",
+   "bytes": 74001
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-190.html",
+   "file": "page-190.html",
+   "sha256": "6459a791895b924da1d5eeddddd055edb4f1cf7c1e2b8ff71901b3f1f04303c9",
+   "bytes": 66268
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-191.html",
+   "file": "page-191.html",
+   "sha256": "332df5edb876e8cbdb634aa2a0a0d22d50957f94d2945f48a7abc749834c94ff",
+   "bytes": 66290
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-192.html",
+   "file": "page-192.html",
+   "sha256": "5cbfe13e75c4b094e9c3dff610388233ade0776cfe533e09d4af4fb9976d9992",
+   "bytes": 67229
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-193.html",
+   "file": "page-193.html",
+   "sha256": "2505e950875f35ca48bf3d7953f32b2f37d3df9f1a9f4ce62f3fcf8b746452c9",
+   "bytes": 67195
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-194.html",
+   "file": "page-194.html",
+   "sha256": "0c6fedb2ccd3e35d0aa68aa80a5a2686e37e19f1dc991390796a3f0b3c602f40",
+   "bytes": 120294
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-195.html",
+   "file": "page-195.html",
+   "sha256": "3b9708bfcfb52885056758ad5b63df7f84ac0a31c18f409dc0577784e4ce5f1e",
+   "bytes": 119643
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-196.html",
+   "file": "page-196.html",
+   "sha256": "637b6b327e4816558825b3789294701b037d4feedc2ec4a00aa8a9e917b1e55f",
+   "bytes": 56717
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-197.html",
+   "file": "page-197.html",
+   "sha256": "9e6fbfbd8bb604e0e9813d8f75c19151a54c3adb12e52f74a11c6510a838c65a",
+   "bytes": 43474
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-198.html",
+   "file": "page-198.html",
+   "sha256": "2112b80bee03758037003aafbb283735b9eab798056812f08a1c5664eeff2be4",
+   "bytes": 43750
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-199.html",
+   "file": "page-199.html",
+   "sha256": "82a487b351803f78d9fa709fb8b1ac583b013bf7c5d142ab24f34cdc29a37e7e",
+   "bytes": 40616
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-2.html",
+   "file": "page-2.html",
+   "sha256": "d05e83809231c44ac9eebd064381beeed3e800832e0e9f3639a8f93447f9e76d",
+   "bytes": 809
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-20.html",
+   "file": "page-20.html",
+   "sha256": "2ccadd63b26972827e980d61ec91626bf0b10d6f46c4c3e5ef43c65b09c1247e",
+   "bytes": 18898
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-200.html",
+   "file": "page-200.html",
+   "sha256": "7ad2ea249304e5d48badeeb5cba0e04f598ac61c7453936b2c2bc99a5a5179ae",
+   "bytes": 41197
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-201.html",
+   "file": "page-201.html",
+   "sha256": "a5fbe9f49d491849b22ed902c8c32679189354798b8d843c65d275804870211f",
+   "bytes": 40921
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-202.html",
+   "file": "page-202.html",
+   "sha256": "44a737e6487f28f62374d7b201545bd3a51e67f1e2fad48c95c61a16fbe525a6",
+   "bytes": 38397
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-203.html",
+   "file": "page-203.html",
+   "sha256": "e2af2a037ce45f7d118c8161882efb190bbec8a7bf7e968e718d27f357ab1437",
+   "bytes": 42532
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-204.html",
+   "file": "page-204.html",
+   "sha256": "6fea30e7c393aeba7ce33807de8a23d23340cf85db6ba519a642dbde69d6a5be",
+   "bytes": 42808
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-205.html",
+   "file": "page-205.html",
+   "sha256": "ec23a6278eece508bf545ba732350dfb90ad87b9aa111b4cbb2bab1cdb1ff3f2",
+   "bytes": 39746
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-206.html",
+   "file": "page-206.html",
+   "sha256": "70a850eb9be6ba87da995abb5ed605a43cb1137452075aa84f5ac0e03443673c",
+   "bytes": 47927
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-207.html",
+   "file": "page-207.html",
+   "sha256": "fb63f04f9780720f72292a15c82c5cf8f97b7a46b94a423ba26842a2ad957fd5",
+   "bytes": 39667
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-208.html",
+   "file": "page-208.html",
+   "sha256": "a9d454148dcd39558c43f3ce8eec3b1675e6e916b9e72bad2b91c54b894af21f",
+   "bytes": 38162
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-209.html",
+   "file": "page-209.html",
+   "sha256": "fa6da1b6aab0099aa64b23bec84b38e81fa5f1df453cafa7367c496dcbf5a6b0",
+   "bytes": 48203
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-21.html",
+   "file": "page-21.html",
+   "sha256": "8c6e7362fadc33c955e8c58d48a20d745ccdf1f5ad632dff90105e63b527159f",
+   "bytes": 126973
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-210.html",
+   "file": "page-210.html",
+   "sha256": "0bea966892ee79d767847fef59895ac0564673bd282d5c2337884916140d1b7c",
+   "bytes": 38139
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-211.html",
+   "file": "page-211.html",
+   "sha256": "13dabf78065f39f8f6d39970e2756a23f74d122fa956dae9be615302a6b9a747",
+   "bytes": 46222
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-212.html",
+   "file": "page-212.html",
+   "sha256": "1c8f82edffb9c8f4c445f1432e24e7b21426d0ef8fc3f5f021db612bae6b079f",
+   "bytes": 44595
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-213.html",
+   "file": "page-213.html",
+   "sha256": "8319cf417f6f2447ada57d2474bbe06c6087b51cf6b83382a8db860a29ebe57d",
+   "bytes": 46222
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-214.html",
+   "file": "page-214.html",
+   "sha256": "2d7d0a3ab0be0bd04f48a20b3cdfa0596ae2b165c7fad33b2c8719702972b08f",
+   "bytes": 38132
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-215.html",
+   "file": "page-215.html",
+   "sha256": "5f77b6ac464f2ba8f8b3533edc65b78f820f9c91b40946cfaed6100995804376",
+   "bytes": 41252
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-216.html",
+   "file": "page-216.html",
+   "sha256": "08107df004ff7ee30755db204ca79a89bda40d292eaca2cda9469057e3e6b279",
+   "bytes": 41528
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-217.html",
+   "file": "page-217.html",
+   "sha256": "f780876dccb5c92bf781aa6810cfee377a46e1490c8a58eeebab418abf1b5aa6",
+   "bytes": 38454
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-218.html",
+   "file": "page-218.html",
+   "sha256": "11999ba337f4ac48596605509c9f44e40a2ccf7ee5127dd244213f3967614a3f",
+   "bytes": 43386
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-219.html",
+   "file": "page-219.html",
+   "sha256": "50bc82788a1478412f64de25768456c87f8d0c3fcc23310906daef0f0ccff7a7",
+   "bytes": 43386
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-22.html",
+   "file": "page-22.html",
+   "sha256": "56e41f8d222d8da89d2c97794d3fc7fc1dae2c8877723047cd97e7acc21a9f1b",
+   "bytes": 147479
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-220.html",
+   "file": "page-220.html",
+   "sha256": "576bc54f4833251af1a5145abef1c693a9961281c1ced9a1d3f1f99b5608ad86",
+   "bytes": 40485
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-221.html",
+   "file": "page-221.html",
+   "sha256": "d8d16279883713e3708f1d13fde0009f9e1a142b0462eb111e7567286c3d0786",
+   "bytes": 42186
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-222.html",
+   "file": "page-222.html",
+   "sha256": "07498ab4e58b31ef2ff3318cc3be33bf53189488d0cb18ef9e669a466ab81568",
+   "bytes": 39425
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-223.html",
+   "file": "page-223.html",
+   "sha256": "e55415658dd7b9ebfc04a0fb75b239cad0bf4d9146e9097d02591ad378c6c4ba",
+   "bytes": 52057
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-224.html",
+   "file": "page-224.html",
+   "sha256": "934c10a4a192d1a7f4014d151ac246cba52f9ab836b7a14888838fb60c547377",
+   "bytes": 52051
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-225.html",
+   "file": "page-225.html",
+   "sha256": "c33a3682b8ae6a4b04189c93d0308ad8d550fb210c5f4e7910f529ad43ad73b4",
+   "bytes": 41223
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-226.html",
+   "file": "page-226.html",
+   "sha256": "1070b28e3fadb2394fcb8b9e5f40f89c0b74a820f50246332d2c8d719d9efac2",
+   "bytes": 38149
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-227.html",
+   "file": "page-227.html",
+   "sha256": "8a6df84981675e6761bd8dbc903317b96e6d1110b30cd4e884d37a784abc7e86",
+   "bytes": 13773
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-228.html",
+   "file": "page-228.html",
+   "sha256": "757daf6a76f8131de0be480c9226f576ff4e0048308c9d60f0f949ebd60f7e66",
+   "bytes": 9573
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-229.html",
+   "file": "page-229.html",
+   "sha256": "b630216a1544046e064c8d7700415c2a7557ea8e9f2eb0ebc5cc4d0635853bf8",
+   "bytes": 9787
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-23.html",
+   "file": "page-23.html",
+   "sha256": "d6e50621eb45d65d7633a30d5597dc29a08a0b12b5c85f4a10c8021aff394a1a",
+   "bytes": 146960
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-230.html",
+   "file": "page-230.html",
+   "sha256": "07e5f0e0d72c4219691723d465304344b53e006a9f6248777ff3bfedd7ad366c",
+   "bytes": 9946
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-231.html",
+   "file": "page-231.html",
+   "sha256": "5d5dc6489ef3a1d1ea3eb7e706bfd09385a9a151e884107bfa946ec23eda30d5",
+   "bytes": 10171
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-232.html",
+   "file": "page-232.html",
+   "sha256": "dd8590d616b6bef25f919d63d8714a113054ecff57bc16ec0ce5e2780597c45a",
+   "bytes": 9904
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-233.html",
+   "file": "page-233.html",
+   "sha256": "97b6e3061adac3a01b8acd1c041849b802593f70f3b3cc75374b5abbca8ae5d8",
+   "bytes": 9505
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-234.html",
+   "file": "page-234.html",
+   "sha256": "f79d7f01b139ec432974fb1ea08849e576492781aa469ce0baf6f3f1fb1fcd4c",
+   "bytes": 9656
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-235.html",
+   "file": "page-235.html",
+   "sha256": "09904173a5b52b09e740f13328f8a0886853ab774e5b6ff1ae972110fc784570",
+   "bytes": 9652
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-236.html",
+   "file": "page-236.html",
+   "sha256": "33165c3c9e6f34cb79196f0611451e1ea9679d4292f7f1e4ac297aba00e6848b",
+   "bytes": 10112
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-237.html",
+   "file": "page-237.html",
+   "sha256": "5e15d5231a8e1eff4ded92f8dc0ad6f8ccd8386af3774b19dbbd82a21a682991",
+   "bytes": 10572
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-238.html",
+   "file": "page-238.html",
+   "sha256": "d291c9623ded7bda47083f23062dbf41270cd3ff2b76c62c5b15f833f20962b7",
+   "bytes": 10252
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-239.html",
+   "file": "page-239.html",
+   "sha256": "2e5a47055bb44617814b12a3960973e1def962906655a9aaf5b4141cc75b5d00",
+   "bytes": 10236
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-24.html",
+   "file": "page-24.html",
+   "sha256": "d0f1a85cc087dc564da26bed474b1f4ec56de29d3701c1d0e094f612754215b0",
+   "bytes": 9382
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-240.html",
+   "file": "page-240.html",
+   "sha256": "d77338a33e22367eabd8b55a6e68a10ecf5c6812fde752fae0a9bd7e66f370c2",
+   "bytes": 9633
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-241.html",
+   "file": "page-241.html",
+   "sha256": "0f19e7594b769358fcc82c1bd25ac7b4a9734cf72519bee320cc9ddcc348192f",
+   "bytes": 10020
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-242.html",
+   "file": "page-242.html",
+   "sha256": "0d3089b3bdd07f681dfaf88b636359df7bb3d6350c951a364c72fc60466e721a",
+   "bytes": 9763
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-243.html",
+   "file": "page-243.html",
+   "sha256": "3d7566cca3fdb08cbffeba4d4fc98d6b6b129c09342c571594d1ae8fcf892047",
+   "bytes": 11790
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-244.html",
+   "file": "page-244.html",
+   "sha256": "370163f923c5740b9389088aa3eebd3e58f0b468f58a88c3370c4cf5b86ed313",
+   "bytes": 10472
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-245.html",
+   "file": "page-245.html",
+   "sha256": "4f0bfaefda9c80b9092a6ede6ad4690ac11bed8d6755c70e1b4681f1259cbc04",
+   "bytes": 9717
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-246.html",
+   "file": "page-246.html",
+   "sha256": "89d7a778f042e5c7d4f5e3375693ef956635d2f7b062914624f720f95ff144cf",
+   "bytes": 9651
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-247.html",
+   "file": "page-247.html",
+   "sha256": "58f46f9bd289c899a1bc5fc7da93de1b739f1ee2af320dd2f856ca211b972fa8",
+   "bytes": 9770
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-248.html",
+   "file": "page-248.html",
+   "sha256": "19ec336400fb72c295bea6016220584b3db0edd7d48e88f092e1160b380fb54b",
+   "bytes": 10299
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-249.html",
+   "file": "page-249.html",
+   "sha256": "e53a79d450d6683d35f50c7ff88417750ff093227e5feb705be45654bda66598",
+   "bytes": 10127
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-25.html",
+   "file": "page-25.html",
+   "sha256": "804fff887c0b41a46d252ceb5a8581f845598dc3d72dd221b3f13fb2130cebed",
+   "bytes": 9530
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-250.html",
+   "file": "page-250.html",
+   "sha256": "17294cb4605811ee52aa133d342e95cc37d73cfcef9373b29fd03e490d3a1db8",
+   "bytes": 10281
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-251.html",
+   "file": "page-251.html",
+   "sha256": "484f2a793b5c71a7ccb837ca145bfb4c782ffe1f7469e0163cec015db50b5580",
+   "bytes": 9804
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-252.html",
+   "file": "page-252.html",
+   "sha256": "c30c1c47f1e34efff23c8b7e5b40f5f8b0f79da2e64a9f82ee6b552178119ec8",
+   "bytes": 9971
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-253.html",
+   "file": "page-253.html",
+   "sha256": "2abe85b95e1e144dd27ba48e60f56957a0272996f55d1bea7e006a5862d09530",
+   "bytes": 10461
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-254.html",
+   "file": "page-254.html",
+   "sha256": "e143df2f21814efb4aa4681ba51fd6275c1d2f8753dd6455d554a43fe4351f19",
+   "bytes": 10540
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-255.html",
+   "file": "page-255.html",
+   "sha256": "68f8892a1f2df90706f796f8b8f9ab44f6de5251ccc292239655fd3c57274b6e",
+   "bytes": 9638
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-256.html",
+   "file": "page-256.html",
+   "sha256": "0ed628204e640d562f5bb800ffee7a76acc0a8e9b7b50eb79ed4aea8b029bf9a",
+   "bytes": 9766
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-257.html",
+   "file": "page-257.html",
+   "sha256": "46f937727d637130c548a6c9266ebcfc3c3d8eaac1eb04633076a306a64c39bd",
+   "bytes": 10284
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-258.html",
+   "file": "page-258.html",
+   "sha256": "27596672298f6318b9ba3b2ce757fc6a8b0d6a49dab5d53e4f8230c6bdcdef99",
+   "bytes": 9711
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-259.html",
+   "file": "page-259.html",
+   "sha256": "7d0d82928832c13c024bfcfed1b7eb70bf9cd970a80cb9d8e2ea538515d342f2",
+   "bytes": 10116
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-26.html",
+   "file": "page-26.html",
+   "sha256": "0cf8a0f0799545f229d2d7656ce89b2595d16b83c55f479e4e28f4c460e81dcb",
+   "bytes": 9529
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-260.html",
+   "file": "page-260.html",
+   "sha256": "8762652398a7d7c7d0e457e354307c1ce025b6a6d12b39d11b8986810907b085",
+   "bytes": 9963
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-261.html",
+   "file": "page-261.html",
+   "sha256": "21aac8882e2883732d4803ed4ea9a32c93eb9ae2ed7163845c38e162f6565a22",
+   "bytes": 5146
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-262.html",
+   "file": "page-262.html",
+   "sha256": "839fa8523ed05be81847ddcf6b18e5be5b23893f44a995129f6b65649426e128",
+   "bytes": 7779
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-263.html",
+   "file": "page-263.html",
+   "sha256": "9312ec7bf0b0f1dc12e18845ad56cc6f814fb046759d7f710bec5f2c5fec7ce8",
+   "bytes": 6651
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-264.html",
+   "file": "page-264.html",
+   "sha256": "2d7e9cd12d6138138def69e4ce853fd813fa39cd6771c07516ecf0349e74f4f6",
+   "bytes": 7322
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-265.html",
+   "file": "page-265.html",
+   "sha256": "753436de2ca9e2418b10f19a5a34f4efbaecf5e8de6ad94dbed727ffe511ddc0",
+   "bytes": 7960
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-266.html",
+   "file": "page-266.html",
+   "sha256": "9cd7f60c2fbab125d2c1c0c364227a2e923c50f2762f311bb1baa2bdf6ec7376",
+   "bytes": 7320
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-267.html",
+   "file": "page-267.html",
+   "sha256": "0626eb4c858da59589b00a7d4a7cea1523246fd90f230f6bf8883caaed5c7e4c",
+   "bytes": 6442
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-268.html",
+   "file": "page-268.html",
+   "sha256": "e35473972cf318b936398d20c5dcf039b46c4bd7c4e5c14f6c8cefb2bc766756",
+   "bytes": 6303
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-269.html",
+   "file": "page-269.html",
+   "sha256": "12f8719683ffebb49beb4ffbeb8dff637d7620edbeed030ecfd466acfbd71c77",
+   "bytes": 13293
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-27.html",
+   "file": "page-27.html",
+   "sha256": "ce550ecc8f113bf5cf2c64e069666dbe883ba2e4ed537e32fcac2f8a9ad58c58",
+   "bytes": 9588
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-270.html",
+   "file": "page-270.html",
+   "sha256": "3ed2a1c4eec9d8e5af40b3f13edd942af8a23e7dc446045504a30077227c68df",
+   "bytes": 6209
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-271.html",
+   "file": "page-271.html",
+   "sha256": "9c2ccb5191e8dd15aede39cf7cf3e9161443708644cbf7f2310046b1678fce97",
+   "bytes": 595
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-272.html",
+   "file": "page-272.html",
+   "sha256": "1b6879946a7c5d8f61b8b75d15dfe8087e6053606a67ab34b2261897a07d39c6",
+   "bytes": 5126
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-273.html",
+   "file": "page-273.html",
+   "sha256": "b5e85ebc7bcb243d4aeac5592b4c10e05a917920cf0a86f632fb7c10250d88e8",
+   "bytes": 40320
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-274.html",
+   "file": "page-274.html",
+   "sha256": "732d3835ce8fdf41bb04147097429d74e21ad0208130029608e0afaadb9fef13",
+   "bytes": 6088
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-275.html",
+   "file": "page-275.html",
+   "sha256": "0d8f49ac542e7b8752ed8b7b87862b669617e8c8a7fbfefc706933e7598658b6",
+   "bytes": 5116
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-276.html",
+   "file": "page-276.html",
+   "sha256": "eaaecf7fefe4d9b786dbca629323606fd4540d8a19c23eb685e50b2deb37b4b1",
+   "bytes": 12277
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-277.html",
+   "file": "page-277.html",
+   "sha256": "695c98d0c8ee688eda5bf312960b4404d62f885d0fb1fe8a8f345ef9b0bd313e",
+   "bytes": 50573
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-278.html",
+   "file": "page-278.html",
+   "sha256": "2a7c3dca07832e0aeafacbc2c095e17410f0104d0b4bad7c3d3bfee1c00745c9",
+   "bytes": 1609
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-279.html",
+   "file": "page-279.html",
+   "sha256": "cc3cad7d4a715166a81bf4ec73cb5217c3b9d63499f4d344af85611ddba5a000",
+   "bytes": 144052
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-28.html",
+   "file": "page-28.html",
+   "sha256": "22af045f735da4372b768602ca7354f16d428e83212f4c499e9b9262908c9b81",
+   "bytes": 14790
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-280.html",
+   "file": "page-280.html",
+   "sha256": "e470a67064346c09d789a6b832445b7109f8f7184da6242a04e905d50f2ac3b0",
+   "bytes": 13591
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-281.html",
+   "file": "page-281.html",
+   "sha256": "bc3e840207c13b08d9770b877f3cced03b84a64d4507b74f5d5546fe8844e58f",
+   "bytes": 1142
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-282.html",
+   "file": "page-282.html",
+   "sha256": "11771c01a3394c279468e223674a5595e90132483e00063e592a6ce8d7822a87",
+   "bytes": 714
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-283.html",
+   "file": "page-283.html",
+   "sha256": "37680688f10102392d149e0f8c4de9b1004bd66cfcea07711a5892996934039f",
+   "bytes": 833
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-284.html",
+   "file": "page-284.html",
+   "sha256": "3a6eb6840e42dedd3b3656ae17186aee7db2e3503df28a10d0debfc61697dd82",
+   "bytes": 4967
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-285.html",
+   "file": "page-285.html",
+   "sha256": "dfdad7c67f804112bada66d086edf5e9787634603d3c10919e0e670c7c21ef97",
+   "bytes": 3860
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-286.html",
+   "file": "page-286.html",
+   "sha256": "b81519c40c6144ba08748aae715cce39ffc1ed837e2bdc81f682d0a9e65a2bc2",
+   "bytes": 4037
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-287.html",
+   "file": "page-287.html",
+   "sha256": "b81519c40c6144ba08748aae715cce39ffc1ed837e2bdc81f682d0a9e65a2bc2",
+   "bytes": 4037
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-288.html",
+   "file": "page-288.html",
+   "sha256": "dfdad7c67f804112bada66d086edf5e9787634603d3c10919e0e670c7c21ef97",
+   "bytes": 3860
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-289.html",
+   "file": "page-289.html",
+   "sha256": "b81519c40c6144ba08748aae715cce39ffc1ed837e2bdc81f682d0a9e65a2bc2",
+   "bytes": 4037
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-29.html",
+   "file": "page-29.html",
+   "sha256": "64cf5bae7131a2cdbe57a936e554a4bba8b642e5a989bf6e27e3f51672710931",
+   "bytes": 13545
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-290.html",
+   "file": "page-290.html",
+   "sha256": "315038a6407b30a3dcfcd6748b3c323c31f49156806decbdf7c2d7ba2111b1f5",
+   "bytes": 4702
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-291.html",
+   "file": "page-291.html",
+   "sha256": "d68eb175ed26d3850a430b180bea6186196a3f62e21f5bcb0a28bd7f25b22cae",
+   "bytes": 43466
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-292.html",
+   "file": "page-292.html",
+   "sha256": "315038a6407b30a3dcfcd6748b3c323c31f49156806decbdf7c2d7ba2111b1f5",
+   "bytes": 4702
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-293.html",
+   "file": "page-293.html",
+   "sha256": "da4e97c7fbd7152a8f32c3482e67f3931bf32585436f4ed17e7c3a16f2d437cf",
+   "bytes": 113602
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-294.html",
+   "file": "page-294.html",
+   "sha256": "1d503061b3b6d2ec968a90adf310762e3fbe81ee975a24b448da914648f93586",
+   "bytes": 1820
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-295.html",
+   "file": "page-295.html",
+   "sha256": "4847af22c80f6716c149f10ed6cc303bb68a9fc28c9afdd5d2b6f99eedd94f89",
+   "bytes": 507
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-296.html",
+   "file": "page-296.html",
+   "sha256": "c32391d3a269ef5f3baf1480c603833a642e8105302d135b0a42324efada75c6",
+   "bytes": 1723
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-297.html",
+   "file": "page-297.html",
+   "sha256": "25491b598da234540fa752f073743f6db2b20d0a3a364cc057691390f3e9bfd9",
+   "bytes": 6588
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-298.html",
+   "file": "page-298.html",
+   "sha256": "6505b7a8b4229ad9e82b581f8d0d97079c071ef3759a21b30fefa2249b11f60b",
+   "bytes": 8034
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-299.html",
+   "file": "page-299.html",
+   "sha256": "768d53d02ec820a85e7c4e2581f61d08c14bf065e8c44ea46bc832450126b5cd",
+   "bytes": 6627
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-3.html",
+   "file": "page-3.html",
+   "sha256": "8dd56d425e5f5f6487447b6d2acbba70c86c85c603ab4c6cfe8d6641dbd5bf81",
+   "bytes": 13746
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-30.html",
+   "file": "page-30.html",
+   "sha256": "0e7aa6564110d439fb2b95e8a4dc2af432d1779ae8c653caf7cb965c65b03d16",
+   "bytes": 9980
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-300.html",
+   "file": "page-300.html",
+   "sha256": "da6dfc567570326e07b939ba7bf19f43c400149654a9d714bf687ecdee624dbc",
+   "bytes": 7626
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-301.html",
+   "file": "page-301.html",
+   "sha256": "8d01db601e4a737427709a2dc7ae4df27bf0cbbe8e6b6ab00e11bd6d0c19f00f",
+   "bytes": 6530
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-302.html",
+   "file": "page-302.html",
+   "sha256": "88b6eb9f83d3230da930c3b0016c545ed0811bcfc95b0cf46d525d514d63bb7a",
+   "bytes": 6307
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-303.html",
+   "file": "page-303.html",
+   "sha256": "ab9ff4b22ce451fbb87f526fa3ac5bb4d53031fd98ed94f298f83fda8217ff9e",
+   "bytes": 7662
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-304.html",
+   "file": "page-304.html",
+   "sha256": "55cce602da8f098bb361c19082f55c4dbcc185f0bc8205d2175e40ab75b57cbb",
+   "bytes": 7903
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-305.html",
+   "file": "page-305.html",
+   "sha256": "33468d77a25530e70cd09acd52d877073a26c551a8e2ca34e47bffd57785e589",
+   "bytes": 7600
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-306.html",
+   "file": "page-306.html",
+   "sha256": "eb0cd2a67ec4aaa349d3a32310196c794c27baf92491e15fa367a0c830d50222",
+   "bytes": 6568
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-307.html",
+   "file": "page-307.html",
+   "sha256": "6bcc1a136f05f677559dcd758f96ce955ac0ea94ad454ea7adff3c0dce7640e5",
+   "bytes": 7117
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-308.html",
+   "file": "page-308.html",
+   "sha256": "b08152eb7bf6161ee705118c044baae3cb6e8968c308cd44dbd8795847bdbbfe",
+   "bytes": 14282
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-309.html",
+   "file": "page-309.html",
+   "sha256": "260da4b6f39b1d08dffbd88b00cead79bcc40e699d194eeaf4ac3a8cace31bc3",
+   "bytes": 7366
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-31.html",
+   "file": "page-31.html",
+   "sha256": "fbbfde2183997c87119ee94aaba7a84d1157f54a9a4d90ae58af26650da96bbd",
+   "bytes": 28949
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-310.html",
+   "file": "page-310.html",
+   "sha256": "6ff6e20f4a09e88cfcc270091cb88c6122263f746be3eba1c28f001fba6970ed",
+   "bytes": 9962
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-311.html",
+   "file": "page-311.html",
+   "sha256": "2b568e5845937811affee38a43e0e854d4d455fcc513c0786e5ff7b55f9c4f7b",
+   "bytes": 841
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-312.html",
+   "file": "page-312.html",
+   "sha256": "6d8e5cda5a2a81c30366aa7bfc53611e0ae22677df863931c5b0b8194b26bb8f",
+   "bytes": 772
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-313.html",
+   "file": "page-313.html",
+   "sha256": "eb38fe01096c1fc0d4d14654dddf0d049878cac01779fecb82204378528ba114",
+   "bytes": 7283
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-314.html",
+   "file": "page-314.html",
+   "sha256": "b032b761e3c6a57690a581539854a572248e54981b1580d1cb803ff21e58c16e",
+   "bytes": 6827
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-315.html",
+   "file": "page-315.html",
+   "sha256": "c34a604339932d1a89e16e6f43de9e69c6d08c9f0e8b505fd07d6aba17061187",
+   "bytes": 7909
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-316.html",
+   "file": "page-316.html",
+   "sha256": "3c06122644d02b02cd021531e9afde08e19ee13093383e9375a05068be07bc20",
+   "bytes": 7266
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-317.html",
+   "file": "page-317.html",
+   "sha256": "28041996cb8fcedbd22b38b4af2a08caa181a0941e6b1b5cfd9a3e9e1534fa73",
+   "bytes": 6867
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-318.html",
+   "file": "page-318.html",
+   "sha256": "3a0f776539f326146145d56e6445974f5f1ed6596bcbf2a26ce8ca4d0f82e665",
+   "bytes": 6394
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-319.html",
+   "file": "page-319.html",
+   "sha256": "6cbca20a1920031c7d861f0f0ea563c064d641d71cb6a9ff0bc1425ac6275c7d",
+   "bytes": 6209
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-32.html",
+   "file": "page-32.html",
+   "sha256": "f72dc32aaf45ffc768b7eb63c2ab386888e372dec95dd5c684365581bc7dead9",
+   "bytes": 23160
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-320.html",
+   "file": "page-320.html",
+   "sha256": "d9ba20bd04bf46617593ce9ff49a889ddd95742c6105ccb8428d99b4e6c19faa",
+   "bytes": 729
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-321.html",
+   "file": "page-321.html",
+   "sha256": "fd5110596075c58fcd4cdc502486f616903743b13eba430ba416df36021cedf9",
+   "bytes": 17851
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-322.html",
+   "file": "page-322.html",
+   "sha256": "568174722e11dd8aba7e31340303a2b7a3ee0da84ba351ab4d68a2533147b082",
+   "bytes": 1993
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-323.html",
+   "file": "page-323.html",
+   "sha256": "c844e0906e533628d62d993dde68465ef5cde1123158dc8123c62436e97eca39",
+   "bytes": 422
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-324.html",
+   "file": "page-324.html",
+   "sha256": "1e235c5779c06433d8aa672bb56a459daf0f1c1d49d5e139f27e12186c22143a",
+   "bytes": 951
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-325.html",
+   "file": "page-325.html",
+   "sha256": "f2db3217ba65292ad32bcff4bbcba1c3f045bd680b13270cbe921c910f4266f5",
+   "bytes": 1058
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-326.html",
+   "file": "page-326.html",
+   "sha256": "f42c164db0ce12ba15f73ba41cc8e39decb2c239d614f82f6607f9039967c813",
+   "bytes": 855
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-327.html",
+   "file": "page-327.html",
+   "sha256": "40e5fe0aa1146cbba7532c0402556128c3b9bc9a1f548321d68065c4525c5f88",
+   "bytes": 3786
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-328.html",
+   "file": "page-328.html",
+   "sha256": "4ab7c4fb4a9a67ce80c15dc49084a433ee29527accb0544aa5a408db6b454c95",
+   "bytes": 62001
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-329.html",
+   "file": "page-329.html",
+   "sha256": "2098b90d5c929c783ed0cddea0596dc32415f6a039c6352f3a0e8622ab10c730",
+   "bytes": 489
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-33.html",
+   "file": "page-33.html",
+   "sha256": "3d3b04efd2a27504155835546b59a5652312b8fefd746778edac0250ca762e17",
+   "bytes": 36358
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-34.html",
+   "file": "page-34.html",
+   "sha256": "e7427986d00175844adbaa58efb0fd06dd9979a83c11dae2b47dde2e0b1f459f",
+   "bytes": 10440
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-35.html",
+   "file": "page-35.html",
+   "sha256": "497761e4b6068da7a0a3e36c11798ce16ed53c410312b97b74655faa1f5083b5",
+   "bytes": 19721
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-36.html",
+   "file": "page-36.html",
+   "sha256": "0356241c5f807261ea19238b5b812bc2776afd9fbbb95a852c335acf39c7b7d5",
+   "bytes": 40975
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-37.html",
+   "file": "page-37.html",
+   "sha256": "6313e627f30e32e21803ff4a0e90cfc80e47065a821cd429e55ae3dcbbab7180",
+   "bytes": 54745
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-38.html",
+   "file": "page-38.html",
+   "sha256": "c8b6bcf9685350835f63eda614051187549346b18196302831a39e59be6fcbce",
+   "bytes": 10120
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-39.html",
+   "file": "page-39.html",
+   "sha256": "cdf42730d2ba41156510867b6d66aca219b23c89150abdf81b399123d200a93e",
+   "bytes": 10107
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-4.html",
+   "file": "page-4.html",
+   "sha256": "7e616b5703604c44073cb2eeea32917bf3980078ee4f06a3d943f6452222445b",
+   "bytes": 941
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-40.html",
+   "file": "page-40.html",
+   "sha256": "1bf92f7a367706bb7049b45a43423bf997e2206e9ff95490ce568353f8c74343",
+   "bytes": 14596
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-41.html",
+   "file": "page-41.html",
+   "sha256": "9456d35c71c74a76fe2a83beb7ee4256495e9f612245802d77d1ac05976b3a4c",
+   "bytes": 9507
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-42.html",
+   "file": "page-42.html",
+   "sha256": "6846fe4231d2ac36126a563cf17ea5d519a16e38384dddd1525eefb46581e4fc",
+   "bytes": 9891
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-43.html",
+   "file": "page-43.html",
+   "sha256": "0124dc8ae147669ccdd18d2b153204b180f775cb86e5bbc593732f9136ed20e6",
+   "bytes": 14229
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-44.html",
+   "file": "page-44.html",
+   "sha256": "57565312efa2b2cc7681c4882664c06112c4950adc7beca3aedd96edea0dd281",
+   "bytes": 36114
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-45.html",
+   "file": "page-45.html",
+   "sha256": "d5a4496c4d4386a755598abc408c42de23e4d4e0b6d53c3e237813b051c2d71a",
+   "bytes": 9634
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-46.html",
+   "file": "page-46.html",
+   "sha256": "110957565736677fc388e361777788a05b0f77c53d159c6efb45d0db8b4eda69",
+   "bytes": 15238
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-47.html",
+   "file": "page-47.html",
+   "sha256": "ecc0f0d37ccc2b65790c4dd9ea7d97210e39e23baaf33d29f870170a6b5d4ce0",
+   "bytes": 11745
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-48.html",
+   "file": "page-48.html",
+   "sha256": "eb3094c2c1a56110984a9e8c0a1c4dd8717a3ca0c40254b62961dc4f4b3fb0dd",
+   "bytes": 10334
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-49.html",
+   "file": "page-49.html",
+   "sha256": "d1fcf8bdc21edf46cd72c21877050ab792a8614c6df7e85f106f7ddc7cb3e1e4",
+   "bytes": 9591
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-5.html",
+   "file": "page-5.html",
+   "sha256": "237d75692d0b54b0e19a9920d24b2f33eaf3a2a94b3e2c058bb48ff8883caed8",
+   "bytes": 1416
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-50.html",
+   "file": "page-50.html",
+   "sha256": "0d462a347bb2562f30d93dcbebe5cf0f3c65d7c10b59517c87ec6dfe9daa576a",
+   "bytes": 13376
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-51.html",
+   "file": "page-51.html",
+   "sha256": "351295a89acc559c813277f6d2d5b223202db7c3fa0a24a71f1ae3bf7fc25922",
+   "bytes": 15979
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-52.html",
+   "file": "page-52.html",
+   "sha256": "0e8c0ae9f3a192fb72ce6fef20e9ad1c38334db10aeed6571e4286d3446316fe",
+   "bytes": 9525
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-53.html",
+   "file": "page-53.html",
+   "sha256": "3954bad9bfac5db25c68e380d5539276771bf4abee1fdaa505510dfa855469e4",
+   "bytes": 16566
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-54.html",
+   "file": "page-54.html",
+   "sha256": "5b1d6b8ad22782684e00ec8bbae1137ed617c2ca102674b3af7fd1a99d4ca374",
+   "bytes": 15839
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-55.html",
+   "file": "page-55.html",
+   "sha256": "49652e5634a45d76c01d1c55705ca093e6ec83db530dbb9dc47007b7101691d5",
+   "bytes": 9641
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-56.html",
+   "file": "page-56.html",
+   "sha256": "7cc2d0b9ef451cd917e972c2621bd339c8beeb62be0e00e85feb7f6551bb05f9",
+   "bytes": 9566
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-57.html",
+   "file": "page-57.html",
+   "sha256": "38cad95762b68caee8218357673af27be3a1cdda4e0e56c33124adfabc1402c7",
+   "bytes": 16029
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-58.html",
+   "file": "page-58.html",
+   "sha256": "d66ed49f3f6831a6f81c9728f18e53e619776c12aba8ed2c31457b0388f0545d",
+   "bytes": 10173
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-59.html",
+   "file": "page-59.html",
+   "sha256": "09ac370d0fe737a5ac87f9281f41660917f0991b2e5c53c6e01d7f7618cd40db",
+   "bytes": 10001
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-6.html",
+   "file": "page-6.html",
+   "sha256": "59dc3b25a39ddafac62683b087a6a28ad50b1fbe2b131588832727bbf0e8e591",
+   "bytes": 9453
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-60.html",
+   "file": "page-60.html",
+   "sha256": "7e2720f34329ebc25ebfd6a412ea507670819748179f2556522ca49db2559e6a",
+   "bytes": 14867
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-61.html",
+   "file": "page-61.html",
+   "sha256": "c029d600db7f61bc92ed0f05488ef4dfbcb95aab4151ea522b32034196ead569",
+   "bytes": 10152
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-62.html",
+   "file": "page-62.html",
+   "sha256": "b4e1827c6f254b3ff2b593032ba4bffbb8ffdef1f323c329189bdb42d1dce686",
+   "bytes": 24858
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-63.html",
+   "file": "page-63.html",
+   "sha256": "fbd6720a3d156a9d4568a8dfbc338526409dfbf26e9d33df79a48e748dcdf8c2",
+   "bytes": 25975
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-64.html",
+   "file": "page-64.html",
+   "sha256": "afcd8e4baeb73bef489dbef22322271a71f2f5eed81a449ce8f8ba190c2e5056",
+   "bytes": 13028
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-65.html",
+   "file": "page-65.html",
+   "sha256": "404f8e21425109cfd6a5f2a5386893acb984eabc5e3f46f756addb96df077b13",
+   "bytes": 9675
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-66.html",
+   "file": "page-66.html",
+   "sha256": "7a982a08baacf732c865072462fe9c927563200ba6163803579bfadcdf4781a4",
+   "bytes": 17934
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-67.html",
+   "file": "page-67.html",
+   "sha256": "31d9dcbcdc109598378c1ce9c462e68e5ba39b855c5270ee24fd7548a8a5dd3d",
+   "bytes": 14193
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-68.html",
+   "file": "page-68.html",
+   "sha256": "55a4fe6326e6ded518e5b47bad7bce90aa8ac7df61077d538eebe34a154db6ac",
+   "bytes": 9839
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-69.html",
+   "file": "page-69.html",
+   "sha256": "15c630c1410ec0a2c4c35cc367c6965af1be6aa00ecf4e9b8f81817dc233e81c",
+   "bytes": 10260
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-7.html",
+   "file": "page-7.html",
+   "sha256": "e0cb61c35257a8a0719be11fea0a57a758b179e6ab37507e8c40ed659fad7d23",
+   "bytes": 9658
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-70.html",
+   "file": "page-70.html",
+   "sha256": "8b833d139a1c758d40760074b486898363c1f77bb5dbf06fbb647f422b273eab",
+   "bytes": 15436
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-71.html",
+   "file": "page-71.html",
+   "sha256": "a04d72d99664c9de1d6f9ccdf6c31f2a0b08c133b9a3ae7ca8bc8cbe91e2c16a",
+   "bytes": 33463
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-72.html",
+   "file": "page-72.html",
+   "sha256": "63b3da5eda76318940e2ee0f96073464ecdb42f3e5872d604aaf5ba3b9bb6dc0",
+   "bytes": 10335
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-73.html",
+   "file": "page-73.html",
+   "sha256": "8b16d0f36d25d45f15eae3f502cf00d70bf891728627fcc022da1744e1e451ac",
+   "bytes": 12177
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-74.html",
+   "file": "page-74.html",
+   "sha256": "f1f008c8c372b33873e6148b66fe90b5ecc9521f34db7d4baf1d3cd6f7412abd",
+   "bytes": 10411
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-75.html",
+   "file": "page-75.html",
+   "sha256": "b5dc18f30b8073e618d145c2ffd318da382f68911b7f169e94ca0947b489e96b",
+   "bytes": 13262
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-76.html",
+   "file": "page-76.html",
+   "sha256": "b04debe793afe70aecba2a187d3401f4989839265a4d9daebbff305d8776b475",
+   "bytes": 29220
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-77.html",
+   "file": "page-77.html",
+   "sha256": "af92e35f84d58a21a182bbe68682e554b4416c05dd171503da2055fe00f2a71b",
+   "bytes": 9512
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-78.html",
+   "file": "page-78.html",
+   "sha256": "695423d3f92c5f38ddb913fca5a947a32190ec491bf57cb3f8e799db3136dbca",
+   "bytes": 11507
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-79.html",
+   "file": "page-79.html",
+   "sha256": "c24fbe1a90f01cfe0831b2678ed3e3afc054448bd0084c01e66e2a3ec5b9f080",
+   "bytes": 9637
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-8.html",
+   "file": "page-8.html",
+   "sha256": "e16a52653da81981bf3df3cc0440d236cc17d137a90c08eb1f5028d2c6e76a36",
+   "bytes": 14678
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-80.html",
+   "file": "page-80.html",
+   "sha256": "d242a15f4a568f47ce069bbc58ded8dd4b3d13fce021244fc5a0a51a8899761f",
+   "bytes": 14576
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-81.html",
+   "file": "page-81.html",
+   "sha256": "01608dab2d668edb6cc1ace71cdf49522403dcbd00035147f64acac66a64c152",
+   "bytes": 24565
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-82.html",
+   "file": "page-82.html",
+   "sha256": "a8587f55121a6f934edbb6416600450e567d1db5b49b29be25ae616d50a56b5d",
+   "bytes": 10155
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-83.html",
+   "file": "page-83.html",
+   "sha256": "12eb87bbb03f691d13eb2a2758e64e4b8ed4fbcf7cd5ac6862b0153db00a5524",
+   "bytes": 10221
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-84.html",
+   "file": "page-84.html",
+   "sha256": "06b224c393476392a7812cb261b84de6f741fdcf2c29e0b09fd73469eccfca87",
+   "bytes": 11766
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-85.html",
+   "file": "page-85.html",
+   "sha256": "2d4e7da7447d02c43605ff517fb340fd3c753343aa8eadeb582e97572d49e168",
+   "bytes": 9582
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-86.html",
+   "file": "page-86.html",
+   "sha256": "4cf847977318f75704b6beb6110cfa9d856d1e500d23213cbc53aa0c69ae215e",
+   "bytes": 13472
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-87.html",
+   "file": "page-87.html",
+   "sha256": "5f5c83dc0fd998282733f69060a83ed60429c4b7dada7228d47b5fe944d24f91",
+   "bytes": 9631
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-88.html",
+   "file": "page-88.html",
+   "sha256": "ad359654d68d56f23e605bcf89972fa3b1076b02ad6602eec55bdc0b9bf04bf1",
+   "bytes": 9981
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-89.html",
+   "file": "page-89.html",
+   "sha256": "3806faf172019bf07ca9319ada242ed840a9904a73811b821973721a168aaa28",
+   "bytes": 9656
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-9.html",
+   "file": "page-9.html",
+   "sha256": "4a9baba067394a245a72fb5635890fbbaa267577e5590ba0388eead65835e8b1",
+   "bytes": 14730
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-90.html",
+   "file": "page-90.html",
+   "sha256": "44b2485f32bdb69fd2a67bdac898eb10d89e56e5701bd635e7e542697952652c",
+   "bytes": 9834
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-91.html",
+   "file": "page-91.html",
+   "sha256": "3b14ff75cda2051b185c544e051bd7189051716005cb2c2b59b0d548c9c88e95",
+   "bytes": 671
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-92.html",
+   "file": "page-92.html",
+   "sha256": "bd691fe799cf53e150c0120aaf43b571f8c6c447184541489522811baab58ff4",
+   "bytes": 1227
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-93.html",
+   "file": "page-93.html",
+   "sha256": "7a184731f0d8d910fbd7addb2264999f096bcbae63a4b3967adb95f2f4178d6e",
+   "bytes": 818
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-94.html",
+   "file": "page-94.html",
+   "sha256": "322a05972b983130077ebf780e3b193477d5e356ebf47fbc7f94bb880cc45dd5",
+   "bytes": 646
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-95.html",
+   "file": "page-95.html",
+   "sha256": "349f1a721e31431e68653e11378d4b28f99698dfc09f6585495abd9001cb8c6a",
+   "bytes": 119643
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-96.html",
+   "file": "page-96.html",
+   "sha256": "4010fadea6cb68a961ffd8cea48b49fa37d96ef0bd5bb2079cdeac42dbea3ece",
+   "bytes": 187259
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-97.html",
+   "file": "page-97.html",
+   "sha256": "71e96b97d2104e6e3a5a889058e0985c532dd08248f494e1b3eb8582483629d1",
+   "bytes": 173098
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-98.html",
+   "file": "page-98.html",
+   "sha256": "65e3d596859f44ea37df4340038ab9d59607ed7fe7c7807a6c69fcfd0026f224",
+   "bytes": 121974
+  },
+  {
+   "name": "wayback",
+   "ref": "inputs:haskala-net/wayback-2026-11-12/page-99.html",
+   "file": "page-99.html",
+   "sha256": "81cc6c4ee6399e4808a5d21fedf2fa5bd4194bf2da2f4561219390ccb12169bd",
+   "bytes": 121979
+  },
+  {
+   "name": "previous",
+   "ref": "haskala/2019-07-01/Haskala_enriched.ttl.gz",
+   "file": "Haskala_enriched.ttl.gz",
+   "sha256": "b024ce78236af00ba1480dd63eff33a5f42e0c22c8c0251b0e760fb7e7d7049b",
+   "bytes": 34911
+  }
+ ],
+ "input_descriptions": {
+  "inputs:haskala-net/potsdam-2026-11-12": {
+   "title": "haskala.net: the pages of the site at the University of Potsdam",
+   "origin": "https://www.uni-potsdam.de/de/haskala/",
+   "description": "Every page below /de/haskala/ and /en/haskala/ of www.uni-potsdam.de (haskala.net, the online lexicon of the Jewish Enlightenment, ed. Christoph Schulte), found from the two site maps by following the links within these paths, saved as served: de/haskala/<path>.html and en/haskala/<path>.html; manifest.tsv lists path, URL and sha256. Fetched on 2026-11-12 by generators/haskala-net/fetch.py (one request per second). The English pages have the German content.",
+   "date": "2026-11-12",
+   "note": "Not published: copies of web pages, kept to make the dataset haskala-net reproducibly."
+  },
+  "inputs:haskala-net/wayback-2026-11-12": {
+   "title": "haskala.net: the archived pages (Internet Archive)",
+   "origin": "https://web.archive.org/web/*/haskala.net/*",
+   "description": "The captures of haskala.net (2003-2018, three generations of the site; the domain is parked now) in the Wayback Machine of the Internet Archive: cdx.json is the list of all captures (CDX API, 1,901 captures); for each of the 329 addresses (url keys) the latest capture with status 200 and type text/html, saved as archived (id_ form, without the archive's frame) as page-<n>.html, numbered in the order of the url keys; manifest.tsv lists n, url key, capture time, original URL, archived URL and sha256. Fetched on 2026-11-12 by generators/haskala-net/fetch.py (one request per second).",
+   "date": "2026-11-12",
+   "note": "Not published: copies of archived web pages, kept to make the dataset haskala-net reproducibly."
+  }
+ },
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-11/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-12T15:28:12Z",
+ "seconds": 1.3,
+ "notes": [
+  "34 persons with a page and 2 of the portraits; 40 articles; works: 811 of bibliographies, 7 about the persons in the bibliographies, 84 of the literature, 8 texts with a page, 6 portraits. 2019: 32 persons replaced, 32 GND links carried over. Archived pages: 225 of persons, 21 of texts and portraits; 761 entries of current works, 55 works, 5 texts and 1 person only there."
+ ],
+ "files": [
+  {
+   "path": "haskala-net-gnd-2019.ttl.gz",
+   "bytes": 632,
+   "sha256": "4adc224fe2a7cb9f7342016b4a1f475b64ef27dc2cd9204cb255028f4948b863",
+   "triples": 32
+  },
+  {
+   "path": "haskala-net.ttl.gz",
+   "bytes": 111376,
+   "sha256": "240813885941f422cde09df34e4ad668d699485d0ef4ad61418f317d677d424b",
+   "triples": 7922
+  }
+ ],
+ "version": "2026-11-12"
+}

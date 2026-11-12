@@ -6,6 +6,7 @@ date = "2026-11-12"
 website = "https://www.uni-potsdam.de/de/haskala/"
 example = "http://data.judaicalink.org/data/haskala-net/person/beer"
 namespaces = ["haskala-net", "haskala"]
+stable = "2026-11-12"
 kind = "records"
 unlisted = "It will be published once the University of Potsdam, which runs haskala.net, has seen it."
 method = ["scraped", "rule-based", "curated"]
@@ -22,6 +23,36 @@ image = "https://mirrors.creativecommons.org/presskit/buttons/88x31/png/cc-zero.
 repo = "https://github.com/judaicalink/judaicalink-data"
 path = "generators/haskala-net"
 
+[[versions]]
+version = "2026-11-12"
+issued = "2026-11-12"
+author = "Kai Eckert"
+commit = "24f6177c27228206013e2743bf1ef43c0ba7f4ba"
+description = "First version: made from the pages of haskala.net at the University of Potsdam and the archived haskala.net (2003-2018): 37 persons, 40 articles, about 1,000 works, the portraits; the beginnings of the biographies and the pictures with their own attribution (jl:Text, jl:Image)."
+
+  [[versions.files]]
+  path = "haskala-net-gnd-2019.ttl.gz"
+  bytes = 632
+  sha256 = "4adc224fe2a7cb9f7342016b4a1f475b64ef27dc2cd9204cb255028f4948b863"
+  triples = 32
+
+  [[versions.files]]
+  path = "haskala-net.ttl.gz"
+  bytes = 111376
+  sha256 = "240813885941f422cde09df34e4ad668d699485d0ef4ad61418f317d677d424b"
+  triples = 7922
+
+  [[versions.files]]
+  path = "haskala-net-meta.ttl.gz"
+  bytes = 5201
+  sha256 = "d654bdba6c86aebb4aa12dcd07050c798d35fb850ff7c3f0297f5aeaf19c9d06"
+  triples = 90
+
+[[changelog]]
+date = "2026-11-12"
+version = "2026-11-12"
+author = "Kai Eckert"
+text = "First version (decisions 0047, 0049): the persons of haskala.net with life dates as the pages give them, the bibliographies and literature (811 and 84 entries), the texts and portraits with a page of their own, the 40 articles with their authors and citations, the beginning of each biography (up to 900 characters) as a text with its authors and citation, the pictures linked with their captions and credit lines; every resource links its page at Potsdam and its archived pages of haskala.net (246); 55 entries and 5 texts only on the archived pages. Replaces the 32 haskala.net persons of haskala (2019 IRIs), GND links carried over."
 +++
 
 The persons of haskala.net, the online lexicon of the Jewish Enlightenment of the University of Potsdam, with their
