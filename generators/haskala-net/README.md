@@ -31,7 +31,8 @@ The English pages (`/en/haskala/…`) have the German content. haskala.net itsel
 - `fetch.py potsdam` and `fetch.py wayback` put the pages into the inputs area; `pages.py` reads a page into blocks
   (headings, paragraphs, list items, figures).
 - Persons from the pages of "Haskala in Biographien": name, Hebrew name and other names, life dates and places and
-  occupations from the header line, the picture whose caption names the person.
+  occupations from the header line; the picture whose caption names the person and the beginning of the biography
+  as resources with their own attribution (`jl:Image`, `jl:Text`, decision 0049).
 - The entries of the bibliographies and of the literature, part by part (the headings vary from page to page); a
   paragraph in a bibliography counts as an entry if it looks like one (a bullet or a number first, or a year, a
   Hebrew year, or an author before a colon); the others are logged.

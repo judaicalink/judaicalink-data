@@ -11,11 +11,11 @@ What is stated (decision 0047):
 - Persons: every person with a page in "Haskala in Biographien" (data/haskala-net/person/<page>), and the persons of
   the portraits without a page of their own (data/haskala-net/person/<key>): skos:prefLabel (the name as the page
   gives it), skos:altLabel (the Hebrew name, the other names of the "auch:" line), jl:birthDate, jl:birthLocation,
-  jl:deathDate, jl:deathLocation and jl:occupation as the header line gives them (not normalised), foaf:depiction
+  jl:deathDate, jl:deathLocation and jl:occupation as the header line gives them (not normalised), jl:hasImage
   (the picture of the biography: its caption names the person, or it has none and is a portrait with the name in its
-  file name; linked, not copied), jl:hasAbstract (the beginning of the biography, whole sentences up to 900
-  characters, as for djh), jl:describedAt (the page at Potsdam and the archived pages of haskala.net),
-  jl:hasPublication (the works of the bibliography).
+  file name), jl:hasAbstractText (the beginning of the biography, whole sentences up to 900 characters, as for djh),
+  jl:describedAt (the page at Potsdam and the archived pages of haskala.net), jl:hasPublication (the works of the
+  bibliography).
 - Articles of the lexicon (data/haskala-net/article/<page path>): foaf:Document with dcterms:title, dcterms:creator
   (the authors as text), dcterms:bibliographicCitation (the "Zitierhinweis" as given), foaf:primaryTopic,
   jl:describedAt. The full texts of the articles (biographies, commentaries, notes) are not stated: they are the
@@ -27,8 +27,12 @@ What is stated (decision 0047):
   part of the bibliography, as given), rdfs:seeAlso (the links of the entry, e.g. digitised copies). Works of the
   bibliography are jl:hasPublication of the person; works about the person (literature, reviews, letters to the
   person, a work dedicated to the person) have the person as dcterms:subject.
-- Pictures: the image files as shown (foaf:depiction of the person or the portrait) with dcterms:description (the
-  caption) and dcterms:source (the credit line), as given.
+- Texts and pictures with their own attribution (decision 0049): the beginning of a biography is a jl:Text
+  (data/haskala-net/text/<page>: rdf:value, jl:abridged, its authors as dcterms:creator, its page as dcterms:source,
+  the Zitierhinweis as dcterms:bibliographicCitation, dcterms:isPartOf the article); a picture is a jl:Image
+  (data/haskala-net/image/<page path>: the file on the site as schema:contentUrl, linked, not copied; the smaller
+  version as foaf:thumbnail; the caption as dcterms:description, the credit line as jl:credit, as given; the page as
+  dcterms:source; foaf:depicts the person or the portrait).
 - The IRIs of 2019 (data/haskala/<name>, the haskala.net persons of haskala 2019-07-01) are dcterms:isReplacedBy the
   persons; their GND links, from the 2019 working list and not on the pages, are carried over
   (haskala-net-gnd-2019.ttl.gz).
@@ -44,7 +48,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 from jl import classes
 from jl.generator import GeneratorError, load_shared
 from jl.iris import canonical
-from jl.rdf import IRI, RDF_TYPE, Literal
+from jl.rdf import IRI, RDF_TYPE, XSD, Literal
 from jl.turtle import PREFIXES
 
 pages = load_shared("haskala-net", "pages")
@@ -64,6 +68,7 @@ SITE = "https://www.uni-potsdam.de"
 BIO = "/de/haskala/haskala-in-biographien/"
 PICS = "/de/haskala/haskala-in-bildern/"
 JLO, SKOS, RDFS, FOAF, OWL, DCT = (PREFIXES[p] for p in ("jl", "skos", "rdfs", "foaf", "owl", "dcterms"))
+RDF, SCHEMA = PREFIXES["rdf"], PREFIXES["schema"]
 
 DASH = r"\s+[-–—]\s+"
 MONTH = (r"(?:Jan(?:uar)?|Feb(?:ruar)?|März|Apr(?:il)?|Mai|Juni?|Juli?|Aug(?:ust)?|Sept?(?:ember)?|Okt(?:ober)?"
@@ -547,13 +552,22 @@ def generate(run):
     def figures(bs, base):
         return [b.figure for b in bs if b.kind == "figure" and (b.figure["caption"] or b.figure["credit"])]
 
-    def image(fig, base):
-        u = iri(urljoin(base, fig["original"] or fig["src"]))
+    def image(fig, base, key, depicts):
+        """The picture as the page shows it (jl:Image, decision 0049): the file linked, not copied, with its caption
+        and credit line as given."""
+        im = f"{NS}image/{key}"
+        add(im, RDF_TYPE, JLO + "Image")
+        file = iri(urljoin(base, fig["original"] or fig["src"]))
+        add(im, SCHEMA + "contentUrl", file)
+        if fig["src"] and iri(urljoin(base, fig["src"])) != file:
+            add(im, FOAF + "thumbnail", iri(urljoin(base, fig["src"])))
         if fig["caption"]:
-            add(u, DCT + "description", lit(fig["caption"]))
+            add(im, DCT + "description", Literal(unicodedata.normalize("NFC", fig["caption"]), lang="de"))
         if fig["credit"]:
-            add(u, DCT + "source", lit(fig["credit"]))
-        return u
+            add(im, JLO + "credit", lit(fig["credit"]))
+        add(im, DCT + "source", base)
+        add(im, FOAF + "depicts", depicts)
+        return im
 
     for path in sorted(de):
         if not path.startswith(BIO):
@@ -630,7 +644,7 @@ def generate(run):
                 file = unquote((fig["original"] or fig["src"]).rsplit("/", 1)[-1]).lower()
                 if last in fig["caption"].lower() or not fig["caption"] and last[:6] in file and \
                         ("portr" in file or "portait" in file or fig["alt"].startswith(("Porträt", "Portrait"))):
-                    add(owner, FOAF + "depiction", image(fig, base))
+                    add(owner, JLO + "hasImage", image(fig, base, rel, owner))
                     n["pictures of persons"] += 1
                     break
             else:
@@ -638,10 +652,25 @@ def generate(run):
                     run.log(f"{path}: no picture of the person: "
                             + "; ".join(f["caption"] or f["credit"] for f in figures(bs, base)))
             # the beginning of the biography (decision 0047: abbreviated, as for djh)
-            text = biography(bs, [x.value for s_, p_, x in data if str(s_) == f"{NS}article/{rel}"
-                                  and str(p_) == DCT + "creator"])
+            # the citation of the biography where the page has one for each part (Mendelssohn), else all
+            bio_cits = [c for c in cits if "Biographie" in (citation_parts(c)[1] or "")] or cits
+            authors = sorted({x for c in bio_cits for x in citation_parts(c)[0]})
+            text = biography(bs, authors)
             if text:
-                add(owner, JLO + "hasAbstract", Literal(shorten(text, TEXT_LIMIT), lang="de"))
+                # a text with its own attribution (jl:Text, decision 0049): its authors, page and citation
+                t = f"{NS}text/{rel}"
+                short = shorten(text, TEXT_LIMIT)
+                add(owner, JLO + "hasAbstractText", t)
+                add(t, RDF_TYPE, JLO + "Text")
+                add(t, RDF + "value", Literal(unicodedata.normalize("NFC", short), lang="de"))
+                if short != text:
+                    add(t, JLO + "abridged", Literal("true", XSD + "boolean"))
+                for x in authors:
+                    add(t, DCT + "creator", lit(x))
+                add(t, DCT + "source", base)
+                for c in bio_cits:
+                    add(t, DCT + "bibliographicCitation", lit(c))
+                add(t, DCT + "isPartOf", f"{NS}article/{rel}")
                 n["persons with the beginning of the biography"] += 1
 
     # --- portraits -----------------------------------------------------------------------------------------------
@@ -682,7 +711,7 @@ def generate(run):
             add(w, RDF_TYPE, classes.WORK)
             add(w, SKOS + "prefLabel", lit(caption))
             add(w, DCT + "type", lit("Portrait"))
-            add(w, FOAF + "depiction", image(figs[caption], base))
+            add(w, JLO + "hasImage", image(figs[caption], base, w[len(NS + "work/"):], w))
             add(w, JLO + "describedAt", base)
             add(a, FOAF + "primaryTopic", w)
             for d in depicted:

@@ -30,10 +30,11 @@ the University of Potsdam.
   bibliography as `dcterms:type`. The current site is the source; the archived pages add what it no longer has, and
   differences are logged, not stated.
 - **Not the full texts:** biographies, commentaries and notes are their authors' texts. Of a biography, the person has
-  the beginning (`jl:hasAbstract`, whole sentences up to 900 characters, as for djh); the articles name the authors
-  and the citation the site asks for, and link the pages.
-- **Pictures are linked, not copied:** `foaf:depiction` the image file on the site at Potsdam, with its caption and
-  credit line as given.
+  the beginning (whole sentences up to 900 characters, as for djh) as a text with its authors and citation
+  (`jl:hasAbstractText`, [0049](0049-texts-and-images-with-attribution.md)); the articles name the authors and the
+  citation the site asks for, and link the pages.
+- **Pictures are linked, not copied:** `jl:hasImage` ([0049](0049-texts-and-images-with-attribution.md)), the image
+  file on the site at Potsdam with its caption and credit line as given.
 - **Licence CC0** for the data (facts, citations, links and the beginnings of the biographies), decided 2026-11-12;
   the University of Potsdam is asked first, also whether the full texts may be included (under CC0, or under a
   licence of the site such as CC BY).
