@@ -16,9 +16,10 @@ level.
 - **A text or an image is a resource** with its attribution: `jl:Text` (the text as `rdf:value`, its authors
   `dcterms:creator`, its page `dcterms:source`, how to cite it `dcterms:bibliographicCitation`, `jl:abridged` when it
   is only the beginning, `dcterms:license` where it differs from the dataset's); `jl:Image` (the file
-  `schema:contentUrl`, linked, never copied; `foaf:thumbnail`, the caption `dcterms:description`, the credit line as
-  given `jl:credit`, its page `dcterms:source`, what it shows `foaf:depicts`). A text is held in the data, an image
-  only linked.
+  `schema:contentUrl`, `foaf:thumbnail`, the caption `dcterms:description`, the credit line as given `jl:credit`,
+  its page `dcterms:source`, what it shows `foaf:depicts`).
+- **Where the image file is** is not part of the model: at the source or a file of a dataset. Our datasets link the
+  files at their sources and do not copy them (so far a practice, not a rule of the ontology).
 - **Object properties link them**, coined as needed and named by role: `jl:hasText` the most general,
   `jl:hasAbstractText` (subproperty) the abstract; `jl:hasImage`. They are distinguished from the value properties,
   which stay as they are.
