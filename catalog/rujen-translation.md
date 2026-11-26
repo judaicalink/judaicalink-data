@@ -7,7 +7,7 @@ website = "http://www.rujen.ru"
 example = "http://data.judaicalink.org/data/rujen/ben-gurion"
 picture = "pictures/rujen-translation/logo.png"
 aliases = ["/datasets/rujen-translation-supp/"]
-stable = "2026-10-12"
+stable = "2026-11-26"
 kind = "complement"
 method = ["machine-translation"]
 inputs = ["rujen"]
@@ -20,6 +20,43 @@ image = "https://mirrors.creativecommons.org/presskit/buttons/88x31/png/cc-zero.
 [generator]
 repo = "https://github.com/judaicalink/judaicalink-data"
 path = "generators/rujen-translation"
+
+[[versions]]
+version = "2026-11-26"
+issued = "2026-11-26"
+author = "Kai Eckert"
+commit = "a551545d40d125c270be08cb98f6d0c37c8de39b"
+description = "As 2026-10-12, without the translations of the wiki's main page (rujen/zaglavnaya_stranitsa), which rujen does not have (decision 0050)."
+
+  [[versions.files]]
+  path = "rujen-de-abstract-translations.ttl"
+  bytes = 14104749
+  sha256 = "3e31a9a3994fb78ebcd6f83fe918eeed9df4edd48a21afaf826c797135bd7bf2"
+  triples = 15583
+
+  [[versions.files]]
+  path = "rujen-de-label-translations.ttl"
+  bytes = 1596414
+  sha256 = "56af64cb30574506ac5558962f7348535aa3c217d61764b722d517af75a13c3c"
+  triples = 15732
+
+  [[versions.files]]
+  path = "rujen-en-abstract-translations.ttl"
+  bytes = 13384228
+  sha256 = "67d531585e06bc894bf1643759e42b1ddf3d63c3cd7d70edd90088494b918a9a"
+  triples = 15583
+
+  [[versions.files]]
+  path = "rujen-en-label-translations.ttl"
+  bytes = 1593967
+  sha256 = "d2cb6564a46127a6cb09c0e89b2bba15b2d94748b621561f0fdd1f641f092204"
+  triples = 15732
+
+  [[versions.files]]
+  path = "rujen-translation-meta.ttl.gz"
+  bytes = 1918
+  sha256 = "a6f14f21a4c9de38605dd1cf5ca04ded7d9d313cbbb645cb72a679b173118027"
+  triples = 101
 
 [[versions]]
 version = "2026-10-12"
@@ -53,9 +90,9 @@ commit = "2a08eec30199d8d95bdd2593e69e760c33a8d0dd"
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 1719
-  sha256 = "ed7cffa0df89e752036e3d02415945dde4fd9d3b7178102920387977f9ecaeaf"
-  triples = 94
+  bytes = 1798
+  sha256 = "bea228b8a93f27845e02fe73ad8bd9074a74a81d0992f0c2b1abcf5ff48613f5"
+  triples = 96
 
 [[versions]]
 version = "2020-09-28"
@@ -85,9 +122,15 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 1918
-  sha256 = "c0af2d43c5d54d8848541f90a49fd114642547cc05ef3fed22732496114feab0"
-  triples = 88
+  bytes = 1961
+  sha256 = "6e40500f88f7291d1cf7c5bc147ec0b82a5171b7771801394ecf649c2775d36e"
+  triples = 90
+
+[[changelog]]
+date = "2026-11-26"
+version = "2026-11-26"
+author = "Kai Eckert"
+text = "The translations of the main page of the wiki left out (2 labels): rujen does not have it (0050)."
 
 [[changelog]]
 date = "2026-10-12"

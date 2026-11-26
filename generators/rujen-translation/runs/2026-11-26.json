@@ -1,0 +1,94 @@
+{
+ "slug": "rujen-translation",
+ "run": "run-20261126T085545Z",
+ "generator": "generators/rujen-translation/generate.py",
+ "commit": "a551545d40d125c270be08cb98f6d0c37c8de39b",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {
+  "drop_untranslated": true,
+  "drop_not_in_rujen": true
+ },
+ "input_overrides": [],
+ "started": "2026-11-26T08:55:45Z",
+ "inputs": [
+  {
+   "name": "previous",
+   "ref": "rujen-translation/2020-09-28/rujen-en-abstract-translations.ttl",
+   "file": "rujen-en-abstract-translations.ttl",
+   "sha256": "856b871da06ebc338095f945ac79e9011db52475db6ae541fc4deb8adf7ba5ec",
+   "bytes": 17238866
+  },
+  {
+   "name": "previous",
+   "ref": "rujen-translation/2020-09-28/rujen-en-label-translations.ttl",
+   "file": "rujen-en-label-translations.ttl",
+   "sha256": "01d0e12173a9d03759da2c016ec887e3f88f48d9766140acdfd1f9edd847aa93",
+   "bytes": 1531668
+  },
+  {
+   "name": "previous",
+   "ref": "rujen-translation/2020-09-28/rujen-de-abstract-translations.ttl",
+   "file": "rujen-de-abstract-translations.ttl",
+   "sha256": "f507eb37509345598ee09089256c459ab89ad3899196ffd1aff2320a09c95a55",
+   "bytes": 17807166
+  },
+  {
+   "name": "previous",
+   "ref": "rujen-translation/2020-09-28/rujen-de-label-translations.ttl",
+   "file": "rujen-de-label-translations.ttl",
+   "sha256": "e3e70a8bbe6c1a572122cba5eb34a9402d90e829ba281d288a74845daab06465",
+   "bytes": 1534116
+  },
+  {
+   "name": "rujen",
+   "ref": "rujen/2026-10-18/rujen.ttl.gz",
+   "file": "rujen.ttl.gz",
+   "sha256": "1ac2da8a90f3abc79b02708fb289a71ee154daccdaef388e8455961409a311b7",
+   "bytes": 6832950
+  }
+ ],
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-11/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-26T08:55:48Z",
+ "seconds": 3.3,
+ "notes": [
+  "rujen-en-abstract-translations.ttl: 147 untranslated abstracts dropped, 0 resources not in rujen dropped (none), 15,583 triples kept.",
+  "rujen-en-label-translations.ttl: 0 untranslated abstracts dropped, 1 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/zaglavnaya_stranitsa), 15,732 triples kept.",
+  "rujen-de-abstract-translations.ttl: 146 untranslated abstracts dropped, 0 resources not in rujen dropped (none), 15,583 triples kept.",
+  "rujen-de-label-translations.ttl: 0 untranslated abstracts dropped, 1 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/zaglavnaya_stranitsa), 15,732 triples kept."
+ ],
+ "files": [
+  {
+   "path": "rujen-de-abstract-translations.ttl",
+   "bytes": 14104749,
+   "sha256": "3e31a9a3994fb78ebcd6f83fe918eeed9df4edd48a21afaf826c797135bd7bf2",
+   "triples": 15583
+  },
+  {
+   "path": "rujen-de-label-translations.ttl",
+   "bytes": 1596414,
+   "sha256": "56af64cb30574506ac5558962f7348535aa3c217d61764b722d517af75a13c3c",
+   "triples": 15732
+  },
+  {
+   "path": "rujen-en-abstract-translations.ttl",
+   "bytes": 13384228,
+   "sha256": "67d531585e06bc894bf1643759e42b1ddf3d63c3cd7d70edd90088494b918a9a",
+   "triples": 15583
+  },
+  {
+   "path": "rujen-en-label-translations.ttl",
+   "bytes": 1593967,
+   "sha256": "d2cb6564a46127a6cb09c0e89b2bba15b2d94748b621561f0fdd1f641f092204",
+   "triples": 15732
+  }
+ ],
+ "version": "2026-11-26"
+}
