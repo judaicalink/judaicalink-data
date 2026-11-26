@@ -45,3 +45,11 @@ are dropped. The 2020 run translated every label of the crawl of 2020, which hel
 2026-10-16 (`drop_main_page`), but rujen-translation 2026-10-12 was made from the translations of 2020 alone, without
 rujen as an input, so nothing removed its labels. The generator now reads rujen (`rujen/2026-10-18`) and keeps only its
 resources: 2 triples less (62,630), the abstracts were not affected.
+
+## Version 2026-11-26
+
+`text_resources` (default on): a translated article is a text of its own (decision 0049), as the article is in rujen
+2026-11-26: `data/rujen-translation/text/<name>/<lang>`, a `jl:Text` with `rdf:value` (`@en`, `@de`) and
+`schema:translationOfWork` the text of rujen (`data/rujen/text/<name>`), instead of `jl:hasAbstract` on the record. The
+translations of the labels stay on the records (`skos:prefLabel`). The dataset coins the namespace
+`rujen-translation` (decision 0050). Made together with rujen 2026-11-26, which it reads.

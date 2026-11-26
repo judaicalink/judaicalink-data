@@ -58,6 +58,32 @@ in the crawl; the 4,741 link targets that were not crawled (e.g. `Петербу
 ("В настоящий момент текст на данной странице отсутствует", archived 2014). So the crawl looks complete; the
 statistics count something else.
 
+## Version 2026-11-26
+
+Three changes, parameters on by default (`generate.py`):
+
+- `text_resources`: the article is a text of its own, `jl:hasText` → `jl:Text` (`data/rujen/text/<name>`, `rdf:value`
+  in Russian, the page as `dcterms:source`), instead of `jl:hasAbstract` on the record (decision 0049; CC0 like the
+  dataset). The crawl's `abstract` is the whole article: rujen.ru showed every article as one paragraph.
+- `archived_pages`: the record also links the latest capture of its page in the Wayback Machine (`jl:describedAt`),
+  from the Wayback index `inputs:rujen/wayback-cdx-2026-11-26` (fetched by `fetch_cdx.py`): the plain page, else the
+  printable one, status 200, HTML; the forms of a page address (lower case UTF-8 of 2020, upper case cp1251 of the
+  older site, ё/е) count as one page. 8,430 of the 15,730 records have a capture.
+- `drop_category_pages`: the two category pages of the crawl are left out, like the main page.
+
+Checked 2026-11-26 (rujen.ru is offline since 2026-10; material in `lokal/work/rujen-archive/`):
+
+- **The crawl of 2014** (`inputs:rujen/crawl-2014`, from the labs VM) has the same texts as the crawl of 2020 for all
+  its 15,724 articles, except for 10,404 broken characters (U+FFFD) in 4,252 texts, a decoding error of the 2014
+  crawler; the five articles only in 2020 are newer.
+- **The archived pages**: 61 captures of 40 random articles (2009–2026), each the same text as the crawl of 2020; the
+  history pages of 20 articles show their edits in July and August 2009 only. Every page shows the article as one
+  paragraph without line breaks, so texts like "жителей.В Б." run together on the site too. The wikitext (edit views)
+  has a line break only before a category link, which MediaWiki removed with the link.
+- **Completeness**: the 501 archived titles that the crawl does not have are pages without text ("В настоящий момент
+  текст на данной странице отсутствует", six checked) or addresses in a broken encoding; no archived article is
+  missing from the crawl.
+
 ## Original files
 
 `original/` holds copies of the files below, unchanged unless noted, under `<repository>@<commit>/<path>`. They are the record of what was used; they are not run from here.
