@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-12T15:35:56Z",
+ "checked": "2026-11-26T11:51:01Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -626,7 +626,7 @@
   },
   "conflicts": {
    "title": "Conflicting statements of the records of one person",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -635,9 +635,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "conflicts.ttl.gz",
+       "bytes": 187146,
+       "sha256": "7b84abb9f0a76f5dd0d51cf2091c86dc3400822de2d0e375e219770c4aa09009",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "conflicts-meta.ttl.gz",
+       "bytes": 2368,
+       "sha256": "f489d309c4a5fb4826de6d92e7990b067e09e707c027261a635900f1a75211b6",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "conflicts.ttl.gz",
@@ -684,7 +707,7 @@
   },
   "corrections-links": {
    "title": "Corrections of identity links",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -693,9 +716,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "corrections-links-deletions.ru.gz",
+       "bytes": 2903,
+       "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "corrections-links-meta.ttl.gz",
+       "bytes": 2083,
+       "sha256": "49b9410b4bff084e4df7eb077e9dd6de58c11a1b338e104e79479eaff301cecc",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "corrections-links-deletions.ru.gz",
@@ -839,7 +885,7 @@
   },
   "dbpedia": {
    "title": "Wikipedia and DBpedia: the English and German articles JudaicaLink uses",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [
     "dbpedia-persons"
    ],
@@ -850,9 +896,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "dbpedia-selection.tsv.gz",
+       "bytes": 1220673,
+       "sha256": "d3174f768bc638437039e308be83a99c62e40c2b3de44fc7a5d94d69701821dc",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "dbpedia.ttl.gz",
+       "bytes": 2950817,
+       "sha256": "5cd76fdbab72d050ed079939d7e8224c65f9f539692bbc48d8ba9e90e59dba6c",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "dbpedia-meta.ttl.gz",
+       "bytes": 2505,
+       "sha256": "b28385e379a517d9c646733e72b4f810ed277906b50b0474ea7aacc701ddaa8e",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "dbpedia-selection.tsv.gz",
@@ -1036,7 +1113,7 @@
   },
   "ep": {
    "title": "Entity Pages - Judaicalink",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -1046,9 +1123,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ep-history.ttl.gz",
+       "bytes": 4422608,
+       "sha256": "1463c111c4cba895d52d30303ad575a027ed6f3a3eb8db783c32ad7d9392b1da",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ep.ttl.gz",
+       "bytes": 56151229,
+       "sha256": "f35198cf2f82a06280329d86f82e73c908c8527fbb989210ea73aa2b0df93517",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ep-meta.ttl.gz",
+       "bytes": 3793,
+       "sha256": "cbbc0f0bb516d8e7e7f21530c5cb3cd56f0b68baa5a25be83a7498e6cd124eae",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ep-history.ttl.gz",
@@ -1603,7 +1711,7 @@
   },
   "geo-enriched": {
    "title": "Geographic Enrichment",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -1613,9 +1721,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "geo-enriched.ttl.gz",
+       "bytes": 311011,
+       "sha256": "48e34e93b5fba907a1eb90bf2ed75cec173f2fbb9ed7ad293b626edcfb971772",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "geo-enriched-meta.ttl.gz",
+       "bytes": 3107,
+       "sha256": "859a99435701ec851b804886e1361abd16299359697d815c5a81f1607d93f353",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "geo-enriched.ttl.gz",
@@ -1756,7 +1887,7 @@
   },
   "geonames": {
    "title": "GeoNames: the places JudaicaLink uses",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -1765,9 +1896,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "geonames-selection.tsv.gz",
+       "bytes": 123840,
+       "sha256": "7547b6c1ceb40d9a5b4e1ac28e02f7af44a47188151e825d3bbe877bda053371",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "geonames.ttl.gz",
+       "bytes": 2027432,
+       "sha256": "cf4dff451f6cd09bb80eb69a6422d910962b8fb35ce073d80a163f9751489ea9",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "geonames-meta.ttl.gz",
+       "bytes": 2979,
+       "sha256": "abc44a5e704e758e54965633277b5c6a75049226116d828e3a3d2e02f088e37d",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "geonames-selection.tsv.gz",
@@ -1892,7 +2054,7 @@
   },
   "gnd": {
    "title": "GND (Gemeinsame Normdatei): the records JudaicaLink uses",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [
     "gnd-persons",
     "gnd-persons-entityfacts"
@@ -1904,9 +2066,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "gnd-selection.tsv.gz",
+       "bytes": 1134907,
+       "sha256": "9b31315aebbb024c840042a8a8865d2bb01d40de9d9b01e38e8039683250c47e",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "gnd.ttl.gz",
+       "bytes": 20406828,
+       "sha256": "9e3bbb0ae87d22642d358559f40a222d9d3df3a61a7c9a8494e6dc5d9129d46c",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "gnd-meta.ttl.gz",
+       "bytes": 4373,
+       "sha256": "4452e86f19d3d28028caacc78ef5d101cc54c3e92515b9c69165f3e8b4c27614",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "gnd-selection.tsv.gz",
@@ -2338,8 +2531,8 @@
       },
       {
        "path": "haskala-net-meta.ttl.gz",
-       "bytes": 5201,
-       "sha256": "d654bdba6c86aebb4aa12dcd07050c798d35fb850ff7c3f0297f5aeaf19c9d06",
+       "bytes": 5233,
+       "sha256": "9359877b4baecbdee7762ffce8f8cc698eaddcfdf0aa07afeb75c559d031a312",
        "locations": [
         "archive"
        ]
@@ -2619,7 +2812,7 @@
   },
   "lc": {
    "title": "LC Name Authority File: the records JudaicaLink uses",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -2628,9 +2821,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "lc-selection.tsv.gz",
+       "bytes": 1251806,
+       "sha256": "c90ec44ef3bb6f41f0591180a33a2ae552fdb2f1b008df72eb3b23155d6d2751",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "lc.ttl.gz",
+       "bytes": 10726509,
+       "sha256": "4375d2503c3e3fb77b1c4a45ff1f3c32baffb613015520eb7ac44a7ff8a21892",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "lc-meta.ttl.gz",
+       "bytes": 3007,
+       "sha256": "c6cfa9f815f87dbb696c9af7904001153e1b8e16a8d75cdd01b4da267020f20e",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "lc-selection.tsv.gz",
@@ -2755,7 +2979,7 @@
   },
   "ls-dbpedia": {
    "title": "Links to the Wikipedia articles",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -2764,9 +2988,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ls-dbpedia.ttl.gz",
+       "bytes": 2154010,
+       "sha256": "fba8a8cb1222719953a55aad88d4730e7e71b701866bed7c7210460f8735c6e8",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-dbpedia-meta.ttl.gz",
+       "bytes": 2563,
+       "sha256": "fa190892e81e97de4102502d601c78382011da23e31e9c2e539eebd35f74d854",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ls-dbpedia.ttl.gz",
@@ -2836,7 +3083,7 @@
   },
   "ls-footprints-viaf": {
    "title": "Footprints persons linked to VIAF, judged one by one",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -2845,9 +3092,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ls-footprints-viaf-decisions.tsv.gz",
+       "bytes": 52916,
+       "sha256": "1c6bf61610cfb5df31743c8ece467667474fa89074eae0e3f693bf455122f0da",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-footprints-viaf.ttl.gz",
+       "bytes": 11000,
+       "sha256": "3bf7c664b715f9097aa6a2d6ce17700146496081b0cd883afac45b145b361510",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-footprints-viaf-meta.ttl.gz",
+       "bytes": 2530,
+       "sha256": "c479b1571b4bd8643f130f29cb723e7b1ba7579485f9e19fc504be49af129d8c",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ls-footprints-viaf-decisions.tsv.gz",
@@ -2910,7 +3188,7 @@
   },
   "ls-geonames": {
    "title": "Links to the GeoNames records",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -2919,9 +3197,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ls-geonames.ttl.gz",
+       "bytes": 203845,
+       "sha256": "8c8c3552b88274b84971d6ecdbb79f488a36312fe7b9d40d88149dbe08de1731",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-geonames-meta.ttl.gz",
+       "bytes": 2538,
+       "sha256": "eafacfb4dfd6cb33b5ef1c7139ab905c4593a1bc7f3872609fecb6e5142b2ffa",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ls-geonames.ttl.gz",
@@ -2991,7 +3292,7 @@
   },
   "ls-gnd": {
    "title": "Links to the GND records",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -3000,9 +3301,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ls-gnd.ttl.gz",
+       "bytes": 1401317,
+       "sha256": "3d1537900ef29f6743d5209057fc3cffeea6d243689c8797c701cb3303a5a5da",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-gnd-meta.ttl.gz",
+       "bytes": 2666,
+       "sha256": "250f1c235742f9a15e131465c7919afe7b273e295713d584a8fb208a1671ff8c",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ls-gnd.ttl.gz",
@@ -3072,7 +3396,7 @@
   },
   "ls-lc": {
    "title": "Links to the LC Name Authority File records",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -3081,9 +3405,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ls-lc.ttl.gz",
+       "bytes": 3254776,
+       "sha256": "2ed77d23006989a2c1abfcce480eafece35ebf6707602b2dc74ff3113e12229d",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-lc-meta.ttl.gz",
+       "bytes": 2581,
+       "sha256": "d5e098fa3ed2020c665959884092eb3c0ab6b930b01e1eadb4a1a4d7541d0cb3",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ls-lc.ttl.gz",
@@ -3188,7 +3535,7 @@
   },
   "ls-viaf": {
    "title": "Links to the VIAF clusters",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -3197,9 +3544,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ls-viaf.ttl.gz",
+       "bytes": 4983007,
+       "sha256": "4b7181d73b976579fffef02045c23d795e1adf8933fe21e55253307b1c5cdc81",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-viaf-meta.ttl.gz",
+       "bytes": 2734,
+       "sha256": "1aa56edc6f2c4d77e125c159d78ca820cb0fbd5f6ad86c88a54a7be9cd22e784",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ls-viaf.ttl.gz",
@@ -3269,7 +3639,7 @@
   },
   "ls-wikidata": {
    "title": "Links to the Wikidata records",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [
     "ls-yivo-wikidata"
    ],
@@ -3280,9 +3650,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "ls-wikidata.ttl.gz",
+       "bytes": 2302940,
+       "sha256": "c3d4696d5756d269d549ba0032d3ade43dcb592de650c5ca01e02c975cd8b672",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "ls-wikidata-meta.ttl.gz",
+       "bytes": 2787,
+       "sha256": "04ac5c67ff391652f296d3e8fe15ef65a4ea9af7d776cbe2475c128bc92d9f28",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "ls-wikidata.ttl.gz",
@@ -3523,7 +3916,7 @@
   },
   "occupations": {
    "title": "Occupations",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -3533,9 +3926,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "occupations.ttl.gz",
+       "bytes": 80751,
+       "sha256": "e38f346dec287b09e2af879533d394c5815c67b9a65451f72f85b4d4ec024e46",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "occupations-meta.ttl.gz",
+       "bytes": 2324,
+       "sha256": "21d220ebc57b28adc081c346dc9fdeb66d220081384998319b9e28a0f1c8e5db",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "occupations.ttl.gz",
@@ -3664,7 +4080,7 @@
   },
   "quality-annotations": {
    "title": "Quality annotations for the JudaicaLink datasets",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -3673,9 +4089,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "quality-annotations.ttl.gz",
+       "bytes": 18131,
+       "sha256": "e00b41bcdf7181f12052d3ce194e2e5708a4dea0e8f20402a34bf38d0f2aa56c",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "quality-annotations-meta.ttl.gz",
+       "bytes": 2538,
+       "sha256": "6c91eb0776ba20cbcf7b5922650eea02e8b2513de5045fb6383cbe61bf6febe3",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "quality-annotations.ttl.gz",
@@ -3722,7 +4161,7 @@
   },
   "record-classes": {
    "title": "Classes of untyped records",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -3731,9 +4170,32 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "record-classes.ttl.gz",
+       "bytes": 51081,
+       "sha256": "ed81417ff185f6752bf836bf9a3ed31c05a249d158556c0f34d5111d099ffb32",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "record-classes-meta.ttl.gz",
+       "bytes": 2628,
+       "sha256": "88628f7ef8a65a87537bb5fdef4fc09364332e6544cbcea23cce017cb47192f2",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "record-classes.ttl.gz",
@@ -3803,7 +4265,7 @@
   },
   "records-normalized": {
    "title": "Normalised dates, places and occupations of the records",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [
     "date-enriched"
    ],
@@ -3814,9 +4276,48 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "records-normalized-dates.ttl.gz",
+       "bytes": 1545561,
+       "sha256": "feedbb77bd53de9b045dc2f34bdc0881c72422ef97b28a1e3c181e2176715bba",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "records-normalized-occupations.ttl.gz",
+       "bytes": 80751,
+       "sha256": "eb2f63944eda2e7c6a8e3d7ea5f9dc84f755f5a36787c7e237f0ba74b950bbb1",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "records-normalized-places.ttl.gz",
+       "bytes": 5062,
+       "sha256": "632e73cea906e4bf0d7f59371692dde0d97a33bb17cd55edefc64ff3bd035508",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "records-normalized-meta.ttl.gz",
+       "bytes": 3385,
+       "sha256": "15b0f4616c421867efbb3031c85848c513da7400f85d71adacd562f27e506c72",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "records-normalized-dates.ttl.gz",
@@ -3934,7 +4435,7 @@
   },
   "rujen": {
    "title": "Encyclopedia of Russian Jewry",
-   "stable": "2026-10-18",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -3944,9 +4445,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "rujen.jsonl.gz",
+       "bytes": 7829862,
+       "sha256": "2ded560739a06d39eee86c0506aa093d961a144491a246efc09755f1d49b3d6e",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen.ttl.gz",
+       "bytes": 7178840,
+       "sha256": "2974b03170eb65319fef273563a7b385735801b4277b6ac9a9c9fe073717ae65",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-meta.ttl.gz",
+       "bytes": 2429,
+       "sha256": "f5c2252d9a82e531070d11ea1fa4fad21fc2a225758aecdbf4e290aeb42a1fa4",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-10-18",
      "issued": "2026-10-18",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "rujen.jsonl.gz",
@@ -4038,9 +4570,50 @@
     }
    ]
   },
+  "rujen-geonames": {
+   "title": "The places of the Encyclopedia of Russian Jewry in GeoNames",
+   "stable": "2026-11-26",
+   "replaces": [],
+   "replaced_by": [],
+   "withdrawn": null,
+   "catalogues": [],
+   "versions": [
+    {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "rujen-geonames-decisions.tsv.gz",
+       "bytes": 81788,
+       "sha256": "994822d2bc9eadc2877bb23d9826fe7e0b1d7fb884f2f03f7720cf52907c3301",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-geonames.ttl.gz",
+       "bytes": 37372,
+       "sha256": "4eece86cc5fa068e54267ed7d9703c34e37935cb044e6c68df41d5c2fa0c3413",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-geonames-meta.ttl.gz",
+       "bytes": 3234,
+       "sha256": "2ceed8881383ce946e83381592f73f34ea4cd085c373f88ed22e1e41c2a1199a",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "rujen-translation": {
    "title": "Translations for Rujen (Google)",
-   "stable": "2026-10-12",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -4050,9 +4623,56 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "rujen-de-abstract-translations.ttl",
+       "bytes": 16052827,
+       "sha256": "d4672c18205cdc7a5160a7fbd0357edae1d3ddcc858bf9c3a8da8adae252a892",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-de-label-translations.ttl",
+       "bytes": 1596183,
+       "sha256": "18a3012557f559d9400888cdc2f07439fe67d53ae9da2b3e6fa650db2d72a69b",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-en-abstract-translations.ttl",
+       "bytes": 15332311,
+       "sha256": "6fa24d3c4d675cc0850978ed8cb81e344b40fb392b7b20667db37dc444c886de",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-en-label-translations.ttl",
+       "bytes": 1593743,
+       "sha256": "e1eb4895c3eb307e3cff27c1add99ac0c4b6fd51e249e6becf385d14e30f0d42",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-translation-meta.ttl.gz",
+       "bytes": 2019,
+       "sha256": "8aa8543862c64c4e54a0390848dfa7ff9a1533b83b7e84c698e07d16a53f0bb2",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-10-12",
      "issued": "2026-10-12",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "rujen-de-abstract-translations.ttl",
@@ -4088,8 +4708,8 @@
       },
       {
        "path": "rujen-translation-meta.ttl.gz",
-       "bytes": 1719,
-       "sha256": "ed7cffa0df89e752036e3d02415945dde4fd9d3b7178102920387977f9ecaeaf",
+       "bytes": 1798,
+       "sha256": "bea228b8a93f27845e02fe73ad8bd9074a74a81d0992f0c2b1abcf5ff48613f5",
        "locations": [
         "archive"
        ]
@@ -4135,8 +4755,8 @@
       },
       {
        "path": "rujen-translation-meta.ttl.gz",
-       "bytes": 1918,
-       "sha256": "c0af2d43c5d54d8848541f90a49fd114642547cc05ef3fed22732496114feab0",
+       "bytes": 1961,
+       "sha256": "6e40500f88f7291d1cf7c5bc147ec0b82a5171b7771801394ecf649c2775d36e",
        "locations": [
         "archive"
        ]
@@ -4316,7 +4936,7 @@
   },
   "viaf": {
    "title": "VIAF: the clusters JudaicaLink uses",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -4325,9 +4945,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "viaf-selection.tsv.gz",
+       "bytes": 2358550,
+       "sha256": "3f94beb034aa3d47324815b9f4ad93162636ae834e70aef14828e4edcf99b2bf",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "viaf.ttl.gz",
+       "bytes": 22978263,
+       "sha256": "f5a8761e74bfd2812622a66c837004e10b314d244533d3bbf72f5f40b89d44fe",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "viaf-meta.ttl.gz",
+       "bytes": 2724,
+       "sha256": "46150ddd88941a6cbd4c9c790c2a2f1fda54533901d18ef4409494482aea9ce5",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "viaf-selection.tsv.gz",
@@ -4421,7 +5072,7 @@
   },
   "wikidata": {
    "title": "Wikidata: the items JudaicaLink uses",
-   "stable": "2026-11-11",
+   "stable": "2026-11-26",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -4430,9 +5081,40 @@
    ],
    "versions": [
     {
+     "version": "2026-11-26",
+     "issued": "2026-11-26",
+     "status": "stable",
+     "files": [
+      {
+       "path": "wikidata-selection.tsv.gz",
+       "bytes": 3476487,
+       "sha256": "df3b05b4c9fce8264172ce09d4427ad9e7c75bb8c62a3d28fa50625264a523bd",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "wikidata.ttl.gz",
+       "bytes": 8556404,
+       "sha256": "dce8040f40598fa7e66e2e0f195dc787bff0b986777d776354d75b33040590a0",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "wikidata-meta.ttl.gz",
+       "bytes": 2847,
+       "sha256": "de4832b9d3f3b5bf0879c172becc6cc5adbd2e11f72a76519df8e7f3e94a24b2",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-11",
      "issued": "2026-11-11",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "wikidata-selection.tsv.gz",
