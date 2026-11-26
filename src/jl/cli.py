@@ -704,7 +704,8 @@ def cmd_check_catalog(args, cfg):
     dumps = list(args.dumps)
     if args.store:
         dumps.append(cfg.require("store"))
-    n, errors, warnings = catalog.check(dumps=dumps, complete=args.complete)
+    subjects = cfg.require("store") if args.subjects else None
+    n, errors, warnings = catalog.check(dumps=dumps, complete=args.complete, subjects=subjects)
     warnings += generator.check_generators(catalog.Catalog())   # outdated inputs (decision 0043)
     print(f"{n} entries, {errors} errors, {warnings} warnings", file=sys.stderr)
     return 1 if errors else 0
@@ -878,6 +879,9 @@ def parser():
                         "help": "another tree <slug>/<version>/<path> to compare with; repeatable"}),
         (("--complete",), {"action": "store_true",
                            "help": "each tree must hold exactly the catalogued files (no file missing, none extra)"}),
+        (("--subjects",), {"action": "store_true",
+                           "help": "read the stable versions in the store: subjects of another dataset's namespace "
+                                   "must exist there (0050; a few minutes)"}),
         json_out=False)
     add("collect-store", cmd_collect_store, "build the store <slug>/<version>/<path> from older trees by checksum",
         (("--from",), {"dest": "sources", "metavar": "DIR", "type": Path, "action": "append", "default": [],

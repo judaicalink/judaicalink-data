@@ -6,7 +6,6 @@ date = "2020-09-28"
 website = "http://www.rujen.ru"
 example = "http://data.judaicalink.org/data/rujen/ben-gurion"
 picture = "pictures/rujen-translation/logo.png"
-namespaces = ["rujen"]
 aliases = ["/datasets/rujen-translation-supp/"]
 stable = "2026-10-12"
 kind = "complement"

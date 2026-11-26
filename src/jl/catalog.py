@@ -490,9 +490,106 @@ def check_agents(r, cat, registry):
             r.error(registry.path.name, f"'{name}' (named in {', '.join(slugs)}) is not registered")
 
 
-def check(catalog=CATALOG, dumps=(), complete=False, out=print, registry=None):
-    """Check all entries (format of 0013, reserved names of 0018), the agents registry; with dumps, the local
-    copies. Returns (entries, errors, warnings)."""
+DATA = "http://data.judaicalink.org/data/"
+IS_REPLACED_BY = "http://purl.org/dc/terms/isReplacedBy"
+
+
+def current_datasets(cat):
+    """The slugs of the datasets that are neither replaced by another nor withdrawn."""
+    replaced = {r for e in cat.entries.values() for r in as_list(e.data.get("replaces"))}
+    return sorted(s for s, e in cat.entries.items() if s not in replaced and not e.withdrawn)
+
+
+def namespace_owners(cat):
+    """namespace -> the current datasets that coin it (decision 0050: exactly one)."""
+    owners = {}
+    for s in current_datasets(cat):
+        for n in as_list(cat.entries[s].data.get("namespaces")):
+            owners.setdefault(n, []).append(s)
+    return owners
+
+
+def owner_of(iri, owners):
+    """The dataset that coins an IRI of data.judaicalink.org: the longest namespace that matches (0050), else None."""
+    if not iri.startswith(DATA):
+        return None
+    rest = iri[len(DATA):]
+    best = None
+    for n, slugs in owners.items():
+        if rest.startswith(n + "/") and (best is None or len(n) > len(best)):
+            best = n
+    return owners[best][0] if best else None
+
+
+def check_namespaces(r, cat):
+    """Every namespace is coined by one current dataset; a replaced dataset's namespaces are taken over (0050)."""
+    owners = namespace_owners(cat)
+    for n, slugs in sorted(owners.items()):
+        if len(slugs) > 1:
+            r.error("catalog", f"namespace '{n}' is coined by {', '.join(slugs)}: one dataset per namespace (0050)")
+    current = set(current_datasets(cat))
+    for s, e in sorted(cat.entries.items()):
+        if s in current or e.withdrawn:
+            continue
+        for n in as_list(e.data.get("namespaces")):
+            if n not in owners:
+                r.warn(e.path.name, f"namespace '{n}' of a replaced dataset is coined by no current dataset (0050)")
+
+
+def rdf_files(e, vid, root):
+    """The local RDF files of a version (not -meta, not deletions or other non-RDF files)."""
+    from . import rdf
+    v = e.version(vid) or {}
+    for f in v.get("files", []):
+        path = f.get("path") if isinstance(f, dict) else None
+        if not isinstance(path, str) or path.endswith("-meta.ttl.gz"):
+            continue
+        local = root / e.name / str(vid) / path
+        if local.is_file() and (rdf.rdf_format(path) or rdf.is_tar_gz(local)):
+            yield local
+
+
+def check_subjects(r, cat, root, out=print):
+    """On the store: the subjects that a stable version states about IRIs of another dataset's namespace are subjects
+    of that dataset's stable version; replacement statements (dcterms:isReplacedBy) aside (0050). Reads the stable
+    versions of all current datasets once, then those of the datasets whose IRIs others use."""
+    from . import rdf
+    owners = namespace_owners(cat)
+    foreign = {}   # slug -> {subject: owner or None}
+    for s in current_datasets(cat):
+        e = cat.entries[s]
+        if not e.stable:
+            continue
+        for path in rdf_files(e, e.stable, root):
+            for subj, pred, _ in rdf.read_triples(path):
+                if pred == IS_REPLACED_BY or not isinstance(subj, rdf.IRI) or not subj.startswith(DATA):
+                    continue
+                o = owner_of(subj, owners)
+                if o != s:
+                    foreign.setdefault(s, {})[subj] = o
+    needed = {o for subjects in foreign.values() for o in subjects.values() if o}
+    have = {}
+    for o in sorted(needed):
+        e = cat.entries[o]
+        have[o] = {subj for path in rdf_files(e, e.stable, root) for subj, _, _ in rdf.read_triples(path)}
+    for s, subjects in sorted(foreign.items()):
+        where = f"{cat.entries[s].path.name} {s}/{cat.entries[s].stable}"
+        outside = sorted(x for x, o in subjects.items() if o is None)
+        if outside:
+            r.warn(where, f"{len(outside):,} subjects in no dataset's namespace, e.g. {outside[0]} (0050)")
+        missing = {}
+        for x, o in subjects.items():
+            if o and x not in have[o]:
+                missing.setdefault(o, []).append(x)
+        for o, xs in sorted(missing.items()):
+            xs.sort()
+            r.warn(where, f"{len(xs):,} subjects that {o}/{cat.entries[o].stable} does not have, e.g. {xs[0]} (0050)")
+
+
+def check(catalog=CATALOG, dumps=(), complete=False, out=print, registry=None, subjects=None):
+    """Check all entries (format of 0013, reserved names of 0018), the agents registry, the namespaces (0050); with
+    dumps, the local copies; with subjects (the store), the subjects outside each dataset's namespaces (0050).
+    Returns (entries, errors, warnings)."""
     from .agents import Registry
     registry = registry or Registry()
     r = Report(out)
@@ -508,6 +605,9 @@ def check(catalog=CATALOG, dumps=(), complete=False, out=print, registry=None):
     check_agents(r, cat, registry)
     check_vocabulary(r, cat)
     check_version_inputs(r, cat)
+    check_namespaces(r, cat)
+    if subjects:
+        check_subjects(r, cat, subjects, out)
     if dumps and complete:
         named = {f"{e.name}/{v.get('version')}/{f.get('path')}" for e in cat.entries.values() for v in e.versions()
                  for f in v.get("files", []) if isinstance(f, dict)}
