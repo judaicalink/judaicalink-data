@@ -79,6 +79,12 @@ LANGUAGES = ["en", "de", "he"]
 JL = "http://data.judaicalink.org/data/"
 EPNS = JL + "ep/"
 JLO, FOAF, SKOS, RDFS, OWL, DCT = (PREFIXES[p] for p in ("jl", "foaf", "skos", "rdfs", "owl", "dcterms"))
+# texts as resources (decision 0049): a record's texts, their values, translations of them; a text with an attribution
+# of its own (authors, licence) is not copied into a page (it would lose its attribution there)
+TEXT_LINKS = {JLO + "hasText", JLO + "hasAbstractText"}
+TEXT_VALUE = PREFIXES["rdf"] + "value"
+TRANSLATION_OF = PREFIXES["schema"] + "translationOfWork"
+OWN_ATTRIBUTION = {DCT + "creator", DCT + "license"}
 GEO = PREFIXES["geosparql"]   # asWKT, wktLiteral (GeoSPARQL; PREFIXES["geo"] is WGS84)
 PROV = "http://www.w3.org/ns/prov#"
 GNDO = "http://d-nb.info/standards/elementset/gnd#"       # older datasets
@@ -522,6 +528,10 @@ def generate(run):
     replaced = defaultdict(set)        # IRI -> what it was replaced by (identity, if exactly one IRI)
     derived = defaultdict(set)         # IRI -> what it was derived from (only for the comparison, never identity)
     facts = defaultdict(lambda: defaultdict(list))
+    texts_of = defaultdict(set)        # record -> its texts (jl:hasText, jl:hasAbstractText)
+    text_values = defaultdict(list)    # text -> (value, lang, dataset)
+    translations = defaultdict(set)    # text -> the texts that translate it
+    attributed = set()                 # texts with an attribution of their own
     entities_cm = set()
     replaced_key = {}                  # authority key -> the key it is replaced by (in the source's own IRIs)
     identity_props = {slug: {IRI(p) for p in identifiers.declared(slug)} | {
@@ -537,6 +547,17 @@ def generate(run):
             if not s.startswith(JL) or s.startswith(EPNS):
                 continue
             s = str(s)
+            if p in TEXT_LINKS:
+                texts_of[s].add(str(o))
+                continue
+            if p == TEXT_VALUE and isinstance(o, Literal):
+                text_values[s].append((o.value, (o.lang or "").lower(), slug))
+                continue
+            if p == TRANSLATION_OF:
+                translations[str(o)].add(s)
+                continue
+            if p in OWN_ATTRIBUTION:
+                attributed.add(s)
             if p == RDF_TYPE:
                 c = CLASS_OF_TYPE.get(o)
                 owner = slug
@@ -565,6 +586,19 @@ def generate(run):
                     facts[s][field].append((o.value, (o.lang or "").lower(), slug, "literal", s))
                 else:
                     facts[s][field].append((str(o), "", slug, "uri", s))
+    # the texts of a record are its descriptions, with their translations, unless they have an attribution of their own
+    n_texts = n_skipped = 0
+    for s, ts in texts_of.items():
+        for t0 in ts:
+            for t in [t0] + sorted(translations.get(t0, ())):
+                if t in attributed or t0 in attributed:
+                    n_skipped += 1
+                    continue
+                for value, lang, slug in text_values.get(t, ()):
+                    facts[s]["abstract"].append((value, lang, slug, "literal", s))
+                    n_texts += 1
+    stats["descriptions from texts (jl:Text, translations included)"] = n_texts
+    stats["texts left out (attribution of their own)"] = n_skipped
     for e in entities_cm:   # the entities linked in Compact Memory are records (of cm-entities)
         classes[e].setdefault("cm-entities", set())
     records = {r for r in classes if r not in replaced}   # a replaced IRI is never a member (0032)
