@@ -7,6 +7,7 @@ published) is not carried over (decision 0022).
 
 ## History
 
+- 2020-11-17: Concept for the EP algorithm (Kai Eckert): https://etherpad.lobid.org/p/POm7G8iFjf
 - 2021-01-05: `ep_generator.md` (Jupytext notebook) and `ep_manager.py` (judaicalink-generators `e6686ff`).
 - 2021-01-22: run_0 of the generator in Marco Rovera's working folder (log on the labs VM: 13:17–13:28); the
   working copy has two uncommitted edits (drop empty pages, log the triple count), without effect on a first run.
