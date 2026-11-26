@@ -92,6 +92,14 @@ key normalisation (DBpedia titles, hyphenated ISNIs) and the use of `prov:wasDer
 errors of the port, corrected before the version. Compared with `ep-2026-10-06` (first made on 2026-10-12, before the YIVO and epidat records): 295,384 instead of 294,129 pages,
 the legacy NLI pages carried over (no exception), splits and merges by comparison instead of growing clusters.
 
+## Version 2026-11-26
+
+As 2026-11-11, with rujen 2026-11-26 (articles as `jl:Text`), rujen-translation 2026-11-26 and rujen-geonames
+(decision 0051), the cascade of 2026-11-26 and the datasets made again on it. Descriptions also come from `jl:Text`
+and its translations (46,891 pages). 322,783 pages, 15 new IRIs, 493 merged (rujen places joined with the pages of
+the same places through GeoNames), no splits; 22 retired: the two rujen category pages and 20 places that only
+authority records name now. conflicts 2026-11-26: 3,328.
+
 ## Version 2026-11-11
 
 As 2026-11-10, with the authority datasets and linksets of the cascade of 2026-11-11 and the datasets made again on
