@@ -1,0 +1,432 @@
+{
+ "slug": "ep",
+ "run": "run-20261126T112634Z",
+ "generator": "generators/ep/generate.py",
+ "commit": "1c677f4f05d3eb91fe59c7cfa1d54a2abb3eacea",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {
+  "identity": "linksets"
+ },
+ "input_overrides": [],
+ "started": "2026-11-26T11:26:34Z",
+ "inputs": [
+  {
+   "name": "previous",
+   "ref": "ep/2026-11-11/ep-history.ttl.gz",
+   "file": "ep-history.ttl.gz",
+   "sha256": "764c478d37b6e918d5d707a56a41f3f901a2e16a79b442f141c45c0f703fce16",
+   "bytes": 4417318
+  },
+  {
+   "name": "previous",
+   "ref": "ep/2026-11-11/ep.ttl.gz",
+   "file": "ep.ttl.gz",
+   "sha256": "750f79833484b9d44b755ed1e057b9f0b2c09f49d7c85060e58b1a964f1039c6",
+   "bytes": 55573443
+  },
+  {
+   "name": "bhr",
+   "ref": "bhr/2026-10-18/bhr-beacon.ttl.gz",
+   "file": "bhr-beacon.ttl.gz",
+   "sha256": "4474eeebbd4469688fc9d63c4dc2c1a88afd6ff46e968fb1439d4bc59b4ed0ea",
+   "bytes": 6684
+  },
+  {
+   "name": "bhr",
+   "ref": "bhr/2026-10-18/bhr-vocabulary.ttl.gz",
+   "file": "bhr-vocabulary.ttl.gz",
+   "sha256": "0b660e99e29cc378b22266a949a27d77897d120ff342a302e01f3678a08dbf2b",
+   "bytes": 563
+  },
+  {
+   "name": "bhr",
+   "ref": "bhr/2026-10-18/bhr.ttl.gz",
+   "file": "bhr.ttl.gz",
+   "sha256": "d623747814a001ba82bf00617872d840a0d01ab3c794b17453afa4569f0affa3",
+   "bytes": 2352277
+  },
+  {
+   "name": "cm_entities",
+   "ref": "cm-entities/2026-10-12/cm-entities-presence.ttl.gz",
+   "file": "cm-entities-presence.ttl.gz",
+   "sha256": "cd0544b62161b4ecc6a84a9e9918562328587106f60585db81472fde3a9d5967",
+   "bytes": 151858
+  },
+  {
+   "name": "cm_entities",
+   "ref": "cm-entities/2026-10-12/cm-entities-wikidata.ttl.gz",
+   "file": "cm-entities-wikidata.ttl.gz",
+   "sha256": "8e0d443a9eaa07fe89e68e51c6d35e642e0c034328058d930ada90a0fea20c5c",
+   "bytes": 273155
+  },
+  {
+   "name": "dbp_wiki_geo_linking",
+   "ref": "dbp-wiki-geo-linking/2021-01-13/dbp-wiki-geo-links.ttl",
+   "file": "dbp-wiki-geo-links.ttl",
+   "sha256": "25a8e0ea9d3a2eb06f5ffcfad3929328322c252454707398f28a7e5ecefd5236",
+   "bytes": 515033
+  },
+  {
+   "name": "dbpedia",
+   "ref": "dbpedia/2026-11-26/dbpedia.ttl.gz",
+   "file": "dbpedia.ttl.gz",
+   "sha256": "5cd76fdbab72d050ed079939d7e8224c65f9f539692bbc48d8ba9e90e59dba6c",
+   "bytes": 2950817
+  },
+  {
+   "name": "djh",
+   "ref": "djh/2018-10-22/djh.ttl.gz",
+   "file": "djh.ttl.gz",
+   "sha256": "b77f295c62f8687a18a4a14783add3a952248a4182d13573a3e6a8e5419e7019",
+   "bytes": 104832
+  },
+  {
+   "name": "epidat",
+   "ref": "epidat/2026-10-18/epidat.ttl.gz",
+   "file": "epidat.ttl.gz",
+   "sha256": "cd108ec89541404736dc13ae0b4875a008762f72790f82b40883e3f22019beee",
+   "bytes": 1848653
+  },
+  {
+   "name": "footprints",
+   "ref": "footprints/2026-10-26-2/footprints-vocabulary.ttl.gz",
+   "file": "footprints-vocabulary.ttl.gz",
+   "sha256": "3a631b4c790e6c477b39a9d4dd97e07bf702bc9b869c800782c4f0c0fbfd57be",
+   "bytes": 1623
+  },
+  {
+   "name": "footprints",
+   "ref": "footprints/2026-10-26-2/footprints.ttl.gz",
+   "file": "footprints.ttl.gz",
+   "sha256": "a8c3f82c7ccf32b52c97f7d0325689767974c3db8bd9481c3c8d6e013797f659",
+   "bytes": 5548113
+  },
+  {
+   "name": "gba",
+   "ref": "gba/2026-10-18/gba.ttl.gz",
+   "file": "gba.ttl.gz",
+   "sha256": "ae7d84aeba44e09a0c937676129e554b12879c75f1dc070bd83189d8ce71667a",
+   "bytes": 2981
+  },
+  {
+   "name": "geo_coordinates",
+   "ref": "geo-coordinates/2026-10-12/geo-coordinates.ttl.gz",
+   "file": "geo-coordinates.ttl.gz",
+   "sha256": "b059aeb643db2567c8f9988cc4df0080d62494006fc55ede2a93fc2b4ab01ad2",
+   "bytes": 155920
+  },
+  {
+   "name": "geo_enriched",
+   "ref": "geo-enriched/2026-11-26/geo-enriched.ttl.gz",
+   "file": "geo-enriched.ttl.gz",
+   "sha256": "48e34e93b5fba907a1eb90bf2ed75cec173f2fbb9ed7ad293b626edcfb971772",
+   "bytes": 311011
+  },
+  {
+   "name": "geonames",
+   "ref": "geonames/2026-11-26/geonames.ttl.gz",
+   "file": "geonames.ttl.gz",
+   "sha256": "cf4dff451f6cd09bb80eb69a6422d910962b8fb35ce073d80a163f9751489ea9",
+   "bytes": 2027432
+  },
+  {
+   "name": "gnd",
+   "ref": "gnd/2026-11-26/gnd.ttl.gz",
+   "file": "gnd.ttl.gz",
+   "sha256": "9e3bbb0ae87d22642d358559f40a222d9d3df3a61a7c9a8494e6dc5d9129d46c",
+   "bytes": 20406828
+  },
+  {
+   "name": "haskala",
+   "ref": "haskala/2026-10-12/haskala-gnd-2019.ttl.gz",
+   "file": "haskala-gnd-2019.ttl.gz",
+   "sha256": "1d96ec95b4954865b0c2a912e5db1fc9ce352328b6eb4b07a9ef7c6afcd7f0f7",
+   "bytes": 1257
+  },
+  {
+   "name": "haskala",
+   "ref": "haskala/2026-10-12/haskala-net.ttl.gz",
+   "file": "haskala-net.ttl.gz",
+   "sha256": "d2b6283f9ea5e15d426aeaa2ecbb983d4afd3389ca9d43762c471457e92c7cbc",
+   "bytes": 5941
+  },
+  {
+   "name": "haskala",
+   "ref": "haskala/2026-10-12/haskala-vocabulary.ttl.gz",
+   "file": "haskala-vocabulary.ttl.gz",
+   "sha256": "2bc6a01ce4bb316b4efd715533899be52bfdd273b78619f8499268b79f179440",
+   "bytes": 13093
+  },
+  {
+   "name": "haskala",
+   "ref": "haskala/2026-10-12/haskala.ttl.gz",
+   "file": "haskala.ttl.gz",
+   "sha256": "03c3c988a5abf8cd72c3fa9f963345cfa3798f77f8c5ce3482e900a874d26b2a",
+   "bytes": 871677
+  },
+  {
+   "name": "hhkeydocs",
+   "ref": "hhkeydocs/2026-10-16/hhkeydocs.ttl.gz",
+   "file": "hhkeydocs.ttl.gz",
+   "sha256": "e36abbab400c9a32d21e705fa625289ef110358ef0fec6a4bd472a94fa2ac489",
+   "bytes": 258738
+  },
+  {
+   "name": "hirsch_family",
+   "ref": "hirsch-family/2018-10-30/HirschFamily.ttl.gz",
+   "file": "HirschFamily.ttl.gz",
+   "sha256": "3e0d15737004352dd8aa63d3a82ec40b4ff4de2de329734ffa10adc94210919e",
+   "bytes": 4656
+  },
+  {
+   "name": "interlinks",
+   "ref": "interlinks/2018-07-18/interlinks.n3.gz",
+   "file": "interlinks.n3.gz",
+   "sha256": "c9935e962444296c896ee094226ff4641532c8fc72d0c54bb8e9da7e797cc466",
+   "bytes": 1903
+  },
+  {
+   "name": "interlinks",
+   "ref": "interlinks/2018-07-18/interlinks-04-enriched-09.ttl.gz",
+   "file": "interlinks-04-enriched-09.ttl.gz",
+   "sha256": "06363cc99920fb6eb2aed740b209a5514ab80867ec053774499c09bc91839bad",
+   "bytes": 35667
+  },
+  {
+   "name": "jre",
+   "ref": "jre/2019-11-29/jre.ttl.gz",
+   "file": "jre.ttl.gz",
+   "sha256": "938de30400eef55d65f129553a8c1e0156ac57aa2e1b81fb373f883bc464c932",
+   "bytes": 12926
+  },
+  {
+   "name": "lc",
+   "ref": "lc/2026-11-26/lc.ttl.gz",
+   "file": "lc.ttl.gz",
+   "sha256": "4375d2503c3e3fb77b1c4a45ff1f3c32baffb613015520eb7ac44a7ff8a21892",
+   "bytes": 10726509
+  },
+  {
+   "name": "ls_dbpedia",
+   "ref": "ls-dbpedia/2026-11-26/ls-dbpedia.ttl.gz",
+   "file": "ls-dbpedia.ttl.gz",
+   "sha256": "fba8a8cb1222719953a55aad88d4730e7e71b701866bed7c7210460f8735c6e8",
+   "bytes": 2154010
+  },
+  {
+   "name": "ls_footprints_viaf",
+   "ref": "ls-footprints-viaf/2026-11-26/ls-footprints-viaf.ttl.gz",
+   "file": "ls-footprints-viaf.ttl.gz",
+   "sha256": "3bf7c664b715f9097aa6a2d6ce17700146496081b0cd883afac45b145b361510",
+   "bytes": 11000
+  },
+  {
+   "name": "ls_geonames",
+   "ref": "ls-geonames/2026-11-26/ls-geonames.ttl.gz",
+   "file": "ls-geonames.ttl.gz",
+   "sha256": "8c8c3552b88274b84971d6ecdbb79f488a36312fe7b9d40d88149dbe08de1731",
+   "bytes": 203845
+  },
+  {
+   "name": "ls_gnd",
+   "ref": "ls-gnd/2026-11-26/ls-gnd.ttl.gz",
+   "file": "ls-gnd.ttl.gz",
+   "sha256": "3d1537900ef29f6743d5209057fc3cffeea6d243689c8797c701cb3303a5a5da",
+   "bytes": 1401317
+  },
+  {
+   "name": "ls_lc",
+   "ref": "ls-lc/2026-11-26/ls-lc.ttl.gz",
+   "file": "ls-lc.ttl.gz",
+   "sha256": "2ed77d23006989a2c1abfcce480eafece35ebf6707602b2dc74ff3113e12229d",
+   "bytes": 3254776
+  },
+  {
+   "name": "ls_nli_legacy",
+   "ref": "ls-nli-legacy/2026-10-12/ls-nli-legacy.ttl.gz",
+   "file": "ls-nli-legacy.ttl.gz",
+   "sha256": "5e0554fe573efd5006f1c9e154d49b01b25d7fb62f7dab5f24b069407a8f5888",
+   "bytes": 4821113
+  },
+  {
+   "name": "ls_viaf",
+   "ref": "ls-viaf/2026-11-26/ls-viaf.ttl.gz",
+   "file": "ls-viaf.ttl.gz",
+   "sha256": "4b7181d73b976579fffef02045c23d795e1adf8933fe21e55253307b1c5cdc81",
+   "bytes": 4983007
+  },
+  {
+   "name": "ls_wikidata",
+   "ref": "ls-wikidata/2026-11-26/ls-wikidata.ttl.gz",
+   "file": "ls-wikidata.ttl.gz",
+   "sha256": "c3d4696d5756d269d549ba0032d3ade43dcb592de650c5ca01e02c975cd8b672",
+   "bytes": 2302940
+  },
+  {
+   "name": "nli_records",
+   "ref": "nli-records/2026-10-12/nli-records.ttl.gz",
+   "file": "nli-records.ttl.gz",
+   "sha256": "bd276fe6239583d8e2e6f44108add9dacb282cf4ad24ab3e8e871b5ffed5f93e",
+   "bytes": 10690626
+  },
+  {
+   "name": "nrwbibdjg",
+   "ref": "nrwbibdjg/2026-10-18/nrwbibdjg.ttl.gz",
+   "file": "nrwbibdjg.ttl.gz",
+   "sha256": "215ea3c4060b9aed6b472b63c0a9d5d9b6d78180480e5d7abb58821418a63e37",
+   "bytes": 361897
+  },
+  {
+   "name": "record_classes",
+   "ref": "record-classes/2026-11-26/record-classes.ttl.gz",
+   "file": "record-classes.ttl.gz",
+   "sha256": "ed81417ff185f6752bf836bf9a3ed31c05a249d158556c0f34d5111d099ffb32",
+   "bytes": 51081
+  },
+  {
+   "name": "records_normalized",
+   "ref": "records-normalized/2026-11-26/records-normalized-dates.ttl.gz",
+   "file": "records-normalized-dates.ttl.gz",
+   "sha256": "feedbb77bd53de9b045dc2f34bdc0881c72422ef97b28a1e3c181e2176715bba",
+   "bytes": 1545561
+  },
+  {
+   "name": "records_normalized",
+   "ref": "records-normalized/2026-11-26/records-normalized-occupations.ttl.gz",
+   "file": "records-normalized-occupations.ttl.gz",
+   "sha256": "eb2f63944eda2e7c6a8e3d7ea5f9dc84f755f5a36787c7e237f0ba74b950bbb1",
+   "bytes": 80751
+  },
+  {
+   "name": "records_normalized",
+   "ref": "records-normalized/2026-11-26/records-normalized-places.ttl.gz",
+   "file": "records-normalized-places.ttl.gz",
+   "sha256": "632e73cea906e4bf0d7f59371692dde0d97a33bb17cd55edefc64ff3bd035508",
+   "bytes": 5062
+  },
+  {
+   "name": "rujen",
+   "ref": "rujen/2026-11-26/rujen.ttl.gz",
+   "file": "rujen.ttl.gz",
+   "sha256": "2974b03170eb65319fef273563a7b385735801b4277b6ac9a9c9fe073717ae65",
+   "bytes": 7178840
+  },
+  {
+   "name": "rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-de-abstract-translations.ttl",
+   "file": "rujen-de-abstract-translations.ttl",
+   "sha256": "d4672c18205cdc7a5160a7fbd0357edae1d3ddcc858bf9c3a8da8adae252a892",
+   "bytes": 16052827
+  },
+  {
+   "name": "rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-de-label-translations.ttl",
+   "file": "rujen-de-label-translations.ttl",
+   "sha256": "18a3012557f559d9400888cdc2f07439fe67d53ae9da2b3e6fa650db2d72a69b",
+   "bytes": 1596183
+  },
+  {
+   "name": "rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-en-abstract-translations.ttl",
+   "file": "rujen-en-abstract-translations.ttl",
+   "sha256": "6fa24d3c4d675cc0850978ed8cb81e344b40fb392b7b20667db37dc444c886de",
+   "bytes": 15332311
+  },
+  {
+   "name": "rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-en-label-translations.ttl",
+   "file": "rujen-en-label-translations.ttl",
+   "sha256": "e1eb4895c3eb307e3cff27c1add99ac0c4b6fd51e249e6becf385d14e30f0d42",
+   "bytes": 1593743
+  },
+  {
+   "name": "sosy",
+   "ref": "sosy/2026-10-12/sosy-final-01.ttl.gz",
+   "file": "sosy-final-01.ttl.gz",
+   "sha256": "c16c4f706682012415cc6234024018e525d071197dc3198d9dc0f2b24ec93484",
+   "bytes": 12555
+  },
+  {
+   "name": "stolpersteine",
+   "ref": "stolpersteine/2020-10-06/stolpersteine.ttl.gz",
+   "file": "stolpersteine.ttl.gz",
+   "sha256": "f00d52fdf756ab50694750a31d960ee0c5aace0a42e889169a4182d5efe63266",
+   "bytes": 9314
+  },
+  {
+   "name": "ubffm_persons",
+   "ref": "ubffm-persons/2019-01-24/ubffm-authors.ttl.gz",
+   "file": "ubffm-authors.ttl.gz",
+   "sha256": "6cc3ae3df6bb6972230cb77c87a269cc9cffd0d63047f62164a77ba3771f0364",
+   "bytes": 505187
+  },
+  {
+   "name": "ubffm_persons",
+   "ref": "ubffm-persons/2019-01-24/ubffm-authors-02.ttl.gz",
+   "file": "ubffm-authors-02.ttl.gz",
+   "sha256": "a6ab1fe57f453fe962fdc0066cca216207a55e0f45d35d7ad0eb526b3cce50e2",
+   "bytes": 408010
+  },
+  {
+   "name": "viaf",
+   "ref": "viaf/2026-11-26/viaf.ttl.gz",
+   "file": "viaf.ttl.gz",
+   "sha256": "f5a8761e74bfd2812622a66c837004e10b314d244533d3bbf72f5f40b89d44fe",
+   "bytes": 22978263
+  },
+  {
+   "name": "wikidata",
+   "ref": "wikidata/2026-11-26/wikidata.ttl.gz",
+   "file": "wikidata.ttl.gz",
+   "sha256": "dce8040f40598fa7e66e2e0f195dc787bff0b986777d776354d75b33040590a0",
+   "bytes": 8556404
+  },
+  {
+   "name": "yivo",
+   "ref": "yivo/2020-09-30/yivo.ttl.gz",
+   "file": "yivo.ttl.gz",
+   "sha256": "a81c03d366a2eaa103f5864e401e90386dd9cf6e08ba6c181f8c1a5152a1e842",
+   "bytes": 695155
+  }
+ ],
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-26/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-26T11:33:40Z",
+ "seconds": 425.4,
+ "notes": [
+  "{'previous IRIs': 1800519, 'previous pages': 323283, 'descriptions from texts (jl:Text, translations included)': 46891, 'texts left out (attribution of their own)': 0, 'typed IRIs that are replaced (not members)': 586, 'records': 787269, 'links refused (a second record of one dataset)': 811, 'links joining several places of one dataset through GeoNames': 19, 'groups of authority records only (no page)': 2511, 'groups': 322783, 'kept IRI': 322768, 'new IRI': 15, 'merged': 493, 'split': 0, 'retired': 22, 'highest number': 2800533}; classes {'Person': 291105, 'Place': 13517, 'Work': 15736, 'Subject': 824, 'Organization': 1601}; conflicts {'replaced GND identifiers': 3734, 'several GeoNames identifiers': 715, 'several Wikidata identifiers': 2269, 'several VIAF identifiers': 8518, 'several GND identifiers': 1563, 'several LC identifiers': 1685, 'replaced Wikidata identifiers': 935, 'several GeoNames identifiers, closely linked (same name, near)': 1505, 'incompatible classes': 42}."
+ ],
+ "deleted_by_corrections": {
+  "cm_entities": 1,
+  "dbp_wiki_geo_linking": 5,
+  "footprints": 6,
+  "gnd": 1,
+  "haskala": 2,
+  "interlinks": 20,
+  "ls_nli_legacy": 6,
+  "nli_records": 11,
+  "ubffm_persons": 1
+ },
+ "files": [
+  {
+   "path": "ep-history.ttl.gz",
+   "bytes": 4422608,
+   "sha256": "1463c111c4cba895d52d30303ad575a027ed6f3a3eb8db783c32ad7d9392b1da",
+   "triples": 1503958
+  },
+  {
+   "path": "ep.ttl.gz",
+   "bytes": 56151229,
+   "sha256": "f35198cf2f82a06280329d86f82e73c908c8527fbb989210ea73aa2b0df93517",
+   "triples": 4478691
+  }
+ ],
+ "version": "2026-11-26"
+}
