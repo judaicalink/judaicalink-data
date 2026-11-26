@@ -38,3 +38,10 @@ broken abstracts are the printed result object of the client, `"Translated(src=e
 original>, …)"`, nothing was translated (wrong source language); they are dropped, 15,583 abstracts per language
 remain. The caches are not in the inputs area (labs VM, private backup), so the translations are not made again. The
 label files are copied unchanged; with the fix off, the version has the same 62,925 triples as 2020-09-28 (checked).
+
+Fix `drop_not_in_rujen` (default on, 2026-11-26, decision 0050): translations of resources that rujen does not have
+are dropped. The 2020 run translated every label of the crawl of 2020, which held the main page of the wiki
+(`Заглавная_страница`, `rujen/zaglavnaya_stranitsa`: "Home page", "Startseite"). rujen leaves the main page out since
+2026-10-16 (`drop_main_page`), but rujen-translation 2026-10-12 was made from the translations of 2020 alone, without
+rujen as an input, so nothing removed its labels. The generator now reads rujen (`rujen/2026-10-18`) and keeps only its
+resources: 2 triples less (62,630), the abstracts were not affected.
