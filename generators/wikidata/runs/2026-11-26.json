@@ -1,0 +1,143 @@
+{
+ "slug": "wikidata",
+ "run": "run-20261126T104839Z",
+ "generator": "generators/wikidata/generate.py",
+ "commit": "e4918967692159e196209d743fc6e50054529374",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {},
+ "input_overrides": [],
+ "started": "2026-11-26T10:48:39Z",
+ "inputs": [
+  {
+   "name": "entities",
+   "ref": "inputs:cascade/2026-11-26/entities.jsonl.gz",
+   "file": "entities.jsonl.gz",
+   "sha256": "71fefe213ad38b80c15c13f86340d0c3ab4df9d9f34b9c69998f044679b39c0a",
+   "bytes": 11652035
+  },
+  {
+   "name": "selection",
+   "ref": "inputs:cascade/2026-11-26/wikidata-selection.tsv.gz",
+   "file": "wikidata-selection.tsv.gz",
+   "sha256": "034a70921a0cae7265e1900b322cbc9d22258138a461f948902c4f822d58fd26",
+   "bytes": 3551125
+  }
+ ],
+ "input_descriptions": {
+  "inputs:cascade/2026-11-26": {
+   "title": "The cascade of the authority datasets, 2026-11-26",
+   "origin": "jl cascade (src/jl/cascade.py) on the stable versions of 2026-11-26 (rujen and rujen-translation 2026-11-26 new) and the run of rujen-geonames (run-20261126T101948Z, its first version), with the lookups of generators/<slug>/lookup.py: the indexes of the GND, LC, VIAF and GeoNames dumps (the inputs of those generators) and the Wikidata and Wikipedia APIs (answers cached)",
+   "description": "<slug>-selection.tsv.gz: the selection of each authority dataset (gnd, lc, geonames, viaf, wikidata, dbpedia; source, identifier, current identifier, reason, detail); entities.jsonl.gz, find-<P>.tsv: the Wikidata answers for the selected items; titles-<lang>.jsonl: the Wikipedia answers for the selected titles; cascade.json: rounds and sizes.",
+   "date": "2026-11-26",
+   "note": "Not published: the intermediate result the authority generators read (decision 0029)."
+  }
+ },
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-11/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-26T10:48:55Z",
+ "seconds": 16.3,
+ "notes": [
+  "92,747 items; by reason: linked 80,037 (80,037 not in the reasons before), replaces 33 (0 not in the reasons before), by-gnd 62,319 (188 not in the reasons before), by-viaf 84,211 (10,915 not in the reasons before), by-lc-names 61,273 (44 not in the reasons before), by-geonames 10,172 (1,283 not in the reasons before), by-isni 61,909 (28 not in the reasons before); 959 named items merged, 18 named items deleted; 0 identifier statements left out because they cite JudaicaLink."
+ ],
+ "files": [
+  {
+   "path": "wikidata-selection.tsv.gz",
+   "bytes": 3476487,
+   "sha256": "df3b05b4c9fce8264172ce09d4427ad9e7c75bb8c62a3d28fa50625264a523bd"
+  },
+  {
+   "path": "wikidata.ttl.gz",
+   "bytes": 8556404,
+   "sha256": "dce8040f40598fa7e66e2e0f195dc787bff0b986777d776354d75b33040590a0",
+   "triples": 1261241
+  }
+ ],
+ "authority_links": {
+  "geonames": {
+   "dataset": "geonames",
+   "named": 10360,
+   "new": 2255,
+   "examples": [
+    "11304768",
+    "11304786",
+    "11305152",
+    "11352681",
+    "11747170"
+   ],
+   "selection": "geonames/2026-11-11"
+  },
+  "gnd": {
+   "dataset": "gnd",
+   "named": 62754,
+   "new": 618,
+   "examples": [
+    "10004715-4",
+    "10176947-7",
+    "1022114026",
+    "1022225464",
+    "1022274503"
+   ],
+   "selection": "gnd/2026-11-11"
+  },
+  "lc": {
+   "dataset": "lc",
+   "named": 61710,
+   "new": 582,
+   "examples": [
+    "n00010353",
+    "n00022637",
+    "n00035173",
+    "n00035350",
+    "n00039482"
+   ],
+   "selection": "lc/2026-11-11"
+  },
+  "viaf": {
+   "dataset": "viaf",
+   "named": 89169,
+   "new": 808,
+   "examples": [
+    "1021150943133926760007",
+    "1070159474196827661288",
+    "1084154380990530291515",
+    "112163936023900830874",
+    "115148570714524311825"
+   ],
+   "selection": "viaf/2026-11-11"
+  },
+  "dbpedia (wikipedia-de)": {
+   "dataset": "dbpedia",
+   "named": 36536,
+   "new": 1682,
+   "examples": [
+    "Abakan_(Stadt)",
+    "Abascha",
+    "Abastumani_(Adigeni)",
+    "Abatskoje",
+    "Abbotsford_(British_Columbia)"
+   ],
+   "selection": "dbpedia/2026-11-11"
+  },
+  "dbpedia (wikipedia-en)": {
+   "dataset": "dbpedia",
+   "named": 40822,
+   "new": 1959,
+   "examples": [
+    "Abakan",
+    "Abasha",
+    "Abastumani",
+    "Abastumani_(Adigeni_municipality)",
+    "Abatskoye"
+   ],
+   "selection": "dbpedia/2026-11-11"
+  }
+ },
+ "version": "2026-11-26"
+}

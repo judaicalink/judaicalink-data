@@ -1,0 +1,94 @@
+{
+ "slug": "rujen-geonames",
+ "run": "run-20261126T101948Z",
+ "generator": "generators/rujen-geonames/generate.py",
+ "commit": "366aca135c1eb4348eb0990c9439cac066f14905",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {},
+ "input_overrides": [],
+ "started": "2026-11-26T10:19:48Z",
+ "shared_code": [
+  "generators/rujen-geonames/match.py"
+ ],
+ "inputs": [
+  {
+   "name": "rujen",
+   "ref": "rujen/2026-11-26/rujen.ttl.gz",
+   "file": "rujen.ttl.gz",
+   "sha256": "2974b03170eb65319fef273563a7b385735801b4277b6ac9a9c9fe073717ae65",
+   "bytes": 7178840
+  },
+  {
+   "name": "all_countries",
+   "ref": "inputs:geonames/dump-2026-10-15/allCountries.zip",
+   "file": "allCountries.zip",
+   "sha256": "2fbf54cea14028837ed0571fc424402fd6a84afe09ed5208b0553bcd2815223b",
+   "bytes": 422029404
+  },
+  {
+   "name": "alternate_names",
+   "ref": "inputs:geonames/dump-2026-10-15/alternateNamesV2.zip",
+   "file": "alternateNamesV2.zip",
+   "sha256": "8f3e7b963d0bd31c3465df489fc59f2eda4930f1b28d0c0a6a4d0b37bb3dbe51",
+   "bytes": 204846759
+  },
+  {
+   "name": "verdicts",
+   "ref": "inputs:rujen/geonames-verdicts-2026-11-26/verdicts.jsonl",
+   "file": "verdicts.jsonl",
+   "sha256": "131f11aff761ebcf33d7bdbbbaf48b8e7ae8c891e3150df150c6a26b849dbbba",
+   "bytes": 108739
+  }
+ ],
+ "input_descriptions": {
+  "inputs:geonames/dump-2026-10-15": {
+   "title": "GeoNames: the full dump (allCountries), alternate names, admin1 codes and country info (2026-10-15)",
+   "origin": "https://download.geonames.org/export/dump/",
+   "description": "The GeoNames data dump as offered on 2026-10-15 (files dated 2026-10-15 by the server): allCountries.zip (all features, one line per GeoNames record: id, name, ASCII name, alternate names, coordinates, feature class and code, country, admin codes, population, ...), alternateNamesV2.zip (the alternate names with their language, preferred/short/colloquial/historic flags), admin1CodesASCII.txt (names of the first-level administrative divisions), countryInfo.txt (countries), readme.txt (the format). Licence CC BY 4.0 (readme.txt). Used to find GeoNames ids for place names offline and deterministically.",
+   "date": "2026-10-15",
+   "note": "Not published: a copy of a third-party dump (CC BY 4.0), kept to make datasets that match places against GeoNames again without network access."
+  },
+  "inputs:rujen/geonames-verdicts-2026-11-26": {
+   "title": "rujen: the GeoNames places of the articles the rules leave, judged by an LLM (2026-11-26)",
+   "origin": "LLM judging (Claude Opus 5.5, Claude Code agents) of the evidence made by generators/rujen-geonames/evidence.py",
+   "description": "The judgements behind rujen-geonames (decision 0051). First pass: four agents judged 676 articles (evidence-pass1.jsonl, made by the prototype of evidence.py: same rules, but region and district compared by the Russian names only, and the seat of a district sometimes another place of its name) by instruction.md (verdicts-pass1.jsonl, by i: 575 ids, 57 none, 44 undecidable). evidence.jsonl: the cases of evidence.py as committed (679; seat lookup fixed, region and district by all Cyrillic names). Second pass: two agents judged again 247 articles (review.jsonl: the evidence of evidence.jsonl with the first verdict) by instruction-review.md, with the rules the first judges had applied differently (only the evidence of the line, entries less than 2 km apart one place, populated before abandoned or historical, 30 km from the district seat, regions of the past): verdicts-pass2.jsonl. verdicts.jsonl: the final verdict per record (second pass where it judged, else the first; the cases of evidence.jsonl only): 560 ids, 71 none, 48 undecidable.",
+   "date": "2026-11-26",
+   "note": "Not published as such: the decisions file of the dataset gives the outcome and reason for every place."
+  }
+ },
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-11/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-26T10:20:17Z",
+ "seconds": 29.1,
+ "notes": [
+  "left out: judged none: 71",
+  "left out: judged undecidable: 48",
+  "left out: none, not judged: 645",
+  "linked by judging: 560",
+  "linked by rule: 3,689",
+  "not matched: a cross-reference: 2,165",
+  "not matched: no country in the header: 73",
+  "not matched: no longer a place of its own: 195"
+ ],
+ "files": [
+  {
+   "path": "rujen-geonames-decisions.tsv.gz",
+   "bytes": 81788,
+   "sha256": "994822d2bc9eadc2877bb23d9826fe7e0b1d7fb884f2f03f7720cf52907c3301"
+  },
+  {
+   "path": "rujen-geonames.ttl.gz",
+   "bytes": 37372,
+   "sha256": "4eece86cc5fa068e54267ed7d9703c34e37935cb044e6c68df41d5c2fa0c3413",
+   "triples": 4249
+  }
+ ],
+ "version": "2026-11-26"
+}

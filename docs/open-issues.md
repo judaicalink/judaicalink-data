@@ -5,6 +5,17 @@ solved is in the decisions, the changelogs of the versions and the git history.
 
 ## Identity and authority data (decisions 0029, 0032)
 
+- **rujen persons to the GND** (0051, next round after rujen-geonames): rujen states no identifiers; its 8,283
+  persons join only through the 28 Wikidata items with P10278. 6,469 begin with "NAME First name Patronymic (year,
+  place – year, place), occupation". Match against the GND itself (EntityFacts dump `inputs:gnd/entityfacts-2026-10-13`:
+  preferred and variant names, some Cyrillic, life dates, places, occupations), never Wikidata: candidates by surname
+  (Cyrillic, and romanized as the GND writes it) and birth year, then death year, places and occupation; the rest
+  judged as for the places (`generators/rujen-geonames/` as the model), a dataset `rujen-gnd`, a cascade round.
+  Expect fewer matches (many Soviet-era persons are not in the GND) and more namesakes.
+- **rujen cross-references** ("…, см. …", 2,165 of the places, also persons): records of alternative names that point
+  to another article (`jl:referTo`); not matched by rujen-geonames. Whether they are the same entity as their target
+  (and should join it) is open.
+
 - **Below the quality threshold** (`catalog/link-quality.toml`): the VIAF numbers of footprints (0.94, lower bound
   0.87; judged one by one, the correct ones in ls-footprints-viaf, decision 0037) and the links of the withdrawn
   2014links stay in their datasets but join nothing.

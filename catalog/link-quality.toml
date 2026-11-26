@@ -1026,3 +1026,17 @@ undecidable = 0
 links = 38451
 sample = 100
 report = "docs/reports/2026-10-18-link-quality.md"
+
+[[unit]]
+dataset = "rujen-geonames"
+property = "owl:sameAs"
+source = "geonames"
+accuracy = 1.0
+lower = 0.963
+upper = 1.0
+correct = 100
+wrong = 0
+undecidable = 0
+links = 4249
+sample = 100
+report = "docs/reports/2026-11-26-link-quality-rujen-geonames.md"

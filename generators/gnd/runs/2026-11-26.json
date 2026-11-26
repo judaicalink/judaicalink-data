@@ -1,0 +1,591 @@
+{
+ "slug": "gnd",
+ "run": "run-20261126T103123Z",
+ "generator": "generators/gnd/generate.py",
+ "commit": "e4918967692159e196209d743fc6e50054529374",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {
+  "area_rule": "off",
+  "drop_placeholders": true
+ },
+ "input_overrides": [],
+ "started": "2026-11-26T10:31:23Z",
+ "inputs": [
+  {
+   "name": "lds",
+   "ref": "inputs:gnd/lds-2026-02-17/authorities-gnd_lds_20260217.nt.gz",
+   "file": "authorities-gnd_lds_20260217.nt.gz",
+   "sha256": "e773583749c425a815e923a4c4a4dcbe26e33c607a4111d8efb56992b42f9a75",
+   "bytes": 2591266134
+  },
+  {
+   "name": "entityfacts",
+   "ref": "inputs:gnd/entityfacts-2026-10-13/authorities-gnd_entityfacts_20261013.ndjson.gz",
+   "file": "authorities-gnd_entityfacts_20261013.ndjson.gz",
+   "sha256": "52a8b26cc1fdfdaf9ac6de14e66e77d0c5f027fd4dc3f0399ec0aef5972382e8",
+   "bytes": 1364213931
+  },
+  {
+   "name": "redirects",
+   "ref": "inputs:gnd/redirects-2026-10-13/authorities-gnd_umlenk_loesch_20261013.jsonld.gz",
+   "file": "authorities-gnd_umlenk_loesch_20261013.jsonld.gz",
+   "sha256": "5f6d3004e4f9ceeea00090234041b629a29edebab6076ac3b88ed3e795b5fa58",
+   "bytes": 8480330
+  },
+  {
+   "name": "freimann",
+   "ref": "inputs:gnd/ubffm-lists-2018/Freimann-GND-03.rdf",
+   "file": "Freimann-GND-03.rdf",
+   "sha256": "b8a3fdca63a865b3a4ac6131cfbcd363eefc8579dd192251c90b0a084b41007c",
+   "bytes": 116362
+  },
+  {
+   "name": "ubffm_authors",
+   "ref": "inputs:gnd/ubffm-lists-2018/tp-records_gnd-ids.csv",
+   "file": "tp-records_gnd-ids.csv",
+   "sha256": "17d5f5300c9c098f0838a637d9c64fdd271694949069da8b9a65751ec418684d",
+   "bytes": 1361153
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/generated_persons_GND.ttl.gz",
+   "file": "generated_persons_GND.ttl.gz",
+   "sha256": "ab4565b96130b30f1a73ec7ce18f1d2a0ba63e51d9e0d24577147a20bf5ea55c",
+   "bytes": 288346
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/generated_persons_GND_enriched.ttl.gz",
+   "file": "generated_persons_GND_enriched.ttl.gz",
+   "sha256": "a0e44d4858926dede65493f4b4da23df8137d4fca6ac03a382920323ffc3672e",
+   "bytes": 339726
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/Freimann-GND-enriched-05.ttl.gz",
+   "file": "Freimann-GND-enriched-05.ttl.gz",
+   "sha256": "c47cba2d316625202e97e2328266e0e1d6289af70ae1303292da2a9c83c1dcb2",
+   "bytes": 35454
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/ub-authors.ttl.gz",
+   "file": "ub-authors.ttl.gz",
+   "sha256": "1399b7c2b1695b151917f398f63e78fa7207e475d0ef256bc8173112597046e3",
+   "bytes": 2407331
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/Entityfacts-ubgnd-sameas.ttl.gz",
+   "file": "Entityfacts-ubgnd-sameas.ttl.gz",
+   "sha256": "3f41408595864abfd4b1d01baebc3f08fb61799f4ba73642a4140bcd9e6f8fcd",
+   "bytes": 1907589
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/Entityfacts-gnd-sameas.ttl.gz",
+   "file": "Entityfacts-gnd-sameas.ttl.gz",
+   "sha256": "b13b59fa8113da1d0f6105f34efebba0a9b5e7c8fa7981e98c29c2c24b2ca6f5",
+   "bytes": 213523
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/Entityfacts-freimann-sameas.ttl.gz",
+   "file": "Entityfacts-freimann-sameas.ttl.gz",
+   "sha256": "4c5f08614b7689d04b0aae34e1828d69c5c1a3b62f724943bf29e2729e7459bf",
+   "bytes": 35142
+  },
+  {
+   "name": "previous",
+   "ref": "gnd-persons/2018-11-29/jl-zbw.ttl.gz",
+   "file": "jl-zbw.ttl.gz",
+   "sha256": "58dc19daf6495f84e78110c0c3472692736f4b2ff911caa4b3b82eba2c73b1d9",
+   "bytes": 5731
+  },
+  {
+   "name": "selection",
+   "ref": "inputs:cascade/2026-11-26/gnd-selection.tsv.gz",
+   "file": "gnd-selection.tsv.gz",
+   "sha256": "32179fe667083f2e5d52602b540f0b7b4b9374b67329d5c78a5a720bb09eaf44",
+   "bytes": 1148601
+  },
+  {
+   "name": "linked_bhr",
+   "ref": "bhr/2026-10-18/bhr-beacon.ttl.gz",
+   "file": "bhr-beacon.ttl.gz",
+   "sha256": "4474eeebbd4469688fc9d63c4dc2c1a88afd6ff46e968fb1439d4bc59b4ed0ea",
+   "bytes": 6684
+  },
+  {
+   "name": "linked_bhr",
+   "ref": "bhr/2026-10-18/bhr-vocabulary.ttl.gz",
+   "file": "bhr-vocabulary.ttl.gz",
+   "sha256": "0b660e99e29cc378b22266a949a27d77897d120ff342a302e01f3678a08dbf2b",
+   "bytes": 563
+  },
+  {
+   "name": "linked_bhr",
+   "ref": "bhr/2026-10-18/bhr.ttl.gz",
+   "file": "bhr.ttl.gz",
+   "sha256": "d623747814a001ba82bf00617872d840a0d01ab3c794b17453afa4569f0affa3",
+   "bytes": 2352277
+  },
+  {
+   "name": "linked_cm_entities",
+   "ref": "cm-entities/2026-10-12/cm-entities-presence.ttl.gz",
+   "file": "cm-entities-presence.ttl.gz",
+   "sha256": "cd0544b62161b4ecc6a84a9e9918562328587106f60585db81472fde3a9d5967",
+   "bytes": 151858
+  },
+  {
+   "name": "linked_cm_entities",
+   "ref": "cm-entities/2026-10-12/cm-entities-wikidata.ttl.gz",
+   "file": "cm-entities-wikidata.ttl.gz",
+   "sha256": "8e0d443a9eaa07fe89e68e51c6d35e642e0c034328058d930ada90a0fea20c5c",
+   "bytes": 273155
+  },
+  {
+   "name": "linked_conflicts",
+   "ref": "conflicts/2026-11-11/conflicts.ttl.gz",
+   "file": "conflicts.ttl.gz",
+   "sha256": "5a3580717aa756fc85da578f05bb49c38016f7afe601346a5a93c11256777f42",
+   "bytes": 184605
+  },
+  {
+   "name": "linked_dbp_wiki_geo_linking",
+   "ref": "dbp-wiki-geo-linking/2021-01-13/dbp-wiki-geo-links.ttl",
+   "file": "dbp-wiki-geo-links.ttl",
+   "sha256": "25a8e0ea9d3a2eb06f5ffcfad3929328322c252454707398f28a7e5ecefd5236",
+   "bytes": 515033
+  },
+  {
+   "name": "linked_dbpedia",
+   "ref": "dbpedia/2026-11-11/dbpedia.ttl.gz",
+   "file": "dbpedia.ttl.gz",
+   "sha256": "0ee37cb1b3cc3b0871683c9e8b4240cc0d4990c17e4e303c8e3975776be1b283",
+   "bytes": 2866410
+  },
+  {
+   "name": "linked_djh",
+   "ref": "djh/2018-10-22/djh.ttl.gz",
+   "file": "djh.ttl.gz",
+   "sha256": "b77f295c62f8687a18a4a14783add3a952248a4182d13573a3e6a8e5419e7019",
+   "bytes": 104832
+  },
+  {
+   "name": "linked_epidat",
+   "ref": "epidat/2026-10-18/epidat.ttl.gz",
+   "file": "epidat.ttl.gz",
+   "sha256": "cd108ec89541404736dc13ae0b4875a008762f72790f82b40883e3f22019beee",
+   "bytes": 1848653
+  },
+  {
+   "name": "linked_footprints",
+   "ref": "footprints/2026-10-26-2/footprints-vocabulary.ttl.gz",
+   "file": "footprints-vocabulary.ttl.gz",
+   "sha256": "3a631b4c790e6c477b39a9d4dd97e07bf702bc9b869c800782c4f0c0fbfd57be",
+   "bytes": 1623
+  },
+  {
+   "name": "linked_footprints",
+   "ref": "footprints/2026-10-26-2/footprints.ttl.gz",
+   "file": "footprints.ttl.gz",
+   "sha256": "a8c3f82c7ccf32b52c97f7d0325689767974c3db8bd9481c3c8d6e013797f659",
+   "bytes": 5548113
+  },
+  {
+   "name": "linked_gba",
+   "ref": "gba/2026-10-18/gba.ttl.gz",
+   "file": "gba.ttl.gz",
+   "sha256": "ae7d84aeba44e09a0c937676129e554b12879c75f1dc070bd83189d8ce71667a",
+   "bytes": 2981
+  },
+  {
+   "name": "linked_geo_coordinates",
+   "ref": "geo-coordinates/2026-10-12/geo-coordinates.ttl.gz",
+   "file": "geo-coordinates.ttl.gz",
+   "sha256": "b059aeb643db2567c8f9988cc4df0080d62494006fc55ede2a93fc2b4ab01ad2",
+   "bytes": 155920
+  },
+  {
+   "name": "linked_geo_enriched",
+   "ref": "geo-enriched/2026-11-11/geo-enriched.ttl.gz",
+   "file": "geo-enriched.ttl.gz",
+   "sha256": "750819bda6a93ad45bb3296dc7ff4ccdf43f7308d0f6672dda770d293b994fe8",
+   "bytes": 310373
+  },
+  {
+   "name": "linked_geonames",
+   "ref": "geonames/2026-11-11/geonames.ttl.gz",
+   "file": "geonames.ttl.gz",
+   "sha256": "e92891ca6b1ce4ea2047ae502e65d6792d094982d98c28e00ea575c0a01e71d9",
+   "bytes": 1638609
+  },
+  {
+   "name": "linked_haskala",
+   "ref": "haskala/2026-10-12/haskala-gnd-2019.ttl.gz",
+   "file": "haskala-gnd-2019.ttl.gz",
+   "sha256": "1d96ec95b4954865b0c2a912e5db1fc9ce352328b6eb4b07a9ef7c6afcd7f0f7",
+   "bytes": 1257
+  },
+  {
+   "name": "linked_haskala",
+   "ref": "haskala/2026-10-12/haskala-net.ttl.gz",
+   "file": "haskala-net.ttl.gz",
+   "sha256": "d2b6283f9ea5e15d426aeaa2ecbb983d4afd3389ca9d43762c471457e92c7cbc",
+   "bytes": 5941
+  },
+  {
+   "name": "linked_haskala",
+   "ref": "haskala/2026-10-12/haskala-vocabulary.ttl.gz",
+   "file": "haskala-vocabulary.ttl.gz",
+   "sha256": "2bc6a01ce4bb316b4efd715533899be52bfdd273b78619f8499268b79f179440",
+   "bytes": 13093
+  },
+  {
+   "name": "linked_haskala",
+   "ref": "haskala/2026-10-12/haskala.ttl.gz",
+   "file": "haskala.ttl.gz",
+   "sha256": "03c3c988a5abf8cd72c3fa9f963345cfa3798f77f8c5ce3482e900a874d26b2a",
+   "bytes": 871677
+  },
+  {
+   "name": "linked_hhkeydocs",
+   "ref": "hhkeydocs/2026-10-16/hhkeydocs.ttl.gz",
+   "file": "hhkeydocs.ttl.gz",
+   "sha256": "e36abbab400c9a32d21e705fa625289ef110358ef0fec6a4bd472a94fa2ac489",
+   "bytes": 258738
+  },
+  {
+   "name": "linked_hirsch_family",
+   "ref": "hirsch-family/2018-10-30/HirschFamily.ttl.gz",
+   "file": "HirschFamily.ttl.gz",
+   "sha256": "3e0d15737004352dd8aa63d3a82ec40b4ff4de2de329734ffa10adc94210919e",
+   "bytes": 4656
+  },
+  {
+   "name": "linked_interlinks",
+   "ref": "interlinks/2018-07-18/interlinks.n3.gz",
+   "file": "interlinks.n3.gz",
+   "sha256": "c9935e962444296c896ee094226ff4641532c8fc72d0c54bb8e9da7e797cc466",
+   "bytes": 1903
+  },
+  {
+   "name": "linked_interlinks",
+   "ref": "interlinks/2018-07-18/interlinks-04-enriched-09.ttl.gz",
+   "file": "interlinks-04-enriched-09.ttl.gz",
+   "sha256": "06363cc99920fb6eb2aed740b209a5514ab80867ec053774499c09bc91839bad",
+   "bytes": 35667
+  },
+  {
+   "name": "linked_jre",
+   "ref": "jre/2019-11-29/jre.ttl.gz",
+   "file": "jre.ttl.gz",
+   "sha256": "938de30400eef55d65f129553a8c1e0156ac57aa2e1b81fb373f883bc464c932",
+   "bytes": 12926
+  },
+  {
+   "name": "linked_lc",
+   "ref": "lc/2026-11-11/lc.ttl.gz",
+   "file": "lc.ttl.gz",
+   "sha256": "2b753bca0c632a977fa22306714d12d05043817007891e3b1fb314a7c0eb58e1",
+   "bytes": 10657639
+  },
+  {
+   "name": "linked_ls_nli_legacy",
+   "ref": "ls-nli-legacy/2026-10-12/ls-nli-legacy.ttl.gz",
+   "file": "ls-nli-legacy.ttl.gz",
+   "sha256": "5e0554fe573efd5006f1c9e154d49b01b25d7fb62f7dab5f24b069407a8f5888",
+   "bytes": 4821113
+  },
+  {
+   "name": "linked_nli_records",
+   "ref": "nli-records/2026-10-12/nli-records.ttl.gz",
+   "file": "nli-records.ttl.gz",
+   "sha256": "bd276fe6239583d8e2e6f44108add9dacb282cf4ad24ab3e8e871b5ffed5f93e",
+   "bytes": 10690626
+  },
+  {
+   "name": "linked_nrwbibdjg",
+   "ref": "nrwbibdjg/2026-10-18/nrwbibdjg.ttl.gz",
+   "file": "nrwbibdjg.ttl.gz",
+   "sha256": "215ea3c4060b9aed6b472b63c0a9d5d9b6d78180480e5d7abb58821418a63e37",
+   "bytes": 361897
+  },
+  {
+   "name": "linked_occupations",
+   "ref": "occupations/2026-11-11/occupations.ttl.gz",
+   "file": "occupations.ttl.gz",
+   "sha256": "230541ce9f21652bb22240830e6e04108d34197a5fa3dd627b7b3545959ac3ec",
+   "bytes": 80751
+  },
+  {
+   "name": "linked_record_classes",
+   "ref": "record-classes/2026-11-11/record-classes.ttl.gz",
+   "file": "record-classes.ttl.gz",
+   "sha256": "70d175f4748e9b2150e492cea515f976193e819e2f0ac9271226d6b8ff9d9607",
+   "bytes": 51081
+  },
+  {
+   "name": "linked_records_normalized",
+   "ref": "records-normalized/2026-11-11/records-normalized-dates.ttl.gz",
+   "file": "records-normalized-dates.ttl.gz",
+   "sha256": "c8ee3f2b2041d5278942f147eeaffdb6d21b1f119d5458ab0026dffb4149eb44",
+   "bytes": 1519902
+  },
+  {
+   "name": "linked_records_normalized",
+   "ref": "records-normalized/2026-11-11/records-normalized-occupations.ttl.gz",
+   "file": "records-normalized-occupations.ttl.gz",
+   "sha256": "20a259964c9a9b1490eb6e509088974b1d1e7096df21cb8862c964584afebe12",
+   "bytes": 80749
+  },
+  {
+   "name": "linked_records_normalized",
+   "ref": "records-normalized/2026-11-11/records-normalized-places.ttl.gz",
+   "file": "records-normalized-places.ttl.gz",
+   "sha256": "f0aa5622acd32abbf188888bb3cc775b71a28313f16e6ced4b7f60d3f1f86dac",
+   "bytes": 4999
+  },
+  {
+   "name": "linked_rujen",
+   "ref": "rujen/2026-11-26/rujen.ttl.gz",
+   "file": "rujen.ttl.gz",
+   "sha256": "2974b03170eb65319fef273563a7b385735801b4277b6ac9a9c9fe073717ae65",
+   "bytes": 7178840
+  },
+  {
+   "name": "linked_rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-de-abstract-translations.ttl",
+   "file": "rujen-de-abstract-translations.ttl",
+   "sha256": "d4672c18205cdc7a5160a7fbd0357edae1d3ddcc858bf9c3a8da8adae252a892",
+   "bytes": 16052827
+  },
+  {
+   "name": "linked_rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-de-label-translations.ttl",
+   "file": "rujen-de-label-translations.ttl",
+   "sha256": "18a3012557f559d9400888cdc2f07439fe67d53ae9da2b3e6fa650db2d72a69b",
+   "bytes": 1596183
+  },
+  {
+   "name": "linked_rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-en-abstract-translations.ttl",
+   "file": "rujen-en-abstract-translations.ttl",
+   "sha256": "6fa24d3c4d675cc0850978ed8cb81e344b40fb392b7b20667db37dc444c886de",
+   "bytes": 15332311
+  },
+  {
+   "name": "linked_rujen_translation",
+   "ref": "rujen-translation/2026-11-26/rujen-en-label-translations.ttl",
+   "file": "rujen-en-label-translations.ttl",
+   "sha256": "e1eb4895c3eb307e3cff27c1add99ac0c4b6fd51e249e6becf385d14e30f0d42",
+   "bytes": 1593743
+  },
+  {
+   "name": "linked_sosy",
+   "ref": "sosy/2026-10-12/sosy-final-01.ttl.gz",
+   "file": "sosy-final-01.ttl.gz",
+   "sha256": "c16c4f706682012415cc6234024018e525d071197dc3198d9dc0f2b24ec93484",
+   "bytes": 12555
+  },
+  {
+   "name": "linked_stolpersteine",
+   "ref": "stolpersteine/2020-10-06/stolpersteine.ttl.gz",
+   "file": "stolpersteine.ttl.gz",
+   "sha256": "f00d52fdf756ab50694750a31d960ee0c5aace0a42e889169a4182d5efe63266",
+   "bytes": 9314
+  },
+  {
+   "name": "linked_ubffm_persons",
+   "ref": "ubffm-persons/2019-01-24/ubffm-authors.ttl.gz",
+   "file": "ubffm-authors.ttl.gz",
+   "sha256": "6cc3ae3df6bb6972230cb77c87a269cc9cffd0d63047f62164a77ba3771f0364",
+   "bytes": 505187
+  },
+  {
+   "name": "linked_ubffm_persons",
+   "ref": "ubffm-persons/2019-01-24/ubffm-authors-02.ttl.gz",
+   "file": "ubffm-authors-02.ttl.gz",
+   "sha256": "a6ab1fe57f453fe962fdc0066cca216207a55e0f45d35d7ad0eb526b3cce50e2",
+   "bytes": 408010
+  },
+  {
+   "name": "linked_viaf",
+   "ref": "viaf/2026-11-11/viaf.ttl.gz",
+   "file": "viaf.ttl.gz",
+   "sha256": "8277bf9d4d0078dca5256153d8c74de47d45c33dbceb78b0c1c4d363d911a42a",
+   "bytes": 22777924
+  },
+  {
+   "name": "linked_wikidata",
+   "ref": "wikidata/2026-11-11/wikidata.ttl.gz",
+   "file": "wikidata.ttl.gz",
+   "sha256": "fc1f8649b8b3ca1356eee4a18f7bb6c39e096f1a2643be17dc43f5f6de682585",
+   "bytes": 8420403
+  },
+  {
+   "name": "linked_yivo",
+   "ref": "yivo/2020-09-30/yivo.ttl.gz",
+   "file": "yivo.ttl.gz",
+   "sha256": "a81c03d366a2eaa103f5864e401e90386dd9cf6e08ba6c181f8c1a5152a1e842",
+   "bytes": 695155
+  }
+ ],
+ "input_descriptions": {
+  "inputs:gnd/lds-2026-02-17": {
+   "title": "GND, complete (Linked Data Service, N-Triples), 2026-02-17",
+   "origin": "https://data.dnb.de/opendata/authorities-gnd_lds_20260217.nt.gz",
+   "description": "The complete Gemeinsame Normdatei (all entity types) as published by the Deutsche Nationalbibliothek in its Linked Data Service, N-Triples, state 2026-02-17 (file dated 2026-03-02), downloaded 2026-10-16. Licence CC0 1.0 (data.dnb.de/opendata).",
+   "date": "2026-02-17",
+   "note": "Not published: a copy of a public source, the input of the dataset gnd (decision 0029)."
+  },
+  "inputs:gnd/entityfacts-2026-10-13": {
+   "title": "GND EntityFacts, complete (NDJSON), 2026-10-13",
+   "origin": "https://data.dnb.de/opendata/authorities-gnd_entityfacts_20261013.ndjson.gz",
+   "description": "DNB EntityFacts for all GND entities, one JSON-LD object per line, state 2026-10-13, downloaded 2026-10-16: among others the links of each GND entity to other authority files and knowledge bases (sameAs). Licence CC0 1.0 (data.dnb.de/opendata).",
+   "date": "2026-10-13",
+   "note": "Not published: a copy of a public source, the input of the dataset gnd (decision 0029)."
+  },
+  "inputs:gnd/redirects-2026-10-13": {
+   "title": "GND redirects and deletions (JSON-LD), 2026-10-13",
+   "origin": "https://data.dnb.de/opendata/authorities-gnd_umlenk_loesch_20261013.jsonld.gz",
+   "description": "The GND numbers that the DNB has redirected to another record (owl:sameAs, dnb:canonicalUri) or deleted, state 2026-10-13, downloaded 2026-10-16. Licence CC0 1.0 (data.dnb.de/opendata).",
+   "date": "2026-10-13",
+   "note": "Not published: a copy of a public source, the input of the dataset gnd (decision 0029)."
+  },
+  "inputs:gnd/ubffm-lists-2018": {
+   "title": "GND numbers of the Freimann collection and of the authors of UB Frankfurt (2018)",
+   "origin": "judaicalink-generators, legacy/gnd-persons/output/Freimann-GND-03.rdf and legacy/gnd-persons/sources/tp-records_gnd-ids.csv",
+   "description": "Freimann-GND-03.rdf: the persons of the Freimann collection of UB Frankfurt with their GND numbers (2018-02, input of Freimann-GND-enrich.py, gnd-persons 2018-11-29). tp-records_gnd-ids.csv: the GND numbers of the person records (Tp) of UB Frankfurt, with the PPN of the record (2018-07, input of UB-gnd.py). The lists that selected these persons for gnd-persons.",
+   "date": "2018-07-25",
+   "note": "Not published: inputs of the dataset gnd (its selection rules freimann and ubffm-authors)."
+  },
+  "inputs:cascade/2026-11-26": {
+   "title": "The cascade of the authority datasets, 2026-11-26",
+   "origin": "jl cascade (src/jl/cascade.py) on the stable versions of 2026-11-26 (rujen and rujen-translation 2026-11-26 new) and the run of rujen-geonames (run-20261126T101948Z, its first version), with the lookups of generators/<slug>/lookup.py: the indexes of the GND, LC, VIAF and GeoNames dumps (the inputs of those generators) and the Wikidata and Wikipedia APIs (answers cached)",
+   "description": "<slug>-selection.tsv.gz: the selection of each authority dataset (gnd, lc, geonames, viaf, wikidata, dbpedia; source, identifier, current identifier, reason, detail); entities.jsonl.gz, find-<P>.tsv: the Wikidata answers for the selected items; titles-<lang>.jsonl: the Wikipedia answers for the selected titles; cascade.json: rounds and sizes.",
+   "date": "2026-11-26",
+   "note": "Not published: the intermediate result the authority generators read (decision 0029)."
+  }
+ },
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-11/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-26T10:35:37Z",
+ "seconds": 253.2,
+ "notes": [
+  "70,271 records; numbers by reason: linked 76,225 (76,225 not in the reasons before), replaces 268 (7 not in the reasons before), area-occupation 0 (0 not in the reasons before), freimann 587 (10 not in the reasons before), ubffm-authors 33,161 (222 not in the reasons before), previous 35,301 (40 not in the reasons before); 29,875 former numbers replaced; 9 cited numbers deleted; 1,425 unknown."
+ ],
+ "deleted_by_corrections": {
+  "linked_cm_entities": 1,
+  "linked_dbp_wiki_geo_linking": 5,
+  "linked_footprints": 6,
+  "linked_haskala": 2,
+  "linked_interlinks": 20,
+  "linked_ls_nli_legacy": 6,
+  "linked_nli_records": 11,
+  "linked_ubffm_persons": 1,
+  "previous": 7
+ },
+ "files": [
+  {
+   "path": "gnd-selection.tsv.gz",
+   "bytes": 1134907,
+   "sha256": "9b31315aebbb024c840042a8a8865d2bb01d40de9d9b01e38e8039683250c47e"
+  },
+  {
+   "path": "gnd.ttl.gz",
+   "bytes": 20406828,
+   "sha256": "9e3bbb0ae87d22642d358559f40a222d9d3df3a61a7c9a8494e6dc5d9129d46c",
+   "triples": 2511793
+  }
+ ],
+ "authority_links": {
+  "geonames": {
+   "dataset": "geonames",
+   "named": 4330,
+   "new": 307,
+   "examples": [
+    "1216311",
+    "1219002",
+    "147429",
+    "1485042",
+    "1485997"
+   ],
+   "selection": "geonames/2026-11-11"
+  },
+  "lc": {
+   "dataset": "lc",
+   "named": 56399,
+   "new": 259,
+   "examples": [
+    "n00010353",
+    "n00022637",
+    "n00035173",
+    "n00035350",
+    "n00039482"
+   ],
+   "selection": "lc/2026-11-11"
+  },
+  "viaf": {
+   "dataset": "viaf",
+   "named": 68769,
+   "new": 699,
+   "examples": [
+    "10154135750715081817",
+    "1058154380917130290339",
+    "1084154380990530291515",
+    "1134169639231396580000",
+    "1142170868744322930006"
+   ],
+   "selection": "viaf/2026-11-11"
+  },
+  "wikidata": {
+   "dataset": "wikidata",
+   "named": 61567,
+   "new": 533,
+   "examples": [
+    "Q1002533",
+    "Q1004257",
+    "Q1006065",
+    "Q1006629",
+    "Q1010115"
+   ],
+   "selection": "wikidata/2026-11-11"
+  },
+  "dbpedia (wikipedia-de)": {
+   "dataset": "dbpedia",
+   "named": 28294,
+   "new": 377,
+   "examples": [
+    "Abdulino",
+    "Achalkalaki",
+    "Aglona",
+    "Aknīste",
+    "Alapajewsk"
+   ],
+   "selection": "dbpedia/2026-11-11"
+  },
+  "dbpedia (wikipedia-en)": {
+   "dataset": "dbpedia",
+   "named": 28704,
+   "new": 824,
+   "examples": [
+    "Abdul-Qadir_Gilani",
+    "Abdulino",
+    "Abdülaziz",
+    "Abu_al-Qasim_al-Zahrawi",
+    "Abū_Ishāq_Ibrāhīm_al-Zarqālī"
+   ],
+   "selection": "dbpedia/2026-11-11"
+  }
+ },
+ "version": "2026-11-26"
+}

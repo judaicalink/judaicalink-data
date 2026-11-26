@@ -1,0 +1,112 @@
+{
+ "slug": "dbpedia",
+ "run": "run-20261126T104904Z",
+ "generator": "generators/dbpedia/generate.py",
+ "commit": "e4918967692159e196209d743fc6e50054529374",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {},
+ "input_overrides": [],
+ "started": "2026-11-26T10:49:04Z",
+ "shared_code": [
+  "generators/dbpedia/query.py"
+ ],
+ "inputs": [
+  {
+   "name": "titles_en",
+   "ref": "inputs:cascade/2026-11-26/titles-en.jsonl",
+   "file": "titles-en.jsonl",
+   "sha256": "e1a56f99791b875d90fb809e883c70b762d21f9e5196606b4eec025f2bced07f",
+   "bytes": 4040433
+  },
+  {
+   "name": "titles_de",
+   "ref": "inputs:cascade/2026-11-26/titles-de.jsonl",
+   "file": "titles-de.jsonl",
+   "sha256": "f4ef3d186842d55e504d7f640e54fb6f24ba25ba341eff39d3d648bc4a5488cb",
+   "bytes": 3565743
+  },
+  {
+   "name": "selection",
+   "ref": "inputs:cascade/2026-11-26/dbpedia-selection.tsv.gz",
+   "file": "dbpedia-selection.tsv.gz",
+   "sha256": "d96eb59ec0a420ceb81f9845e22e61fef83732d2dc792d2f1619e57c007f04ea",
+   "bytes": 1220673
+  },
+  {
+   "name": "previous",
+   "ref": "dbpedia-persons/2018-10-24/generated_persons_DBPedia_enriched_02.ttl.gz",
+   "file": "generated_persons_DBPedia_enriched_02.ttl.gz",
+   "sha256": "34e353fd9b7bf20e8c53a673503eeeb400e4bef4c14a6f532041fde3191c96b3",
+   "bytes": 710023
+  },
+  {
+   "name": "previous",
+   "ref": "dbpedia-persons/2018-10-24/persons-gndid.ttl.gz",
+   "file": "persons-gndid.ttl.gz",
+   "sha256": "e8d8cdab643f0b98840c5181299b7c6a00ea0274331ffd3420b2fe9ff68392f8",
+   "bytes": 30570
+  },
+  {
+   "name": "previous",
+   "ref": "dbpedia-persons/2018-10-24/Entityfacts-dbpedia-sameas.ttl.gz",
+   "file": "Entityfacts-dbpedia-sameas.ttl.gz",
+   "sha256": "c1ff0f22f44f0c244aec4f609822cccc5710b706ca1b4b21e8c68ab750844105",
+   "bytes": 135800
+  }
+ ],
+ "input_descriptions": {
+  "inputs:cascade/2026-11-26": {
+   "title": "The cascade of the authority datasets, 2026-11-26",
+   "origin": "jl cascade (src/jl/cascade.py) on the stable versions of 2026-11-26 (rujen and rujen-translation 2026-11-26 new) and the run of rujen-geonames (run-20261126T101948Z, its first version), with the lookups of generators/<slug>/lookup.py: the indexes of the GND, LC, VIAF and GeoNames dumps (the inputs of those generators) and the Wikidata and Wikipedia APIs (answers cached)",
+   "description": "<slug>-selection.tsv.gz: the selection of each authority dataset (gnd, lc, geonames, viaf, wikidata, dbpedia; source, identifier, current identifier, reason, detail); entities.jsonl.gz, find-<P>.tsv: the Wikidata answers for the selected items; titles-<lang>.jsonl: the Wikipedia answers for the selected titles; cascade.json: rounds and sizes.",
+   "date": "2026-11-26",
+   "note": "Not published: the intermediate result the authority generators read (decision 0029)."
+  }
+ },
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-11/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-26T10:49:12Z",
+ "seconds": 7.5,
+ "notes": [
+  "dbpedia-persons records moved 5,230; dbpedia-persons records of no English or German article 0; dbpedia-persons records without an article (deprecated) 64; records de 36,373; records en 40,588; titles missing de 256; titles missing en 143; titles replaced de 324; titles replaced en 1,098; selection rows 181,867."
+ ],
+ "deleted_by_corrections": {
+  "previous": 72
+ },
+ "files": [
+  {
+   "path": "dbpedia-selection.tsv.gz",
+   "bytes": 1220673,
+   "sha256": "d3174f768bc638437039e308be83a99c62e40c2b3de44fc7a5d94d69701821dc"
+  },
+  {
+   "path": "dbpedia.ttl.gz",
+   "bytes": 2950817,
+   "sha256": "5cd76fdbab72d050ed079939d7e8224c65f9f539692bbc48d8ba9e90e59dba6c",
+   "triples": 416265
+  }
+ ],
+ "authority_links": {
+  "wikidata": {
+   "dataset": "wikidata",
+   "named": 50042,
+   "new": 2212,
+   "examples": [
+    "Q1000461",
+    "Q1001488",
+    "Q1002533",
+    "Q1002571",
+    "Q1002706"
+   ],
+   "selection": "wikidata/2026-11-11"
+  }
+ },
+ "version": "2026-11-26"
+}

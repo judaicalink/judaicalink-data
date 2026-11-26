@@ -1,0 +1,99 @@
+{
+ "slug": "geonames",
+ "run": "run-20261126T104139Z",
+ "generator": "generators/geonames/generate.py",
+ "commit": "e4918967692159e196209d743fc6e50054529374",
+ "uncommitted": [],
+ "python": "3.15.0",
+ "params": {},
+ "input_overrides": [],
+ "started": "2026-11-26T10:41:39Z",
+ "inputs": [
+  {
+   "name": "all",
+   "ref": "inputs:geonames/dump-2026-10-15/allCountries.zip",
+   "file": "allCountries.zip",
+   "sha256": "2fbf54cea14028837ed0571fc424402fd6a84afe09ed5208b0553bcd2815223b",
+   "bytes": 422029404
+  },
+  {
+   "name": "alternate",
+   "ref": "inputs:geonames/dump-2026-10-15/alternateNamesV2.zip",
+   "file": "alternateNamesV2.zip",
+   "sha256": "8f3e7b963d0bd31c3465df489fc59f2eda4930f1b28d0c0a6a4d0b37bb3dbe51",
+   "bytes": 204846759
+  },
+  {
+   "name": "admin1",
+   "ref": "inputs:geonames/dump-2026-10-15/admin1CodesASCII.txt",
+   "file": "admin1CodesASCII.txt",
+   "sha256": "1da92a6323a5fec3176f3f743bf4cf4040fd56a876da55e46fbca23c863aa60a",
+   "bytes": 151583
+  },
+  {
+   "name": "selection",
+   "ref": "inputs:cascade/2026-11-26/geonames-selection.tsv.gz",
+   "file": "geonames-selection.tsv.gz",
+   "sha256": "6ab1562ab61e313bb98d949cc171a30d083e5c7890e1295570ed70c56c46a145",
+   "bytes": 118776
+  }
+ ],
+ "input_descriptions": {
+  "inputs:geonames/dump-2026-10-15": {
+   "title": "GeoNames: the full dump (allCountries), alternate names, admin1 codes and country info (2026-10-15)",
+   "origin": "https://download.geonames.org/export/dump/",
+   "description": "The GeoNames data dump as offered on 2026-10-15 (files dated 2026-10-15 by the server): allCountries.zip (all features, one line per GeoNames record: id, name, ASCII name, alternate names, coordinates, feature class and code, country, admin codes, population, ...), alternateNamesV2.zip (the alternate names with their language, preferred/short/colloquial/historic flags), admin1CodesASCII.txt (names of the first-level administrative divisions), countryInfo.txt (countries), readme.txt (the format). Licence CC BY 4.0 (readme.txt). Used to find GeoNames ids for place names offline and deterministically.",
+   "date": "2026-10-15",
+   "note": "Not published: a copy of a third-party dump (CC BY 4.0), kept to make datasets that match places against GeoNames again without network access."
+  },
+  "inputs:cascade/2026-11-26": {
+   "title": "The cascade of the authority datasets, 2026-11-26",
+   "origin": "jl cascade (src/jl/cascade.py) on the stable versions of 2026-11-26 (rujen and rujen-translation 2026-11-26 new) and the run of rujen-geonames (run-20261126T101948Z, its first version), with the lookups of generators/<slug>/lookup.py: the indexes of the GND, LC, VIAF and GeoNames dumps (the inputs of those generators) and the Wikidata and Wikipedia APIs (answers cached)",
+   "description": "<slug>-selection.tsv.gz: the selection of each authority dataset (gnd, lc, geonames, viaf, wikidata, dbpedia; source, identifier, current identifier, reason, detail); entities.jsonl.gz, find-<P>.tsv: the Wikidata answers for the selected items; titles-<lang>.jsonl: the Wikipedia answers for the selected titles; cascade.json: rounds and sizes.",
+   "date": "2026-11-26",
+   "note": "Not published: the intermediate result the authority generators read (decision 0029)."
+  }
+ },
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-11/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-11-26T10:41:54Z",
+ "seconds": 14.8,
+ "notes": [
+  "12,971 records of 12,993 linked ids (22 not in the dump); by dataset: wikidata 10,360, gnd 4,329, rujen-geonames 4,247, geo-enriched 3,419, geo-coordinates 2,600, cm-entities 1,504, footprints 983, records-normalized 19, epidat 5, lc 1; 11,134 Wikipedia articles, 3,950 Wikidata items."
+ ],
+ "files": [
+  {
+   "path": "geonames-selection.tsv.gz",
+   "bytes": 123840,
+   "sha256": "7547b6c1ceb40d9a5b4e1ac28e02f7af44a47188151e825d3bbe877bda053371"
+  },
+  {
+   "path": "geonames.ttl.gz",
+   "bytes": 2027432,
+   "sha256": "cf4dff451f6cd09bb80eb69a6422d910962b8fb35ce073d80a163f9751489ea9",
+   "triples": 323502
+  }
+ ],
+ "authority_links": {
+  "wikidata": {
+   "dataset": "wikidata",
+   "named": 3909,
+   "new": 1349,
+   "examples": [
+    "Q1000461",
+    "Q1001488",
+    "Q1002706",
+    "Q1004257",
+    "Q1004312"
+   ],
+   "selection": "wikidata/2026-11-11"
+  }
+ },
+ "version": "2026-11-26"
+}

@@ -5,6 +5,7 @@ author = "Kai Eckert"
 date = "2026-11-26"
 example = "http://data.judaicalink.org/data/rujen/bondarevo"
 kind = "linkset"
+stable = "2026-11-26"
 method = ["rule-based", "llm-judged"]
 inputs = ["rujen"]
 
@@ -22,6 +23,36 @@ path = "generators/rujen-geonames"
 
 [files]
 "rujen-geonames-decisions.tsv.gz" = "For every place of rujen: linked or not, the GeoNames id, and why (the rule, or the judgement with its reason)."
+
+[[versions]]
+version = "2026-11-26"
+issued = "2026-11-26"
+author = "Kai Eckert"
+commit = "366aca135c1eb4348eb0990c9439cac066f14905"
+description = "From the cascade of 2026-11-26, which adds the places of rujen-geonames (rujen to GeoNames, decision 0051)."
+
+  [[versions.files]]
+  path = "rujen-geonames-decisions.tsv.gz"
+  bytes = 81788
+  sha256 = "994822d2bc9eadc2877bb23d9826fe7e0b1d7fb884f2f03f7720cf52907c3301"
+
+  [[versions.files]]
+  path = "rujen-geonames.ttl.gz"
+  bytes = 37372
+  sha256 = "4eece86cc5fa068e54267ed7d9703c34e37935cb044e6c68df41d5c2fa0c3413"
+  triples = 4249
+
+  [[versions.files]]
+  path = "rujen-geonames-meta.ttl.gz"
+  bytes = 3234
+  sha256 = "2ceed8881383ce946e83381592f73f34ea4cd085c373f88ed22e1e41c2a1199a"
+  triples = 84
+
+[[changelog]]
+date = "2026-11-26"
+version = "2026-11-26"
+author = "Kai Eckert"
+text = "Cascade of 2026-11-26: the rujen places linked to GeoNames (rujen-geonames, 0051) and what they bring in."
 +++
 
 The places of the Encyclopedia of Russian Jewry (rujen) linked to GeoNames by rules and, where the rules leave
