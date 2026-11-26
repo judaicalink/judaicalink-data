@@ -26,38 +26,38 @@ path = "generators/rujen-translation"
 version = "2026-11-26"
 issued = "2026-11-26"
 author = "Kai Eckert"
-commit = "a551545d40d125c270be08cb98f6d0c37c8de39b"
-description = "As 2026-10-12, without the translations of the wiki's main page (rujen/zaglavnaya_stranitsa), which rujen does not have (decision 0050)."
+commit = "52c80009f4eaaac8d86be2838d759bd33a698abf"
+description = "The translated articles as texts of their own (jl:Text, translations of the texts of rujen 2026-11-26); without the translations of pages rujen does not have."
 
   [[versions.files]]
   path = "rujen-de-abstract-translations.ttl"
-  bytes = 14104749
-  sha256 = "3e31a9a3994fb78ebcd6f83fe918eeed9df4edd48a21afaf826c797135bd7bf2"
-  triples = 15583
+  bytes = 16052827
+  sha256 = "d4672c18205cdc7a5160a7fbd0357edae1d3ddcc858bf9c3a8da8adae252a892"
+  triples = 46743
 
   [[versions.files]]
   path = "rujen-de-label-translations.ttl"
-  bytes = 1596414
-  sha256 = "56af64cb30574506ac5558962f7348535aa3c217d61764b722d517af75a13c3c"
-  triples = 15732
+  bytes = 1596183
+  sha256 = "18a3012557f559d9400888cdc2f07439fe67d53ae9da2b3e6fa650db2d72a69b"
+  triples = 15730
 
   [[versions.files]]
   path = "rujen-en-abstract-translations.ttl"
-  bytes = 13384228
-  sha256 = "67d531585e06bc894bf1643759e42b1ddf3d63c3cd7d70edd90088494b918a9a"
-  triples = 15583
+  bytes = 15332311
+  sha256 = "6fa24d3c4d675cc0850978ed8cb81e344b40fb392b7b20667db37dc444c886de"
+  triples = 46743
 
   [[versions.files]]
   path = "rujen-en-label-translations.ttl"
-  bytes = 1593967
-  sha256 = "d2cb6564a46127a6cb09c0e89b2bba15b2d94748b621561f0fdd1f641f092204"
-  triples = 15732
+  bytes = 1593743
+  sha256 = "e1eb4895c3eb307e3cff27c1add99ac0c4b6fd51e249e6becf385d14e30f0d42"
+  triples = 15730
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 1918
-  sha256 = "a6f14f21a4c9de38605dd1cf5ca04ded7d9d313cbbb645cb72a679b173118027"
-  triples = 101
+  bytes = 2019
+  sha256 = "8aa8543862c64c4e54a0390848dfa7ff9a1533b83b7e84c698e07d16a53f0bb2"
+  triples = 104
 
 [[versions]]
 version = "2026-10-12"
@@ -131,7 +131,7 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 date = "2026-11-26"
 version = "2026-11-26"
 author = "Kai Eckert"
-text = "The translations of the main page of the wiki left out (2 labels): rujen does not have it (0050)."
+text = "Translated articles as jl:Text with schema:translationOfWork the text of rujen (0049), in the namespace rujen-translation (0050); the translations of the main page and the category pages left out (0050)."
 
 [[changelog]]
 date = "2026-10-12"

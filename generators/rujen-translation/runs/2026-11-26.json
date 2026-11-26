@@ -1,16 +1,17 @@
 {
  "slug": "rujen-translation",
- "run": "run-20261126T085545Z",
+ "run": "run-20261126T092332Z",
  "generator": "generators/rujen-translation/generate.py",
- "commit": "a551545d40d125c270be08cb98f6d0c37c8de39b",
+ "commit": "52c80009f4eaaac8d86be2838d759bd33a698abf",
  "uncommitted": [],
  "python": "3.15.0",
  "params": {
   "drop_untranslated": true,
-  "drop_not_in_rujen": true
+  "drop_not_in_rujen": true,
+  "text_resources": true
  },
  "input_overrides": [],
- "started": "2026-11-26T08:55:45Z",
+ "started": "2026-11-26T09:23:32Z",
  "inputs": [
   {
    "name": "previous",
@@ -42,10 +43,10 @@
   },
   {
    "name": "rujen",
-   "ref": "rujen/2026-10-18/rujen.ttl.gz",
+   "ref": "rujen/2026-11-26/rujen.ttl.gz",
    "file": "rujen.ttl.gz",
-   "sha256": "1ac2da8a90f3abc79b02708fb289a71ee154daccdaef388e8455961409a311b7",
-   "bytes": 6832950
+   "sha256": "2974b03170eb65319fef273563a7b385735801b4277b6ac9a9c9fe073717ae65",
+   "bytes": 7178840
   }
  ],
  "corrections": [
@@ -56,38 +57,38 @@
   }
  ],
  "status": "ok",
- "finished": "2026-11-26T08:55:48Z",
- "seconds": 3.3,
+ "finished": "2026-11-26T09:23:36Z",
+ "seconds": 4.0,
  "notes": [
-  "rujen-en-abstract-translations.ttl: 147 untranslated abstracts dropped, 0 resources not in rujen dropped (none), 15,583 triples kept.",
-  "rujen-en-label-translations.ttl: 0 untranslated abstracts dropped, 1 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/zaglavnaya_stranitsa), 15,732 triples kept.",
-  "rujen-de-abstract-translations.ttl: 146 untranslated abstracts dropped, 0 resources not in rujen dropped (none), 15,583 triples kept.",
-  "rujen-de-label-translations.ttl: 0 untranslated abstracts dropped, 1 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/zaglavnaya_stranitsa), 15,732 triples kept."
+  "rujen-en-abstract-translations.ttl: 147 untranslated abstracts dropped, 2 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/kategoriya:geografiya, http://data.judaicalink.org/data/rujen/kategoriya:personalii), 46,743 triples kept.",
+  "rujen-en-label-translations.ttl: 0 untranslated abstracts dropped, 3 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/kategoriya:geografiya, http://data.judaicalink.org/data/rujen/kategoriya:personalii, http://data.judaicalink.org/data/rujen/zaglavnaya_stranitsa), 15,730 triples kept.",
+  "rujen-de-abstract-translations.ttl: 146 untranslated abstracts dropped, 2 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/kategoriya:geografiya, http://data.judaicalink.org/data/rujen/kategoriya:personalii), 46,743 triples kept.",
+  "rujen-de-label-translations.ttl: 0 untranslated abstracts dropped, 3 resources not in rujen dropped (http://data.judaicalink.org/data/rujen/kategoriya:geografiya, http://data.judaicalink.org/data/rujen/kategoriya:personalii, http://data.judaicalink.org/data/rujen/zaglavnaya_stranitsa), 15,730 triples kept."
  ],
  "files": [
   {
    "path": "rujen-de-abstract-translations.ttl",
-   "bytes": 14104749,
-   "sha256": "3e31a9a3994fb78ebcd6f83fe918eeed9df4edd48a21afaf826c797135bd7bf2",
-   "triples": 15583
+   "bytes": 16052827,
+   "sha256": "d4672c18205cdc7a5160a7fbd0357edae1d3ddcc858bf9c3a8da8adae252a892",
+   "triples": 46743
   },
   {
    "path": "rujen-de-label-translations.ttl",
-   "bytes": 1596414,
-   "sha256": "56af64cb30574506ac5558962f7348535aa3c217d61764b722d517af75a13c3c",
-   "triples": 15732
+   "bytes": 1596183,
+   "sha256": "18a3012557f559d9400888cdc2f07439fe67d53ae9da2b3e6fa650db2d72a69b",
+   "triples": 15730
   },
   {
    "path": "rujen-en-abstract-translations.ttl",
-   "bytes": 13384228,
-   "sha256": "67d531585e06bc894bf1643759e42b1ddf3d63c3cd7d70edd90088494b918a9a",
-   "triples": 15583
+   "bytes": 15332311,
+   "sha256": "6fa24d3c4d675cc0850978ed8cb81e344b40fb392b7b20667db37dc444c886de",
+   "triples": 46743
   },
   {
    "path": "rujen-en-label-translations.ttl",
-   "bytes": 1593967,
-   "sha256": "d2cb6564a46127a6cb09c0e89b2bba15b2d94748b621561f0fdd1f641f092204",
-   "triples": 15732
+   "bytes": 1593743,
+   "sha256": "e1eb4895c3eb307e3cff27c1add99ac0c4b6fd51e249e6becf385d14e30f0d42",
+   "triples": 15730
   }
  ],
  "version": "2026-11-26"
