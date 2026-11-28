@@ -1,6 +1,6 @@
 +++
 slug = "rujen-translation"
-title = "Translations for Rujen (Google)"
+title = "Translations for Rujen"
 author = "Kai Eckert"
 date = "2020-09-28"
 website = "http://www.rujen.ru"
@@ -147,4 +147,7 @@ text = "Self-description written by the labs generator (rujen-translation-metada
 refs = ["0018"]
 +++
 
-Automatic translation of abstracts and preferred labels to English and German using Google Translate.
+Machine translations of the articles of rujen and their titles. English: translated in 2026 by Claude (Haiku 5.5,
+following written guidelines; articles an automatic check flagged corrected by Sonnet 5.5); a blind review of a random
+sample scored it 4.2 of 5. The titles are the headwords at the start of the English articles. German: Google
+Translate (2020), without the longest articles.

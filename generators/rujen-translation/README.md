@@ -53,3 +53,24 @@ resources: 2 triples less (62,630), the abstracts were not affected.
 `schema:translationOfWork` the text of rujen (`data/rujen/text/<name>`), instead of `jl:hasAbstract` on the record. The
 translations of the labels stay on the records (`skos:prefLabel`). The dataset coins the namespace
 `rujen-translation` (decision 0050). Made together with rujen 2026-11-26, which it reads.
+
+## Version 2026-11-28
+
+`english_claude` (default on, decision 0052): the English is a new translation by Claude, made in the workspace on
+2026-11-27/28 (`PLAN-2026-11-27-rujen-translation.md`) and stored as the input `inputs:rujen/translation-en-2026-11-28`.
+
+- **How:** the 15,729 texts of rujen 2026-11-26 in 494 work packages of up to 24,000 characters (articles over 12,000
+  characters in parts, joined by the generator); Claude Haiku 5.5 subagents translated each package following
+  [`guidelines.md`](guidelines.md) (task, headwords, abbreviation tables, transliteration, Jewish terms, recurring
+  sentences) and ran the check (`translation/check.py`: missing blocks, Cyrillic, length ratio, forbidden variants, a
+  country the Russian does not name, a lone initial, the headword); 119 articles still flagged were corrected by
+  Claude Sonnet 5.5; `translation/normalize.py` set the headwords and the targets of "see …" to the transliteration of
+  the Russian and made name forms uniform across the corpus (logged in the input). Prompts, scripts and the workflow
+  are in [`translation/`](translation/) (paths shortened to `<workspace>`).
+- **Quality:** blind review by Claude Opus 5.5 against the Russian, 30 random articles: 4.2 of 5, 2 with an error
+  of meaning; Google 2020 on 20 articles: 1.6, 18 with an error.
+- **Labels:** derived from the English texts (`english_label`): the headword in capitals at the start, in normal
+  case, with the given names that follow it up to the first bracket or comma ("Karabchievsky, Yuri Arkadyevich").
+  4 records get the transliteration of their Russian label (no text, or no headword at the start: `obl.`,
+  `rostov-na-donu` as Rostov-on-Don, `zabluduv`, a stray `soch.:…`).
+- **German** is unchanged (Google 2020).
