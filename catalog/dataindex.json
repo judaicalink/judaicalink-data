@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-26T11:51:01Z",
+ "checked": "2026-11-28T07:35:30Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -4576,7 +4576,9 @@
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
-   "catalogues": [],
+   "catalogues": [
+    "web"
+   ],
    "versions": [
     {
      "version": "2026-11-26",
@@ -4612,8 +4614,8 @@
    ]
   },
   "rujen-translation": {
-   "title": "Translations for Rujen (Google)",
-   "stable": "2026-11-26",
+   "title": "Translations for Rujen",
+   "stable": "2026-11-28",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
@@ -4623,9 +4625,56 @@
    ],
    "versions": [
     {
+     "version": "2026-11-28",
+     "issued": "2026-11-28",
+     "status": "stable",
+     "files": [
+      {
+       "path": "rujen-de-abstract-translations.ttl",
+       "bytes": 16052827,
+       "sha256": "fedb59fb1ac50a97dfd4cf9788dfa2ace00897fc7d489fa2923445f8db71a3a1",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-de-label-translations.ttl",
+       "bytes": 1596183,
+       "sha256": "dea68267ad45ed0ea57a67738d1da3d7ac2400c168385b03bbfab9fb6426591b",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-en-abstract-translations.ttl",
+       "bytes": 17732826,
+       "sha256": "bd405ede61b12d661573737733a54843502d7f9ef0fa9b495d4a2a9fa920c7ed",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-en-label-translations.ttl",
+       "bytes": 1600816,
+       "sha256": "fbad69ca8c56a942ec00bd2abd201bfdeda30d4b0fbe44812930272921587164",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "rujen-translation-meta.ttl.gz",
+       "bytes": 2868,
+       "sha256": "985d4800a465b988378bbee2c903bb644921f2cd24ddbc1cedd7b35ae070005a",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-26",
      "issued": "2026-11-26",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "rujen-de-abstract-translations.ttl",
