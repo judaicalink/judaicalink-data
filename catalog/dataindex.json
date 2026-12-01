@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T17:45:17Z",
+ "checked": "2026-12-01T20:33:11Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -776,8 +776,8 @@
       },
       {
        "path": "corrections-links-meta.ttl.gz",
-       "bytes": 2155,
-       "sha256": "e5cb58bd481fde3f4e142be0df0c42b0fcc70792b4a09a478ae805426c65f05a",
+       "bytes": 2153,
+       "sha256": "a5e60b972c8c3752f83658b79c83482373f09c8f6497f99eb456962409faca9b",
        "locations": [
         "archive"
        ]
@@ -2434,8 +2434,8 @@
       },
       {
        "path": "haskala-meta.ttl.gz",
-       "bytes": 4891,
-       "sha256": "a3536bc2303e72768aec6c96eb09c0eda276b35205ed88fa23c5ed87cb5042fb",
+       "bytes": 4882,
+       "sha256": "74f8377c55cc067db9d56f1f97d29a4c89afc38b518026ce05783a1527bef91d",
        "locations": [
         "archive"
        ]
@@ -2531,8 +2531,8 @@
       },
       {
        "path": "haskala-net-meta.ttl.gz",
-       "bytes": 5350,
-       "sha256": "4cff238d4185be6d00a3d0e9f425cd18452c58c775d2dc17008814b78f588398",
+       "bytes": 5344,
+       "sha256": "07dcbde01c0dcbe383b78f2147afa195095f5827533b372a502d66a1c7031ecd",
        "locations": [
         "archive"
        ]
@@ -4150,7 +4150,7 @@
       {
        "path": "quality-annotations-meta.ttl.gz",
        "bytes": 2772,
-       "sha256": "66fe44864dd3c76c6170006cb9cbcb608da621244358d712575b35221c1cf834",
+       "sha256": "853c8c2e69d81b43592e2a512eb129e82848ffd22fc0e2c059507e786c49d1a9",
        "locations": [
         "archive"
        ]
@@ -4423,8 +4423,8 @@
       },
       {
        "path": "records-normalized-meta.ttl.gz",
-       "bytes": 3478,
-       "sha256": "9683958311103c2caded84d213d460ba196bc6571cc9cb41eafc14f1cff58548",
+       "bytes": 3480,
+       "sha256": "ad082f0c8618ff3266bd4faa9e5461d8d50c28255d5c8d60273208a43cfe963a",
        "locations": [
         "archive"
        ]
