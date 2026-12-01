@@ -20,7 +20,8 @@ Input references:
                                 the code: uncommitted changes to it are noted, and add-version refuses the run
     "inputs:<source>/<name>[/<path>]"
                                 an input that is not published, in the inputs area (decision 0021): all its files, or
-                                one; described by its input.toml (origin, description), whose texts the run record copies
+                                one; described by inputs/<source>/<name>/input.toml of this repository (0055), whose
+                                texts the run record copies
 
 The run object gives the generator its inputs, parameters, a log, the RDF reader and index, and the writers;
 everything it writes goes into the run directory. The run record (run.json) names the generator, the commit

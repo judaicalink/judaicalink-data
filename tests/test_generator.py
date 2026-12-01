@@ -46,6 +46,8 @@ class Generate(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         t = Path(self.tmp.name)
         from jl import inputs
+        self.patches = [mock.patch.object(inputs, "DESCRIPTIONS", t / "descriptions")]
+        self.patches[0].start()
         (t / "src").mkdir()
         (t / "src" / "data.txt").write_text("hello ")
         inputs.add(t / "inputs", "test/data-2020", [t / "src" / "data.txt"],
@@ -53,10 +55,11 @@ class Generate(unittest.TestCase):
         (t / "generators" / "test").mkdir(parents=True)
         (t / "generators" / "test" / "generate.py").write_text(GENERATE)
         self.cfg = config.Config({"build": str(t / "build"), "inputs": str(t / "inputs")}, None)
-        self.patches = [mock.patch.object(generator, "GENERATORS", t / "generators"),
-                        mock.patch.object(generator.catalog, "Catalog", FakeCatalog)]
-        for p in self.patches:
+        more = [mock.patch.object(generator, "GENERATORS", t / "generators"),
+                mock.patch.object(generator.catalog, "Catalog", FakeCatalog)]
+        for p in more:
             p.start()
+        self.patches += more
 
     def tearDown(self):
         for p in self.patches:
@@ -88,7 +91,27 @@ class Generate(unittest.TestCase):
         self.assertEqual(problems, ["data.txt: checksum differs", "extra.txt: not described in input.toml"])
         _, rec = generator.generate(self.cfg, "test", [], log=lambda *a: None)
         self.assertEqual(rec["status"], "failed")
-        self.assertIn("differs from input.toml", rec["error"])
+        self.assertIn("differs from its description", rec["error"])
+
+    def test_descriptions_in_repository(self):
+        from jl import inputs
+        root = self.cfg.path("inputs")
+        descs = Path(self.tmp.name) / "descriptions"
+        self.assertTrue((descs / "test" / "data-2020" / "input.toml").is_file())   # the description: repository
+        self.assertFalse((root / "test" / "data-2020" / "input.toml").exists())    # the files: inputs area
+        inputs.write("test/kept-elsewhere", {"title": "t", "origin": "o", "description": "d"}, {})
+        (root / "other" / "x").mkdir(parents=True)
+        (root / "other" / "x" / "f.txt").write_text("f")
+        inputs.add(root, "test/gone", [root / "other" / "x" / "f.txt"], {"title": "t", "origin": "o", "description": "d"})
+        import shutil
+        shutil.rmtree(root / "test" / "gone")
+        self.assertEqual(inputs.check(root), [("other/x", 0, ["files in the inputs area, but no description in the "
+                                                             "repository"]),
+                                              ("test/data-2020", 1, []),
+                                              ("test/gone", 1, ["files not in the inputs area"]),
+                                              ("test/kept-elsewhere", 0, [])])
+        with self.assertRaises(inputs.InputError):
+            inputs.resolve(root, "inputs:test/kept-elsewhere/")
 
     def test_failures(self):
         with self.assertRaises(generator.GeneratorError):

@@ -650,7 +650,7 @@ def cmd_add_input(args, cfg):
              "note": args.note}
     added = inputs.add(root, args.name, args.files, texts, move=args.move)
     print(f"inputs:{args.name}: {'moved' if args.move else 'copied'} {', '.join(added) or 'nothing'}; "
-          f"described in {root / args.name / inputs.DESCRIPTION}")
+          f"described in inputs/{args.name}/{inputs.DESCRIPTION} (commit it)")
     return 0
 
 
@@ -860,14 +860,14 @@ def parser():
         (("--force",), {"action": "store_true",
                         "help": "write it also when only its provenance (commit, time) would change"}),
         json_out=False)
-    add("add-input", cmd_add_input, "put files into the inputs area and describe them (input.toml, decision 0021)",
+    add("add-input", cmd_add_input, "put files into the inputs area and describe them in inputs/<source>/<name>/input.toml (0021, 0055)",
         (("name",), {"metavar": "<source>/<name>"}),
         (("files",), {"nargs": "+", "type": Path, "metavar": "FILE_OR_DIR"}),
         (("--title",), {}), (("--origin",), {"help": "a URL where there is one, else text"}),
         (("--description",), {}), (("--date",), {"help": "when it was made or received (default: today)"}),
         (("--note",), {"help": "e.g. why it is not published"}),
         (("--move",), {"action": "store_true", "help": "move instead of copy"}), json_out=False)
-    add("check-inputs", cmd_check_inputs, "check the inputs area: every file described, sizes and checksums",
+    add("check-inputs", cmd_check_inputs, "check the files of the inputs area against the descriptions in inputs/: sizes, checksums (0055)",
         (("--quick",), {"action": "store_true", "help": "sizes only, no checksums"}), json_out=False)
     add("check-corrections", cmd_check_corrections, "check the stable corrections (0023) against the stable versions: "
         "stale deletions, conflicts, which datasets they concern", json_out=False)

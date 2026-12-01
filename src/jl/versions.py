@@ -13,7 +13,8 @@ entry) only when its content changed (0018), or always with --force (to correct 
 
 Both refuse uncommitted changes to what the -meta is rendered from, since it names the commit: the framework, the
 catalogue entry (apart from the size, checksum and triples of its -meta files, which they write themselves), the
-kind and method values, the agents registry and the run records of the versions.
+kind and method values, the agents registry, the run records of the versions and the descriptions of the inputs
+they read (0055).
 
 The catalogue entry is edited as text (comments and layout stay); every edit is checked by parsing the result
 and comparing it with the expected data.
@@ -28,7 +29,7 @@ import shutil
 import subprocess
 import tomllib
 
-from . import canonical, catalog, generator, meta, rdf, runs, turtle
+from . import canonical, catalog, generator, inputs, meta, rdf, runs, turtle
 from .agents import Registry
 from .config import ROOT
 
@@ -87,10 +88,45 @@ def committed_text(rel):
     return out.stdout.decode("utf-8") if out.returncode == 0 else None
 
 
+def record_inputs(rec):
+    """The names of the inputs of the inputs area a run record read ('<source>/<name>')."""
+    if not rec:
+        return set()
+    names = {k[len("inputs:"):] for k in rec.get("input_descriptions") or {}}
+    for i in rec.get("inputs") or []:
+        ref = i.get("ref") if isinstance(i, dict) else None
+        if isinstance(ref, str) and ref.startswith("inputs:"):
+            try:
+                names.add(inputs.find(ref[len("inputs:"):])[0])
+            except inputs.InputError:
+                pass
+    return names
+
+
+def version_inputs(slugs):
+    """The inputs of the inputs area read by the versions of these datasets (their run records)."""
+    names = set()
+    for slug in set(slugs):
+        d = runs.record_path(slug, "x").parent
+        for f in sorted(d.glob("*.json")) if d.is_dir() else []:
+            names |= record_inputs(runs.read_json(f))
+    return names
+
+
+def inputs_state(names):
+    """Uncommitted changes to the descriptions of these inputs (inputs/<name>/input.toml)."""
+    if not names:
+        return []
+    paths = [f"inputs/{n}" for n in sorted(names)]
+    status = generator.git("status", "--porcelain", "--untracked-files=all", "--", *paths) or ""
+    return [line[3:] for line in status.splitlines()]
+
+
 def catalog_state(slugs):
     """Uncommitted changes, besides the framework, to what the -meta of these datasets is rendered from: their
-    catalogue entries (compared with HEAD, see entry_changed), the kind and method values, the agents registry and
-    the run records of their versions. The -meta names the commit, so these must be committed first."""
+    catalogue entries (compared with HEAD, see entry_changed), the kind and method values, the agents registry,
+    the run records of their versions and the descriptions of the inputs these read (0055). The -meta names the
+    commit, so these must be committed first."""
     dirty = []
     for slug in sorted(set(slugs)):
         rel = f"catalog/{slug}.md"
@@ -100,7 +136,7 @@ def catalog_state(slugs):
             dirty.append(rel)
     paths = ["catalog/vocabulary.toml", "catalog/agents.toml"] + [f"generators/{s}/runs" for s in sorted(set(slugs))]
     status = generator.git("status", "--porcelain", "--untracked-files=all", "--", *paths) or ""
-    return dirty + [line[3:] for line in status.splitlines()]
+    return dirty + [line[3:] for line in status.splitlines()] + inputs_state(version_inputs(slugs))
 
 
 def uncommitted_sources(slugs):
@@ -328,6 +364,10 @@ def add_versions(cfg, items, version=None, author=None, description=None, text=N
         if e.version(vid) or (store / slug / vid).exists() or runs.record_path(slug, vid).exists():
             raise VersionError(f"version {slug}/{vid} exists already")
         jobs.append({"slug": slug, "run_id": run_id, "e": e, "run": run, "rec": copy.deepcopy(rec), "vid": vid})
+    dirty = inputs_state(set().union(*(record_inputs(j["rec"]) for j in jobs)))
+    if dirty and not dry_run:
+        raise VersionError(f"uncommitted changes to the descriptions of the inputs ({', '.join(dirty)}); the -meta "
+                           "names the commit it was rendered from: commit them first")
 
     try:
         for j in jobs:

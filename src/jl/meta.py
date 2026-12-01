@@ -1,7 +1,7 @@
 """Rendering the -meta file of a version (decision 0018).
 
-The -meta is rendered from the catalogue entry, the run record of the version and statistics measured on its
-files; generators never write it. It describes the dataset and the version, but no catalogue state that moves
+The -meta is rendered from the catalogue entry, the run record of the version, the descriptions of the inputs it
+read (in this repository, 0055) and statistics measured on its files; generators never write it. It describes the dataset and the version, but no catalogue state that moves
 (stable, replaced_by, the maintainer, contributors): moving the stable pointer rewrites no -meta. It names no
 dumps location (0014) and names persons only by IRI (agents registry).
 
@@ -12,7 +12,7 @@ time, framework commit). A -meta file is only rewritten when its content changed
 import gzip
 import re
 
-from . import canonical, vocabulary
+from . import canonical, inputs, vocabulary
 from .agents import software_iri
 from .rdf import RDF_TYPE, XSD, IRI, Literal, nt_line, read_triples
 from .turtle import PREFIXES, Namespace
@@ -263,6 +263,7 @@ def render(entry, version, files, record, stats, registry):
                 if is_url(ref.get("origin")):
                     t.append((G, PROV.used, IRI(ref["origin"])))
         for name, d in sorted((record.get("input_descriptions") or {}).items()):
+            d = described(name[len("inputs:"):]) or d   # the description in the repository (0055), else the copy
             files = [i for i in record.get("inputs", []) if str(i.get("ref", "")).startswith(name + "/")]
             size = sum(i.get("bytes") or 0 for i in files)
             if is_url(d.get("origin")):
@@ -272,6 +273,14 @@ def render(entry, version, files, record, stats, registry):
                 f"named by checksum in the run record): {d.get('title', '').strip()}. {d.get('description', '').strip()} "
                 f"Origin: {d.get('origin', '').strip()}")))
     return t
+
+
+def described(name):
+    """The texts of the description of an input in this repository, or None (0055)."""
+    try:
+        return inputs.load(name)
+    except inputs.InputError:
+        return None
 
 
 def provenance(slug, vid, commit, now, dirty=()):
