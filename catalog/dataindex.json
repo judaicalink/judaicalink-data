@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T10:01:24Z",
+ "checked": "2026-12-01T17:45:17Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -125,8 +125,8 @@
       },
       {
        "path": "2014links-meta.ttl.gz",
-       "bytes": 2565,
-       "sha256": "7a07179bdeb7b3157e8cb65338ab8005da4aa218cdba9a844700ae6af711019c",
+       "bytes": 2689,
+       "sha256": "4cd6acb3e381a52542f65342ce71a780472114b2134fcd71846394d24c0c93ae",
        "locations": [
         "archive"
        ]
@@ -236,8 +236,8 @@
       },
       {
        "path": "2014links-meta.ttl.gz",
-       "bytes": 2681,
-       "sha256": "e0247e27fdbae37c38a1d66e441ce301b9bb533363ea5b7a105f622da66e4263",
+       "bytes": 2908,
+       "sha256": "a4c6add8f2d01ba3bb011331c2456b16467209f1fcee9639736f48d6b9c09074",
        "locations": [
         "archive"
        ]
@@ -288,8 +288,8 @@
       },
       {
        "path": "bhr-meta.ttl.gz",
-       "bytes": 2938,
-       "sha256": "80218068e022dd329b2306677cc294fb52069792ff3240d78d8358a126eb20c3",
+       "bytes": 3034,
+       "sha256": "0791e5495a41e4c5eb46252ce57ea5a2431682869343bb1c05d5e4d6707be508",
        "locations": [
         "archive"
        ]
@@ -327,8 +327,8 @@
       },
       {
        "path": "bhr-meta.ttl.gz",
-       "bytes": 2876,
-       "sha256": "4b9edfbcd43949f6643f809ecd52376001c480d5dd220dd657128553df073e1b",
+       "bytes": 3063,
+       "sha256": "8cad671e4a9b71ec21fc950643ab23b3c312780293adb04655a966c9f6bc2690",
        "locations": [
         "archive"
        ]
@@ -358,8 +358,8 @@
       },
       {
        "path": "bhr-meta.ttl.gz",
-       "bytes": 2404,
-       "sha256": "03631e16f3b5089bdc3e88d732e50d05309fc761ca80db6fa004f1a318ae81a3",
+       "bytes": 2561,
+       "sha256": "0711c540e6edd30b60aab0adb9a29df3d9805fa23ff517f6a6961248d2ce58be",
        "locations": [
         "archive"
        ]
@@ -389,8 +389,8 @@
       },
       {
        "path": "bhr-meta.ttl.gz",
-       "bytes": 2646,
-       "sha256": "38843d50dc0f7f3e2281f466b21643d4990121fa64e9f9699fb042086e413090",
+       "bytes": 2952,
+       "sha256": "7a08de04c49b2ff26219a4eb88a84cde2c03cba7679faf5ec183f54747df2f16",
        "locations": [
         "archive"
        ]
@@ -432,8 +432,8 @@
       },
       {
        "path": "cm-entities-meta.ttl.gz",
-       "bytes": 3240,
-       "sha256": "54f61ea9b35c93e466a56cd3e2625297cb30ecc6da72246022e3f308cd4186da",
+       "bytes": 3633,
+       "sha256": "649e9800af5f9347296bf7116e8ab6a2bb3d64e444b01181e26f79f2c3c7080b",
        "locations": [
         "archive"
        ]
@@ -467,8 +467,8 @@
       },
       {
        "path": "cm-ocr-quality-meta.ttl.gz",
-       "bytes": 2311,
-       "sha256": "46a1ab6660b8972d18867922719d75b71e345729d4da4ba4d8ebcbca50474de2",
+       "bytes": 2494,
+       "sha256": "72a43d024fccd541d13d4e61031664980eb83a40a8d1fd815cfc6235959bbc9b",
        "locations": [
         "archive"
        ]
@@ -511,8 +511,8 @@
       },
       {
        "path": "cm-tagme-meta.ttl.gz",
-       "bytes": 1881,
-       "sha256": "abfdb2d893565bcc748b22acf9f2148ad45bb9a00e938e89d11b4ffaa1602a1c",
+       "bytes": 2076,
+       "sha256": "58853a482098d6d859c93ef321ed317394738cb4dbe6b609e48cc242d6b6be6c",
        "locations": [
         "archive"
        ]
@@ -555,8 +555,8 @@
       },
       {
        "path": "compact-memory-meta.ttl.gz",
-       "bytes": 3164,
-       "sha256": "530862aa998b4b462a02a09c426ae3d8752d47a0304011e6cc4088b5176b0272",
+       "bytes": 3508,
+       "sha256": "252a855449727d61fd4ee10d2d8b6445322e6a789ad5eeb738665c3cbe5786f1",
        "locations": [
         "archive"
        ]
@@ -578,8 +578,8 @@
       },
       {
        "path": "compact-memory-meta.ttl.gz",
-       "bytes": 2027,
-       "sha256": "6c8268a808e4dfd83b31119f1a8814bee9ea0e0e57f9518dfea967f16804c6a2",
+       "bytes": 2118,
+       "sha256": "24e927029eed2695e97b5064ede14dfce50db301e4a79a11af644ccf47c1c694",
        "locations": [
         "archive"
        ]
@@ -614,8 +614,8 @@
       },
       {
        "path": "compact-memory-supp-meta.ttl.gz",
-       "bytes": 1570,
-       "sha256": "ac88a0648638567390b4ccb07db153d05f6e90ae80216e2cab3792fd66d5138f",
+       "bytes": 1671,
+       "sha256": "e156eff1dd2ea7b09301ae44708164371218a89cc7497ba5409df230a12a887d",
        "locations": [
         "archive"
        ]
@@ -649,8 +649,8 @@
       },
       {
        "path": "conflicts-meta.ttl.gz",
-       "bytes": 2407,
-       "sha256": "3cf406e19583969447fd38833ae94db730014aab36dd44e50b9d0c6f18dba5ff",
+       "bytes": 2440,
+       "sha256": "6c4ad6f17d584f5596f260f535b26c0e9bbf7e05a96f22adecc82fbefd4e8d95",
        "locations": [
         "archive"
        ]
@@ -672,8 +672,8 @@
       },
       {
        "path": "conflicts-meta.ttl.gz",
-       "bytes": 2387,
-       "sha256": "a2fe66f03ee4fed846cc1c6f71a7a318d7d97e2f354cf3ee53ec70f0828c2b2e",
+       "bytes": 2420,
+       "sha256": "7eafa300616c3947388cea2190207fa380ccc7862336d4a930b192be333a787d",
        "locations": [
         "archive"
        ]
@@ -695,8 +695,8 @@
       },
       {
        "path": "conflicts-meta.ttl.gz",
-       "bytes": 2395,
-       "sha256": "30269402c422b583f193f036526abbddfb53bf4cf0e96abc985db98d098866ca",
+       "bytes": 2431,
+       "sha256": "0acbab3032a7ae4f1a2868bad18f0a574ad084bd098b266c110aa0cbf18c5993",
        "locations": [
         "archive"
        ]
@@ -730,8 +730,8 @@
       },
       {
        "path": "corrections-links-meta.ttl.gz",
-       "bytes": 2083,
-       "sha256": "49b9410b4bff084e4df7eb077e9dd6de58c11a1b338e104e79479eaff301cecc",
+       "bytes": 2170,
+       "sha256": "d2e8322ad231985fd34188fb7ff6c82145fd620c41a9572f2fed95c506907b08",
        "locations": [
         "archive"
        ]
@@ -753,8 +753,8 @@
       },
       {
        "path": "corrections-links-meta.ttl.gz",
-       "bytes": 2062,
-       "sha256": "f29a48c9e7f5ee932067939ff8dfbe66ce7039390d8333d3b55257df551c422f",
+       "bytes": 2150,
+       "sha256": "8edaa13d9474f9b85870acabf0c5d3fafeb1628ba65d972f0ed83764c71ec99f",
        "locations": [
         "archive"
        ]
@@ -776,8 +776,8 @@
       },
       {
        "path": "corrections-links-meta.ttl.gz",
-       "bytes": 2062,
-       "sha256": "dbbcc01b4c3afe4c83fa057270fdbe1bd46ff9138163bb0149672e80e71f18f7",
+       "bytes": 2155,
+       "sha256": "e5cb58bd481fde3f4e142be0df0c42b0fcc70792b4a09a478ae805426c65f05a",
        "locations": [
         "archive"
        ]
@@ -799,8 +799,8 @@
       },
       {
        "path": "corrections-links-meta.ttl.gz",
-       "bytes": 2018,
-       "sha256": "7f7312f39cd825b13420ca155649963d6e5710e1d2e1b8a76f2dcb78ea841c14",
+       "bytes": 2110,
+       "sha256": "70fadc4281c4fe0f725c6887e4c39d64572f0473aff0faa643ec44a5c91caca1",
        "locations": [
         "archive"
        ]
@@ -837,8 +837,8 @@
       },
       {
        "path": "date-enriched-meta.ttl.gz",
-       "bytes": 1775,
-       "sha256": "831c47848d2c4b84c6ebef1fe9fd8151e63f1f3fd39a0945d6e0e07a3c90bd05",
+       "bytes": 1942,
+       "sha256": "a6e76da8c4a012319b1c0a0574e018394b38d5d61d2714027c3306b673204122",
        "locations": [
         "archive"
        ]
@@ -873,8 +873,8 @@
       },
       {
        "path": "dbp-wiki-geo-linking-meta.ttl.gz",
-       "bytes": 1569,
-       "sha256": "b58695a02cc045ff31f7eae26a8ececfe587980fdf64fa582000699bb2a4bfcf",
+       "bytes": 1973,
+       "sha256": "ca590d23b4a2beedd7f373a2534043f649d4ddd35ab320efd5e9d7d49fcd385d",
        "locations": [
         "archive"
        ]
@@ -918,8 +918,8 @@
       },
       {
        "path": "dbpedia-meta.ttl.gz",
-       "bytes": 2505,
-       "sha256": "b28385e379a517d9c646733e72b4f810ed277906b50b0474ea7aacc701ddaa8e",
+       "bytes": 2654,
+       "sha256": "a0678bf9984c46dca70623e3fc849e00267cca50337f5ae3009e38867e00f77f",
        "locations": [
         "archive"
        ]
@@ -949,8 +949,8 @@
       },
       {
        "path": "dbpedia-meta.ttl.gz",
-       "bytes": 2441,
-       "sha256": "0682bcca5308ee575124adb860da36baf2b3f894e3ac120ac117ac273e2f018e",
+       "bytes": 2589,
+       "sha256": "4f2ba65e3d534ffa2553544cbf20c1e88e912752696741b3575677c2a2f50d10",
        "locations": [
         "archive"
        ]
@@ -980,8 +980,8 @@
       },
       {
        "path": "dbpedia-meta.ttl.gz",
-       "bytes": 2483,
-       "sha256": "8cf31f38556a610188eb11c17bd7fbf4c6d6e7302e6155c6e053b92859aed923",
+       "bytes": 2601,
+       "sha256": "b8977142b6998ed72322426a72e1f0889ae5093c012abfb0e7afb12593f13a82",
        "locations": [
         "archive"
        ]
@@ -1011,8 +1011,8 @@
       },
       {
        "path": "dbpedia-meta.ttl.gz",
-       "bytes": 2465,
-       "sha256": "d96cc353a07f8f97147daa8b174d840141c1258bc2246fb52df593453d020647",
+       "bytes": 2583,
+       "sha256": "f49ea5cd00789cd0b75266bbbea46a1639957335c7af1aa6558c9f9957de7de0",
        "locations": [
         "archive"
        ]
@@ -1065,8 +1065,8 @@
       },
       {
        "path": "dbpedia-persons-meta.ttl.gz",
-       "bytes": 2124,
-       "sha256": "1c3afc910668cb8b4e602b71c395995aef55eb1eaedd5b3b607c067108166b63",
+       "bytes": 2482,
+       "sha256": "182104d676f2813f3dc4a3f51185ee3f998dfa20cbc8692d16a8a83f363f1d1b",
        "locations": [
         "archive"
        ]
@@ -1101,8 +1101,8 @@
       },
       {
        "path": "djh-meta.ttl.gz",
-       "bytes": 2109,
-       "sha256": "4c21631061ac018f3004767054c3ebfa578f98205f269f412ff6e7bacb3481ea",
+       "bytes": 2386,
+       "sha256": "6d09397045051f5335881e5de58d4d8d0e67571c84ff87b625bdac7c58080eb6",
        "locations": [
         "archive"
        ]
@@ -1145,8 +1145,8 @@
       },
       {
        "path": "ep-meta.ttl.gz",
-       "bytes": 3793,
-       "sha256": "cbbc0f0bb516d8e7e7f21530c5cb3cd56f0b68baa5a25be83a7498e6cd124eae",
+       "bytes": 3879,
+       "sha256": "9fbd37de369c19f4ac3111c5044e40ca8210347556627a5afdb9b471f059e7ca",
        "locations": [
         "archive"
        ]
@@ -1176,8 +1176,8 @@
       },
       {
        "path": "ep-meta.ttl.gz",
-       "bytes": 3655,
-       "sha256": "ea3f559541c95018ba5ed8ade30a039a2c87d87f76876471be3d2472405aa483",
+       "bytes": 3742,
+       "sha256": "4b1ff49983696cf38c13b7f4041cda1ef927a2fea741913f71ba2ed296077c0e",
        "locations": [
         "archive"
        ]
@@ -1207,8 +1207,8 @@
       },
       {
        "path": "ep-meta.ttl.gz",
-       "bytes": 3650,
-       "sha256": "0f6504c1519ec70f9a07d755c5c816448a7ee88d2fa0375af292ab0bdcf4170c",
+       "bytes": 3739,
+       "sha256": "d18235b88894b66c18d0ea9196ea737f1ac64e075e1952b9de6f493a1a8ae56c",
        "locations": [
         "archive"
        ]
@@ -1238,8 +1238,8 @@
       },
       {
        "path": "ep-meta.ttl.gz",
-       "bytes": 3714,
-       "sha256": "7ae1fc3dc9d3f89f7aea5c7410a1f971d491586da4e69ad2a9b2421d5aa34e3a",
+       "bytes": 3774,
+       "sha256": "2813590c142d5a3a4602ecb7f83cc01a4c971f8ac5cbdb5d68686a95df8522b4",
        "locations": [
         "archive"
        ]
@@ -1269,8 +1269,8 @@
       },
       {
        "path": "ep-meta.ttl.gz",
-       "bytes": 3677,
-       "sha256": "0e71732be4757c6ce57b96cec964931c075e55066557cef743f9108c8c718616",
+       "bytes": 3762,
+       "sha256": "cf8d97c8defa3e410fe4ec6284b4a89fa428bc93e6096ff7c0383eedd67da028",
        "locations": [
         "archive"
        ]
@@ -1332,8 +1332,8 @@
       },
       {
        "path": "ep-meta.ttl.gz",
-       "bytes": 3193,
-       "sha256": "5536fb2339d73221953443aae454102fecba25b31c09bd09b4e626ce0008e5ef",
+       "bytes": 3656,
+       "sha256": "0d9bd3efff6636ea8414cb4fad34b37fb34443df4ad873ff552d68bfafc69172",
        "locations": [
         "archive"
        ]
@@ -1368,8 +1368,8 @@
       },
       {
        "path": "epidat-meta.ttl.gz",
-       "bytes": 3470,
-       "sha256": "42ebaafc29a3db2dd9536c79e432e735d314fdb1be0689f8eec7eda5f449f509",
+       "bytes": 3598,
+       "sha256": "6f0a93a2f0cb2aa2c8b0ff8c6fabe31ddba9195623c3f24c18c7ddb88ee8a1e9",
        "locations": [
         "archive"
        ]
@@ -1391,8 +1391,8 @@
       },
       {
        "path": "epidat-meta.ttl.gz",
-       "bytes": 3393,
-       "sha256": "fd0ba30d7b1bc75902807463ef5340e631c4d93019297ba4b315dee692c106fb",
+       "bytes": 3615,
+       "sha256": "1eba9139bb0861bf92b9008186d9b0af234c5f23dfc90359daa96d9d0581d1da",
        "locations": [
         "archive"
        ]
@@ -1414,8 +1414,8 @@
       },
       {
        "path": "epidat-meta.ttl.gz",
-       "bytes": 2661,
-       "sha256": "cd377311ff56072b950dfe8e2c783bfed9530873af6ab4f8ad5c227ad261826c",
+       "bytes": 2874,
+       "sha256": "fc7115c7a12d94f29db152ea7781ae72ebba44d463bf21388f734bc20d8f9ab6",
        "locations": [
         "archive"
        ]
@@ -1437,8 +1437,8 @@
       },
       {
        "path": "epidat-meta.ttl.gz",
-       "bytes": 2183,
-       "sha256": "100ec89226d9b71fecab2386fae4cdd2b9f2078f2564e20e469ef564db747141",
+       "bytes": 2355,
+       "sha256": "7c31d09feac33a85249c3c186efe1be507cebb3a3ba5187cd29a2556bf30c41c",
        "locations": [
         "archive"
        ]
@@ -1481,8 +1481,8 @@
       },
       {
        "path": "footprints-meta.ttl.gz",
-       "bytes": 3277,
-       "sha256": "8f568cbd274202bf69674c56ef505320cbcb8f8521093c1c1766b27d009a394f",
+       "bytes": 3417,
+       "sha256": "7be61031239b06fd0b702aa60889075ef79c0e23fa8337c3eabd63dcecfd31e9",
        "locations": [
         "archive"
        ]
@@ -1512,8 +1512,8 @@
       },
       {
        "path": "footprints-meta.ttl.gz",
-       "bytes": 3315,
-       "sha256": "a7d134789091c728fed76ffe1036150a2a9263fe9c837951c9771489f5499cec",
+       "bytes": 3428,
+       "sha256": "c10402099789fcaefad2282db1c8a0a572c3da89ce77512753f7cac35d24ae48",
        "locations": [
         "archive"
        ]
@@ -1535,8 +1535,8 @@
       },
       {
        "path": "footprints-meta.ttl.gz",
-       "bytes": 2352,
-       "sha256": "381b7fd633ef18053f7cfb204447e9b7799d27aeb2330d49d976a77e95df0aa3",
+       "bytes": 2702,
+       "sha256": "482da2b16da458dd48a72486915b4f2369063c69d93d472ce8e344ab791ea5b0",
        "locations": [
         "archive"
        ]
@@ -1558,8 +1558,8 @@
       },
       {
        "path": "footprints-meta.ttl.gz",
-       "bytes": 2381,
-       "sha256": "0287d0362353ffaa7d1412bd6d6d763f1f31953449a46eb82f7f61b9e0ef267f",
+       "bytes": 2669,
+       "sha256": "5cb8e6cbfc001cd0080d4b7a301c266685b129d6b23be3ad4b852313db4d0d7a",
        "locations": [
         "archive"
        ]
@@ -1581,8 +1581,8 @@
       },
       {
        "path": "footprints-meta.ttl.gz",
-       "bytes": 2314,
-       "sha256": "57200b629d51a7177f4eb1165498513b038e8abafcef1409db4cd1cf0852b1a3",
+       "bytes": 2680,
+       "sha256": "84507babe8ac857e0a409c05386c3b5055ece3bc10646a1d566ca0862159f479",
        "locations": [
         "archive"
        ]
@@ -1617,8 +1617,8 @@
       },
       {
        "path": "gba-meta.ttl.gz",
-       "bytes": 2552,
-       "sha256": "0ddca80c71f6884960cda1fc7f927d33104c5d057503535a919b16455d1e948c",
+       "bytes": 2622,
+       "sha256": "e4aa3267723329d01ca914395eb6210f88c37597545a98a925f2bff886222bb0",
        "locations": [
         "archive"
        ]
@@ -1640,8 +1640,8 @@
       },
       {
        "path": "gba-meta.ttl.gz",
-       "bytes": 2177,
-       "sha256": "6a424995d274d57515bde0ba2312d002d37d27057154801a470ef2184d392f8d",
+       "bytes": 2428,
+       "sha256": "c56c9b545f1b11604e3f289bfaabe9d0c05ed2eb9fe15bace10c0ac0066b1015",
        "locations": [
         "archive"
        ]
@@ -1676,8 +1676,8 @@
       },
       {
        "path": "geo-coordinates-meta.ttl.gz",
-       "bytes": 1605,
-       "sha256": "296ca25a7607ff1c992596e9d1ed8687aed83ec1adfe8e5ae88f0f987389b2c6",
+       "bytes": 1819,
+       "sha256": "f16ae2b70da4b55e8abaed6a37b5753d98ba50fb2b7ebb757f957b76e85ea6e6",
        "locations": [
         "archive"
        ]
@@ -1699,8 +1699,8 @@
       },
       {
        "path": "geo-coordinates-meta.ttl.gz",
-       "bytes": 1685,
-       "sha256": "efc82260bfc9a0db00ee1e137e50d3c16fd359b256904dfd4c7b237ec982a4d4",
+       "bytes": 1961,
+       "sha256": "c23e3fe4daf9e1c71483d3301b3f4c1cd93d3baeb33f69aba87eea38c6b53954",
        "locations": [
         "archive"
        ]
@@ -1735,8 +1735,8 @@
       },
       {
        "path": "geo-enriched-meta.ttl.gz",
-       "bytes": 3107,
-       "sha256": "859a99435701ec851b804886e1361abd16299359697d815c5a81f1607d93f353",
+       "bytes": 3232,
+       "sha256": "e1172d2353c2ade629a34a58fb00718f75c2daeaa7435598adef8eb90f8a684a",
        "locations": [
         "archive"
        ]
@@ -1758,8 +1758,8 @@
       },
       {
        "path": "geo-enriched-meta.ttl.gz",
-       "bytes": 3113,
-       "sha256": "53dc79c31135a3607d86e9ec984edf4dd6a99ad0f787964c609a2c63cc14bccc",
+       "bytes": 3237,
+       "sha256": "dafbf3721b6f1370ec69a0541cc11f8019fab9472cd75791b12ffd7cbf0ead7d",
        "locations": [
         "archive"
        ]
@@ -1781,8 +1781,8 @@
       },
       {
        "path": "geo-enriched-meta.ttl.gz",
-       "bytes": 3142,
-       "sha256": "755696b7f6b36f4ff379158dad81ee3f2f0880eeae08d5faab7136d1bc7c7a98",
+       "bytes": 3268,
+       "sha256": "3372af1f508bf2469606246a26a3e74a3d3ffd4230b7f48d517e6f8f347dcefd",
        "locations": [
         "archive"
        ]
@@ -1804,8 +1804,8 @@
       },
       {
        "path": "geo-enriched-meta.ttl.gz",
-       "bytes": 3128,
-       "sha256": "3cb578e03ca66c4995202176014a3e0f48d406d4518bd93c46ed39d1eef61ff1",
+       "bytes": 3258,
+       "sha256": "e2c54fa8f7aa361e01d81d67e73f7a62c53bf42b69114d34bf17702640819fd2",
        "locations": [
         "archive"
        ]
@@ -1875,8 +1875,8 @@
       },
       {
        "path": "geo-enriched-meta.ttl.gz",
-       "bytes": 2225,
-       "sha256": "5d63ce17eaec0c04d4eab1d249c871e75aff117b4b1c6dcc7d7c0b900e620045",
+       "bytes": 2843,
+       "sha256": "617ad6b94209335728d1eb4c3aab91add0ddbaadf6267d7ccf8288c82147f1d3",
        "locations": [
         "archive"
        ]
@@ -1918,8 +1918,8 @@
       },
       {
        "path": "geonames-meta.ttl.gz",
-       "bytes": 2979,
-       "sha256": "abc44a5e704e758e54965633277b5c6a75049226116d828e3a3d2e02f088e37d",
+       "bytes": 3166,
+       "sha256": "8e60286f81b1101a0bfedd51e9988938aacaa969ea10acda031b32699d48eb52",
        "locations": [
         "archive"
        ]
@@ -1949,8 +1949,8 @@
       },
       {
        "path": "geonames-meta.ttl.gz",
-       "bytes": 2897,
-       "sha256": "1b525bbfda799d376e6e015d99f145d75f3f4319504f6bd20a3fdd409df0152a",
+       "bytes": 3085,
+       "sha256": "b02185417a92fa71bb197ad9bc94ce754b1aad25e63ebddb492a9fbd3223bd8c",
        "locations": [
         "archive"
        ]
@@ -1980,8 +1980,8 @@
       },
       {
        "path": "geonames-meta.ttl.gz",
-       "bytes": 2955,
-       "sha256": "a980feb8d36536fcb96d2d9e7b5f103eab699e46543f2a1758f35ffe8e82bda4",
+       "bytes": 3114,
+       "sha256": "dfc94fb72b89f61a0810c72b1977221de7796822fc77d474208e5ed16e053dfc",
        "locations": [
         "archive"
        ]
@@ -2011,8 +2011,8 @@
       },
       {
        "path": "geonames-meta.ttl.gz",
-       "bytes": 2916,
-       "sha256": "9bb7fe4776142b8c619f5098e81dd1e6e02bb966deb599125cdb4cd90dd6ac67",
+       "bytes": 3089,
+       "sha256": "d0243b2f9ed3cb5b65277ea23a272b5a74fd09f3ed8ba5c68c69eb30704561b6",
        "locations": [
         "archive"
        ]
@@ -2042,8 +2042,8 @@
       },
       {
        "path": "geonames-meta.ttl.gz",
-       "bytes": 3338,
-       "sha256": "a0113ca9de471be0b7eaf835b5f2061a3a0af965d7eb51fbcb98892edb4ad708",
+       "bytes": 3571,
+       "sha256": "defcb737c68d8dddecfce9ef4db848fe8ae3e01c8215cdb28b3076c5ed35e4a2",
        "locations": [
         "archive"
        ]
@@ -2088,8 +2088,8 @@
       },
       {
        "path": "gnd-meta.ttl.gz",
-       "bytes": 4373,
-       "sha256": "4452e86f19d3d28028caacc78ef5d101cc54c3e92515b9c69165f3e8b4c27614",
+       "bytes": 4665,
+       "sha256": "b525135f0e4af948f50682a50c3c2c80e46b328c1b53e47c8f1dc8dcdf14d06b",
        "locations": [
         "archive"
        ]
@@ -2119,8 +2119,8 @@
       },
       {
        "path": "gnd-meta.ttl.gz",
-       "bytes": 4337,
-       "sha256": "1a896d22c92b083c7b5eaaa46741a7df274ba6765da6d2e65b423c93be0ceadc",
+       "bytes": 4601,
+       "sha256": "45f3b249a0537623a5a59b18c57716bd87d45530bec0968e9146c2b2116e0955",
        "locations": [
         "archive"
        ]
@@ -2150,8 +2150,8 @@
       },
       {
        "path": "gnd-meta.ttl.gz",
-       "bytes": 4317,
-       "sha256": "9333427ee24ff11ffd941ae0276b739e7757af38a190b65d7a156044fbf5d736",
+       "bytes": 4617,
+       "sha256": "80f68cf9d30a2b9ca83e830734abc97c652be4ae0749ac20b112bb387a0651a3",
        "locations": [
         "archive"
        ]
@@ -2181,8 +2181,8 @@
       },
       {
        "path": "gnd-meta.ttl.gz",
-       "bytes": 4329,
-       "sha256": "b16c4f1236253b9da236186b576378044558653bbdbe9d7580b83d77bcd65bf7",
+       "bytes": 4593,
+       "sha256": "a8c4d53ae4d3ba8869e30832e7019e3f2531cd0aeaeac3bdc95824b7886a5155",
        "locations": [
         "archive"
        ]
@@ -2212,8 +2212,8 @@
       },
       {
        "path": "gnd-meta.ttl.gz",
-       "bytes": 4350,
-       "sha256": "02c5e06c27ffd4c135da5614eb9ab440d5e0d3db1b9342fef857d1f059c7645a",
+       "bytes": 4624,
+       "sha256": "3d26570376bf138b351a2e925f16e795063484608b28f98c19f36067ba88f896",
        "locations": [
         "archive"
        ]
@@ -2243,8 +2243,8 @@
       },
       {
        "path": "gnd-meta.ttl.gz",
-       "bytes": 4048,
-       "sha256": "55e42219b662342d6c6acc524ed3fb9e7a37154ff0399860676a6f834f3ae0d9",
+       "bytes": 4377,
+       "sha256": "40ef08ef5583e7efcc057adcb958f9a46ddb74e639805bd54d49048c39f00cf8",
        "locations": [
         "archive"
        ]
@@ -2337,8 +2337,8 @@
       },
       {
        "path": "gnd-persons-meta.ttl.gz",
-       "bytes": 3076,
-       "sha256": "605ae8190aca00debff083f57d741209297cfc9dd45d003ed21080d7f77bd4ac",
+       "bytes": 3500,
+       "sha256": "6fd5953284304a18304fbdf8b589976ddb7a221e75aa73066d83d404848d4ce4",
        "locations": [
         "archive"
        ]
@@ -2374,8 +2374,8 @@
       },
       {
        "path": "gnd-persons-entityfacts-meta.ttl.gz",
-       "bytes": 2245,
-       "sha256": "a9d54545f768f8bfab46aa96cf6b04176dc9eccb25fc2115571c2fbd2b2c18f9",
+       "bytes": 2476,
+       "sha256": "beaf67e06e3d4df3ef53b5c48fce496a302bad5f99f0d6b3476a08025cf0e2fd",
        "locations": [
         "archive"
        ]
@@ -2434,8 +2434,8 @@
       },
       {
        "path": "haskala-meta.ttl.gz",
-       "bytes": 4556,
-       "sha256": "785e7e051f233b03b5e0396f12a1a32a7b4854b683ba235e2cf3f868b2a4c4ec",
+       "bytes": 4891,
+       "sha256": "a3536bc2303e72768aec6c96eb09c0eda276b35205ed88fa23c5ed87cb5042fb",
        "locations": [
         "archive"
        ]
@@ -2465,8 +2465,8 @@
       },
       {
        "path": "haskala-meta.ttl.gz",
-       "bytes": 3450,
-       "sha256": "78124c6b505cc0ae4bf2523c7633e6115ff6a39b78a99df990e1d4665d3c47f1",
+       "bytes": 3782,
+       "sha256": "4b319e068a9210bd774decd580424efaa68bd242783b5d0c68054f0b78d99b6a",
        "locations": [
         "archive"
        ]
@@ -2488,8 +2488,8 @@
       },
       {
        "path": "haskala-meta.ttl.gz",
-       "bytes": 3288,
-       "sha256": "71c92875da22f61234cd799ccc3558a715a8b663142c3e9773802b47c8f1e3ed",
+       "bytes": 3632,
+       "sha256": "0ec0377622bb92aae1b0935f6aba30b0c4e40e6d722d159f170cddf9caf34798",
        "locations": [
         "archive"
        ]
@@ -2531,8 +2531,8 @@
       },
       {
        "path": "haskala-net-meta.ttl.gz",
-       "bytes": 5233,
-       "sha256": "9359877b4baecbdee7762ffce8f8cc698eaddcfdf0aa07afeb75c559d031a312",
+       "bytes": 5350,
+       "sha256": "4cff238d4185be6d00a3d0e9f425cd18452c58c775d2dc17008814b78f588398",
        "locations": [
         "archive"
        ]
@@ -2568,8 +2568,8 @@
       },
       {
        "path": "hhkeydocs-meta.ttl.gz",
-       "bytes": 2268,
-       "sha256": "8455a7dca3f56b6835e967f41f05d2d16d8b7b6460b8a256b44d69cdb4074fe3",
+       "bytes": 2494,
+       "sha256": "5dfcf77c5659fd7df55f310cbc37169056defb5e590d97f2ed7a1b40f6ebe828",
        "locations": [
         "archive"
        ]
@@ -2591,8 +2591,8 @@
       },
       {
        "path": "hhkeydocs-meta.ttl.gz",
-       "bytes": 1780,
-       "sha256": "618f2e6321ed3d328d274172d3e05854a564594cda6291ca932e126c753bc3c9",
+       "bytes": 2021,
+       "sha256": "0538e089be13e47de5efa33ef84cb67e4d2c213971f7cd9352b03b616c48b288",
        "locations": [
         "archive"
        ]
@@ -2627,8 +2627,8 @@
       },
       {
        "path": "hirsch-family-meta.ttl.gz",
-       "bytes": 1940,
-       "sha256": "78a92508a6c7b8a6f3864d58a3e9610a833724cf50251061133eea357ea807f6",
+       "bytes": 2251,
+       "sha256": "c3208b415d84d75894e92c82ababf9aafc1a66ce0a5ca0feb80b561750d7451c",
        "locations": [
         "archive"
        ]
@@ -2671,8 +2671,8 @@
       },
       {
        "path": "interlinks-meta.ttl.gz",
-       "bytes": 2040,
-       "sha256": "cb9d1c5ff8a0b4bfd38bba1d9027651f4b71cbe4c48f2d50bc58aaa4fe182ee2",
+       "bytes": 2253,
+       "sha256": "07fcaa62a5d2f079715c783a56ef974a5fc5f115214371cf923291e884e224dd",
        "locations": [
         "archive"
        ]
@@ -2707,8 +2707,8 @@
       },
       {
        "path": "jre-meta.ttl.gz",
-       "bytes": 2452,
-       "sha256": "a0ec2f6cc9a51f5f4a2d55aeb5b6b5ac803b0204e8efa249d4dba761729b514b",
+       "bytes": 2618,
+       "sha256": "836432fa2802332d43513b249c97b18f93b1421a2b7c976d5b631b191703e4df",
        "locations": [
         "archive"
        ]
@@ -2742,8 +2742,8 @@
       },
       {
        "path": "judaicalink-agents-meta.ttl.gz",
-       "bytes": 1449,
-       "sha256": "edf442ae4e127d1efb462c040da4a92171b52ba2e5f1019d3eacc7496934129c",
+       "bytes": 1538,
+       "sha256": "d178b7c35eb2e2046f73f1a768132ba7c42908cb336ab27bb7acdcc4b8dc23bc",
        "locations": [
         "archive"
        ]
@@ -2800,8 +2800,8 @@
       },
       {
        "path": "judaicalink-vocabulary-meta.ttl.gz",
-       "bytes": 1519,
-       "sha256": "ef227244f8769f01a85b2ec6def1cd0b84bf08f990b47e44629d298134fdf8ed",
+       "bytes": 1623,
+       "sha256": "73a56cf69b8e1af59d9167cce55170e5e8e230939b9b49fec1805c40567358f6",
        "locations": [
         "archive"
        ]
@@ -2843,8 +2843,8 @@
       },
       {
        "path": "lc-meta.ttl.gz",
-       "bytes": 3007,
-       "sha256": "c6cfa9f815f87dbb696c9af7904001153e1b8e16a8d75cdd01b4da267020f20e",
+       "bytes": 3201,
+       "sha256": "2e0a86f496d01a4663258c40947ae2d723638070221a7ed84713254a89d82b98",
        "locations": [
         "archive"
        ]
@@ -2874,8 +2874,8 @@
       },
       {
        "path": "lc-meta.ttl.gz",
-       "bytes": 2944,
-       "sha256": "8eef29d073a8b33cd639b72090908c9d10522341c2ec1375a6ba4d729a4f90cb",
+       "bytes": 3143,
+       "sha256": "e00a3f82c6c56e42fb7c3f2893988f6ad8373f22d326dfafc3d39d0b53a77eb3",
        "locations": [
         "archive"
        ]
@@ -2905,8 +2905,8 @@
       },
       {
        "path": "lc-meta.ttl.gz",
-       "bytes": 2977,
-       "sha256": "f41ebddefc593296ea10afdf105273c17d745f0233a4da35c7984f01c4186578",
+       "bytes": 3144,
+       "sha256": "2b65b8d24f216372ddf8b1376b304fbff181f8afc231b6a899dd3fa2c4e3d59a",
        "locations": [
         "archive"
        ]
@@ -2936,8 +2936,8 @@
       },
       {
        "path": "lc-meta.ttl.gz",
-       "bytes": 2956,
-       "sha256": "a99645106d2d48cc0079187169a5d04c2cea7e67a3ea492d86037d2a2946426b",
+       "bytes": 3141,
+       "sha256": "bceab88693d5ebb3812463c6ff296eddfd45caf257d0f958deb19b20d97f89f6",
        "locations": [
         "archive"
        ]
@@ -2967,8 +2967,8 @@
       },
       {
        "path": "lc-meta.ttl.gz",
-       "bytes": 3358,
-       "sha256": "b37e43166627e3eb834b77bd4af08415d7a71b0e1fced796e5850c39dc337e78",
+       "bytes": 3614,
+       "sha256": "dc855706ea6da536d5dc0d800d3e9b1af2b34a39cb70ba21a2a8040c3b0d8483",
        "locations": [
         "archive"
        ]
@@ -3002,8 +3002,8 @@
       },
       {
        "path": "ls-dbpedia-meta.ttl.gz",
-       "bytes": 2563,
-       "sha256": "fa190892e81e97de4102502d601c78382011da23e31e9c2e539eebd35f74d854",
+       "bytes": 2635,
+       "sha256": "e80560fd2b5596ff6635ef88d9c37cbe312f7165510f769d222abc6a45fe4581",
        "locations": [
         "archive"
        ]
@@ -3025,8 +3025,8 @@
       },
       {
        "path": "ls-dbpedia-meta.ttl.gz",
-       "bytes": 2505,
-       "sha256": "6fbb7da74c55823dd7f61d27e1a8876618c4de5c0718c28776f98986b54e9cbd",
+       "bytes": 2577,
+       "sha256": "bf10c9c7a9d16c5d9fa76cc6c1928fe92b7b407dacff7776c75830f7b5422b66",
        "locations": [
         "archive"
        ]
@@ -3048,8 +3048,8 @@
       },
       {
        "path": "ls-dbpedia-meta.ttl.gz",
-       "bytes": 2531,
-       "sha256": "3c09a5e83aa6edfce19a46dbf72a9df4312622f0d9e5d1b935a32b729d70475b",
+       "bytes": 2571,
+       "sha256": "5b7281bfe57aaad7a83b090205e19eea51f1688c2cc6da95766abf456a3ee86c",
        "locations": [
         "archive"
        ]
@@ -3071,8 +3071,8 @@
       },
       {
        "path": "ls-dbpedia-meta.ttl.gz",
-       "bytes": 2664,
-       "sha256": "e595fd25c9eb9c446efa77050152e482e4e17a39c1456bef9a158caccada36e6",
+       "bytes": 2707,
+       "sha256": "b7c65138723057c8fc6e7abef385a93ad5a1739babaf70fa95d84698f393620d",
        "locations": [
         "archive"
        ]
@@ -3114,8 +3114,8 @@
       },
       {
        "path": "ls-footprints-viaf-meta.ttl.gz",
-       "bytes": 2530,
-       "sha256": "c479b1571b4bd8643f130f29cb723e7b1ba7579485f9e19fc504be49af129d8c",
+       "bytes": 2659,
+       "sha256": "5017c087c36f31c4daf370fb03883b7d2465082ef9cc68e58f583b3bf692659d",
        "locations": [
         "archive"
        ]
@@ -3145,8 +3145,8 @@
       },
       {
        "path": "ls-footprints-viaf-meta.ttl.gz",
-       "bytes": 2515,
-       "sha256": "eb9d5f91a3b386f2e0d52a030deb7d1528acabebc508a2e257a65c7185315ae3",
+       "bytes": 2643,
+       "sha256": "d14c82f833520460838666c708ebb0929af3eff71153bf7b0391953cfb120838",
        "locations": [
         "archive"
        ]
@@ -3176,8 +3176,8 @@
       },
       {
        "path": "ls-footprints-viaf-meta.ttl.gz",
-       "bytes": 2524,
-       "sha256": "624c0ceb5fa1be166965ebe53b942d4ccb1a42e71f6ba6f0f80ceb1676ee94a7",
+       "bytes": 2648,
+       "sha256": "b302ad0e6d26a711d9998465f3f37546982c7a6fc17b832e13077e0d7595806b",
        "locations": [
         "archive"
        ]
@@ -3211,8 +3211,8 @@
       },
       {
        "path": "ls-geonames-meta.ttl.gz",
-       "bytes": 2538,
-       "sha256": "eafacfb4dfd6cb33b5ef1c7139ab905c4593a1bc7f3872609fecb6e5142b2ffa",
+       "bytes": 2607,
+       "sha256": "a533ed1c09b04027f4510325c190e4fb37ce3e413bef446068681dd258cfabdc",
        "locations": [
         "archive"
        ]
@@ -3234,8 +3234,8 @@
       },
       {
        "path": "ls-geonames-meta.ttl.gz",
-       "bytes": 2470,
-       "sha256": "c54dd7ac04bee42ee04a1386769a8001d948260ad3e42ec2c9946bf049725cfb",
+       "bytes": 2540,
+       "sha256": "b8ead1e0c985d116161747f4c8dfc5828639004f4cf3a60ba26337d4201712c5",
        "locations": [
         "archive"
        ]
@@ -3257,8 +3257,8 @@
       },
       {
        "path": "ls-geonames-meta.ttl.gz",
-       "bytes": 2494,
-       "sha256": "e6af69470834039b0f985249385d565bc8f1d452067151160a52d2e0e6e83d62",
+       "bytes": 2532,
+       "sha256": "f736cc218ec0e54e3d21664d12a8226bda10246e6aee4eab09316f1a1bb1365e",
        "locations": [
         "archive"
        ]
@@ -3280,8 +3280,8 @@
       },
       {
        "path": "ls-geonames-meta.ttl.gz",
-       "bytes": 2576,
-       "sha256": "65e703a7fbd1998253627e88f54106f7ce057ab3a9245cc0f27f1c011bf93e4b",
+       "bytes": 2644,
+       "sha256": "5880390ce1d36ca9b1f93262e56aab2cebb5dcc0826ef9e86fddd98b5906566c",
        "locations": [
         "archive"
        ]
@@ -3315,8 +3315,8 @@
       },
       {
        "path": "ls-gnd-meta.ttl.gz",
-       "bytes": 2666,
-       "sha256": "250f1c235742f9a15e131465c7919afe7b273e295713d584a8fb208a1671ff8c",
+       "bytes": 2738,
+       "sha256": "583d35f12e5cd683ee2d0605f5e9252624c17776ad2048c673ea45fe7c84c25b",
        "locations": [
         "archive"
        ]
@@ -3338,8 +3338,8 @@
       },
       {
        "path": "ls-gnd-meta.ttl.gz",
-       "bytes": 2607,
-       "sha256": "2b7ed00d29000fa608f74595a8253926b9056ca19245c1331c53397c47676b8d",
+       "bytes": 2680,
+       "sha256": "b31e4336e2cff87e8a5e2d3ecb148969ab0bd5b5845895aace8d18f1563f6a63",
        "locations": [
         "archive"
        ]
@@ -3361,8 +3361,8 @@
       },
       {
        "path": "ls-gnd-meta.ttl.gz",
-       "bytes": 2636,
-       "sha256": "b369683f9817967618ef86034cabffc49f2f5d1d628fd4b033b22cde6d090d74",
+       "bytes": 2679,
+       "sha256": "d0e83150d5ea5ebaa9f24866cf495e45c981943f1c4bb9cadc6e1d89aca42030",
        "locations": [
         "archive"
        ]
@@ -3384,8 +3384,8 @@
       },
       {
        "path": "ls-gnd-meta.ttl.gz",
-       "bytes": 2670,
-       "sha256": "01d64e32838790d8a5c444e8a15d64e9acf6f4e3cadff48ea3531762ccf06406",
+       "bytes": 2787,
+       "sha256": "87689aa2980ff9834b95ea890a040c6374450eb159f740ca8a1ee1de7bfb1bdb",
        "locations": [
         "archive"
        ]
@@ -3419,8 +3419,8 @@
       },
       {
        "path": "ls-lc-meta.ttl.gz",
-       "bytes": 2581,
-       "sha256": "d5e098fa3ed2020c665959884092eb3c0ab6b930b01e1eadb4a1a4d7541d0cb3",
+       "bytes": 2649,
+       "sha256": "20fb02b39276a6a1a564b371d7437b41ba4763cd17fd6b0da09482d8b21aaaf5",
        "locations": [
         "archive"
        ]
@@ -3442,8 +3442,8 @@
       },
       {
        "path": "ls-lc-meta.ttl.gz",
-       "bytes": 2534,
-       "sha256": "2e386c3bff22459ce7f11232ebe7fd861abc3428043b15569d52519e1c6510e1",
+       "bytes": 2604,
+       "sha256": "b6376a371c499dee6d33a531c647b4af1ff4c600fdd3d4cfb7e6275d4118b33a",
        "locations": [
         "archive"
        ]
@@ -3465,8 +3465,8 @@
       },
       {
        "path": "ls-lc-meta.ttl.gz",
-       "bytes": 2555,
-       "sha256": "32c2e76ace9b8a27eccc4e5c6e9d9dc6d3d9f3b69d359ec0a20f4aa2557b865b",
+       "bytes": 2595,
+       "sha256": "3c5d0fac1a452cb9d50660e1d30378e0fa646749c8d4c7c93ed73a1da5f8ffc1",
        "locations": [
         "archive"
        ]
@@ -3488,8 +3488,8 @@
       },
       {
        "path": "ls-lc-meta.ttl.gz",
-       "bytes": 2633,
-       "sha256": "571172b66d95bf6c0ab9612277904202c90733003cdf7b96d12fe8885a7e63ec",
+       "bytes": 2712,
+       "sha256": "6358ed13fa573ded2c66284cabd818ef8299acfb7f9f073e3eab91b0e756db31",
        "locations": [
         "archive"
        ]
@@ -3523,8 +3523,8 @@
       },
       {
        "path": "ls-nli-legacy-meta.ttl.gz",
-       "bytes": 2288,
-       "sha256": "ec08758b32bd52ea99d25941ed65cd0dfd690fc74c4ff1e33dc9073b847b71a9",
+       "bytes": 2489,
+       "sha256": "a08ba615d45c304417258d5a2b6aa56e8462bb1d60328a036feea627acc7fc53",
        "locations": [
         "archive"
        ]
@@ -3558,8 +3558,8 @@
       },
       {
        "path": "ls-viaf-meta.ttl.gz",
-       "bytes": 2734,
-       "sha256": "1aa56edc6f2c4d77e125c159d78ca820cb0fbd5f6ad86c88a54a7be9cd22e784",
+       "bytes": 2804,
+       "sha256": "a5e1474164eca0419d2c6461c328c99923f4a04c273d6957a598ed4ce5ba6d17",
        "locations": [
         "archive"
        ]
@@ -3581,8 +3581,8 @@
       },
       {
        "path": "ls-viaf-meta.ttl.gz",
-       "bytes": 2673,
-       "sha256": "61629d5f14ab158d253ad53ec6ad6235a14cdd215d8109d6dadf986e52932c3b",
+       "bytes": 2742,
+       "sha256": "261de68a8f4d0d4f6b7a1776e5a6f02831903e81a9990556dc361bb6c25d75d1",
        "locations": [
         "archive"
        ]
@@ -3604,8 +3604,8 @@
       },
       {
        "path": "ls-viaf-meta.ttl.gz",
-       "bytes": 2701,
-       "sha256": "5d0b720befe8439cd99d53deda6c4a3f19daabe381e1542ba790c41e08308ac6",
+       "bytes": 2741,
+       "sha256": "892465b1063bf3909f4d346d4da7e7b480aebb2715c10e7be79dd852928d8947",
        "locations": [
         "archive"
        ]
@@ -3627,8 +3627,8 @@
       },
       {
        "path": "ls-viaf-meta.ttl.gz",
-       "bytes": 2801,
-       "sha256": "a4ff97994799eb52a73fe91e6e14b508156657aa236875187797a5418d295b9a",
+       "bytes": 2843,
+       "sha256": "06533ddb7ad2b2a33b9751cd36ad679f94aa33082ad95dceaf2d9556639bb30b",
        "locations": [
         "archive"
        ]
@@ -3664,8 +3664,8 @@
       },
       {
        "path": "ls-wikidata-meta.ttl.gz",
-       "bytes": 2787,
-       "sha256": "04ac5c67ff391652f296d3e8fe15ef65a4ea9af7d776cbe2475c128bc92d9f28",
+       "bytes": 2859,
+       "sha256": "7de13c915e7fdaab55a4c0af240496718d2ebd4a77dae4375c6f07df544aa599",
        "locations": [
         "archive"
        ]
@@ -3687,8 +3687,8 @@
       },
       {
        "path": "ls-wikidata-meta.ttl.gz",
-       "bytes": 2724,
-       "sha256": "b1773b177e55221371c298f5f60ffbdb0edfc973fed01e5287dbe574ca64df1d",
+       "bytes": 2798,
+       "sha256": "65a42dd6ee68ef9a4153f459344c4830fca70fff8653e954d4ff692c833006e7",
        "locations": [
         "archive"
        ]
@@ -3710,8 +3710,8 @@
       },
       {
        "path": "ls-wikidata-meta.ttl.gz",
-       "bytes": 2747,
-       "sha256": "40f537562ab90fb2021fc4d4da28ff7c6dae84a0d5073c690d8bec1e394a4cdc",
+       "bytes": 2790,
+       "sha256": "79d0ed0db8705b55df9077482ecc71c8365019c11e659bd58c79b350f7f1e213",
        "locations": [
         "archive"
        ]
@@ -3733,8 +3733,8 @@
       },
       {
        "path": "ls-wikidata-meta.ttl.gz",
-       "bytes": 2840,
-       "sha256": "b44028ed18099e32aed6ca005a0ac36ac42d4fab6b3932d58b7dd9adbac86f4d",
+       "bytes": 2894,
+       "sha256": "51dd4390828ab44d26c8aa5229a01e145a959f93e3498b849ec89cc2c273583b",
        "locations": [
         "archive"
        ]
@@ -3770,8 +3770,8 @@
       },
       {
        "path": "ls-yivo-wikidata-meta.ttl.gz",
-       "bytes": 2093,
-       "sha256": "7087e201c622affbd3e46ee7c668410353c11efd572c4b8fb5ec10894e23436b",
+       "bytes": 2235,
+       "sha256": "3428b0abe7c5335dcd7f61d05cdcaff4d153dd79d15723cfe2ece4104c802d25",
        "locations": [
         "archive"
        ]
@@ -3808,8 +3808,8 @@
       },
       {
        "path": "nli-persons-meta.ttl.gz",
-       "bytes": 1630,
-       "sha256": "6c1f747ba9e04cff971aaab3e2eb7819710343b247efe5310a262fb9f9628029",
+       "bytes": 1871,
+       "sha256": "59f33189c71078409f542217623b5db26197eb1cb4d7449cc4d223664e808387",
        "locations": [
         "archive"
        ]
@@ -3845,8 +3845,8 @@
       },
       {
        "path": "nli-records-meta.ttl.gz",
-       "bytes": 2551,
-       "sha256": "bbefc2bc8fab251fba0e73c7fa25c866c61b9fcf48c4dd714ee4fc01dded4045",
+       "bytes": 2624,
+       "sha256": "787f29c025a291f020ee0fe70c46ddea2d9f1a6e06c69093fad9541c45b3361b",
        "locations": [
         "archive"
        ]
@@ -3881,8 +3881,8 @@
       },
       {
        "path": "nrwbibdjg-meta.ttl.gz",
-       "bytes": 2410,
-       "sha256": "411023a6057436a7fa32164f5ea501d683497ada6b596820aa1a9fcee1079b42",
+       "bytes": 2508,
+       "sha256": "226d7ea8ad5e052062d4cefec28ab02070619ea60e3a12fe1370e8acf9f1c09e",
        "locations": [
         "archive"
        ]
@@ -3904,8 +3904,8 @@
       },
       {
        "path": "nrwbibdjg-meta.ttl.gz",
-       "bytes": 1960,
-       "sha256": "ba6dd259c1c7eac0f847faf33dc03703f71fe2b3228687c06476d2df7bfea0ec",
+       "bytes": 2240,
+       "sha256": "93e08f6fd6d571925acd7226a719ae883c023fdb369cbde6ed6910cff23a4f37",
        "locations": [
         "archive"
        ]
@@ -3940,8 +3940,8 @@
       },
       {
        "path": "occupations-meta.ttl.gz",
-       "bytes": 2324,
-       "sha256": "21d220ebc57b28adc081c346dc9fdeb66d220081384998319b9e28a0f1c8e5db",
+       "bytes": 2435,
+       "sha256": "97a49b33dfdbc269f4c97030adf53729c003477466487f3eef0f390f97fe61b6",
        "locations": [
         "archive"
        ]
@@ -3963,8 +3963,8 @@
       },
       {
        "path": "occupations-meta.ttl.gz",
-       "bytes": 2310,
-       "sha256": "a09eee224068013bf4b87216561a0e64a3e20216a7ed66add0a61b997ec013dc",
+       "bytes": 2420,
+       "sha256": "6b36a4051093053ce56b7a46fc24ef79fd39ced85469e67b113ed5d34142e42f",
        "locations": [
         "archive"
        ]
@@ -3986,8 +3986,8 @@
       },
       {
        "path": "occupations-meta.ttl.gz",
-       "bytes": 2335,
-       "sha256": "5e9f3091bfab79c921a7aba58a18053f84eddee959738e9994b3bb3ab450a699",
+       "bytes": 2454,
+       "sha256": "e659594fb45b8ea68b00518d90ad8b3aae176e3aef03d5e589ec65bb4a8290bb",
        "locations": [
         "archive"
        ]
@@ -4068,8 +4068,8 @@
       },
       {
        "path": "ontology-meta.ttl.gz",
-       "bytes": 1710,
-       "sha256": "21762f0fca59f12e4326358643be3cac98db973d49409ac306143e31138561c8",
+       "bytes": 1773,
+       "sha256": "0437663d9492631b7293f16808cbf473a8417e4f9bddfa967f7116298c1fe4a2",
        "locations": [
         "archive"
        ]
@@ -4103,8 +4103,8 @@
       },
       {
        "path": "quality-annotations-meta.ttl.gz",
-       "bytes": 2577,
-       "sha256": "fa87811795bd0f8753c0268abf8a9c78b753fc125befcf6d5c8fc5c043574cfe",
+       "bytes": 2605,
+       "sha256": "a85b69ae382ac725ca8720db91c62aede7b7613a4a809d1bfd05f78ac41030b7",
        "locations": [
         "archive"
        ]
@@ -4126,8 +4126,8 @@
       },
       {
        "path": "quality-annotations-meta.ttl.gz",
-       "bytes": 2563,
-       "sha256": "96539305cd1c6421d0b6a9bf09449dfc87f35474758504db5108fe1090dc38ed",
+       "bytes": 2593,
+       "sha256": "fd458340802d18f3e8def2325f3326a51c93857d2e00001f0ab40378eea42a86",
        "locations": [
         "archive"
        ]
@@ -4149,8 +4149,8 @@
       },
       {
        "path": "quality-annotations-meta.ttl.gz",
-       "bytes": 2735,
-       "sha256": "b98e29ebf5f75471ebcc547993e13b263b847ad28bcc7ece476b718b100d11c6",
+       "bytes": 2772,
+       "sha256": "66fe44864dd3c76c6170006cb9cbcb608da621244358d712575b35221c1cf834",
        "locations": [
         "archive"
        ]
@@ -4184,8 +4184,8 @@
       },
       {
        "path": "record-classes-meta.ttl.gz",
-       "bytes": 2628,
-       "sha256": "88628f7ef8a65a87537bb5fdef4fc09364332e6544cbcea23cce017cb47192f2",
+       "bytes": 2735,
+       "sha256": "f6b23e58d20ca4c71e827ae6bc25a2a6e0525f2eaf24dcd819f6d9b106c3561f",
        "locations": [
         "archive"
        ]
@@ -4207,8 +4207,8 @@
       },
       {
        "path": "record-classes-meta.ttl.gz",
-       "bytes": 2609,
-       "sha256": "5515feb854e2a72606e0ae4d8b9a8441ec42a3077ea2438536b3d429005d5a34",
+       "bytes": 2715,
+       "sha256": "809dcb436df795e1e3b31e242f3865095e77f34e65b0237ef32a87e83308d135",
        "locations": [
         "archive"
        ]
@@ -4230,8 +4230,8 @@
       },
       {
        "path": "record-classes-meta.ttl.gz",
-       "bytes": 2635,
-       "sha256": "28104bfce3b42f0d3a51867c2a7d99c315685e61d82dc15eaae12b78f94efa14",
+       "bytes": 2739,
+       "sha256": "23baef9e9c90b1fc830d289f2c8955cdf346f9aa8f0f718f080449cfbff3bcea",
        "locations": [
         "archive"
        ]
@@ -4253,8 +4253,8 @@
       },
       {
        "path": "record-classes-meta.ttl.gz",
-       "bytes": 2246,
-       "sha256": "c7e3294345d5487cd145e887eafba6d27efa1da1d224d34198e5b79ee9bd3860",
+       "bytes": 2609,
+       "sha256": "ec7211395ae0b34d34f13316a3a5e4bc27165f0981b73d2fc282e146016f556a",
        "locations": [
         "archive"
        ]
@@ -4306,8 +4306,8 @@
       },
       {
        "path": "records-normalized-meta.ttl.gz",
-       "bytes": 3385,
-       "sha256": "15b0f4616c421867efbb3031c85848c513da7400f85d71adacd562f27e506c72",
+       "bytes": 3461,
+       "sha256": "c394212015ef3638ac422951444b0c5387487311776bddee70d62575d1513111",
        "locations": [
         "archive"
        ]
@@ -4345,8 +4345,8 @@
       },
       {
        "path": "records-normalized-meta.ttl.gz",
-       "bytes": 3446,
-       "sha256": "d6251170611d555ba554df9c334b617b8babb488060abe0dd793222fba8f36b4",
+       "bytes": 3522,
+       "sha256": "d41c74d268f5dfd262499b24227bf59ad0bb47da585d0347b25b05010ed7b0a2",
        "locations": [
         "archive"
        ]
@@ -4384,8 +4384,8 @@
       },
       {
        "path": "records-normalized-meta.ttl.gz",
-       "bytes": 3456,
-       "sha256": "e8797acb1afd8eaff5bba1ba975695216aa97e359f758971cea687ba5bb0ffa7",
+       "bytes": 3537,
+       "sha256": "50aedea258f3644e4493fc6d038ad0e3cd74606229a3e161bc677f20e55206ca",
        "locations": [
         "archive"
        ]
@@ -4423,8 +4423,8 @@
       },
       {
        "path": "records-normalized-meta.ttl.gz",
-       "bytes": 3432,
-       "sha256": "42732fac82e3b15922b39a129b07aded93d2f9482fd49facdf44329b4fbe262d",
+       "bytes": 3478,
+       "sha256": "9683958311103c2caded84d213d460ba196bc6571cc9cb41eafc14f1cff58548",
        "locations": [
         "archive"
        ]
@@ -4467,8 +4467,8 @@
       },
       {
        "path": "rujen-meta.ttl.gz",
-       "bytes": 2429,
-       "sha256": "f5c2252d9a82e531070d11ea1fa4fad21fc2a225758aecdbf4e290aeb42a1fa4",
+       "bytes": 2536,
+       "sha256": "b4a46d484b40380359cca7911a204dde2f62608c713b33338ad31f64a4580b1c",
        "locations": [
         "archive"
        ]
@@ -4498,8 +4498,8 @@
       },
       {
        "path": "rujen-meta.ttl.gz",
-       "bytes": 2079,
-       "sha256": "7a3028069ed738bbc51e5aa02bf41e0aab3a1bc784ffa79c3d1f02b6d12beffb",
+       "bytes": 2109,
+       "sha256": "e9e271eca6db80c67f7bbbccd66815f0ce2288682a37808d05cee3782be14c5d",
        "locations": [
         "archive"
        ]
@@ -4529,8 +4529,8 @@
       },
       {
        "path": "rujen-meta.ttl.gz",
-       "bytes": 2032,
-       "sha256": "a135802e8e111feccca0f9167334e2dd2ec2eae57ebaeb5145d121994989a94d",
+       "bytes": 2119,
+       "sha256": "b65ff3de4afeda33dfabd2b16291a6eaa000c1d14406a316de2a4a6adfb6c4c7",
        "locations": [
         "archive"
        ]
@@ -4560,8 +4560,8 @@
       },
       {
        "path": "rujen-meta.ttl.gz",
-       "bytes": 2141,
-       "sha256": "abdcc232b23d7ce6c00fb9e7d82b4749e650790dce90cfb201c3fffdea5ac977",
+       "bytes": 2322,
+       "sha256": "046c6c377b3ea3ca25a7119fb0475ba64515ce2102b97237a2e5b23f286b2e1c",
        "locations": [
         "archive"
        ]
@@ -4603,8 +4603,8 @@
       },
       {
        "path": "rujen-geonames-meta.ttl.gz",
-       "bytes": 3234,
-       "sha256": "2ceed8881383ce946e83381592f73f34ea4cd085c373f88ed22e1e41c2a1199a",
+       "bytes": 3364,
+       "sha256": "805156200b2193b078db33648ec9a6aa531e24aeb072787f468ae860fd0bb328",
        "locations": [
         "archive"
        ]
@@ -4663,8 +4663,8 @@
       },
       {
        "path": "rujen-translation-meta.ttl.gz",
-       "bytes": 2868,
-       "sha256": "985d4800a465b988378bbee2c903bb644921f2cd24ddbc1cedd7b35ae070005a",
+       "bytes": 2968,
+       "sha256": "7bd3ae57ca9c98db070c27e2385e253eb216331c709b601918feb5ea47f645f3",
        "locations": [
         "archive"
        ]
@@ -4710,8 +4710,8 @@
       },
       {
        "path": "rujen-translation-meta.ttl.gz",
-       "bytes": 2019,
-       "sha256": "8aa8543862c64c4e54a0390848dfa7ff9a1533b83b7e84c698e07d16a53f0bb2",
+       "bytes": 2235,
+       "sha256": "d258208d72224cb92f4bb64956074b1c127ec7f51994c7a4070d4f6ec5756688",
        "locations": [
         "archive"
        ]
@@ -4757,8 +4757,8 @@
       },
       {
        "path": "rujen-translation-meta.ttl.gz",
-       "bytes": 1798,
-       "sha256": "bea228b8a93f27845e02fe73ad8bd9074a74a81d0992f0c2b1abcf5ff48613f5",
+       "bytes": 2008,
+       "sha256": "2ac7fcb7246b9422aff368191f296487b5869306ff5e72c60b56d146e9ba047b",
        "locations": [
         "archive"
        ]
@@ -4804,8 +4804,8 @@
       },
       {
        "path": "rujen-translation-meta.ttl.gz",
-       "bytes": 1961,
-       "sha256": "6e40500f88f7291d1cf7c5bc147ec0b82a5171b7771801394ecf649c2775d36e",
+       "bytes": 2240,
+       "sha256": "81c1ec8e7ea62a7fb2d83a8a53f79efe08b64d8f1c30a337a681f0e9ae6032e1",
        "locations": [
         "archive"
        ]
@@ -4840,8 +4840,8 @@
       },
       {
        "path": "sosy-meta.ttl.gz",
-       "bytes": 1694,
-       "sha256": "955563c68f0bb1ed5aaa0f826d46983bc2860af9cd5940589eade8b10b0e34df",
+       "bytes": 1853,
+       "sha256": "6dc9e90480f8e36fadaf461e717d4501b1ac4bf1526e7019b79c3efdf7196284",
        "locations": [
         "archive"
        ]
@@ -4863,8 +4863,8 @@
       },
       {
        "path": "sosy-meta.ttl.gz",
-       "bytes": 1870,
-       "sha256": "9083e2d4d96b96244d3160543c984517e924a1c4f34b25846a1e6944e89322be",
+       "bytes": 2037,
+       "sha256": "d44420b65505dc6fc38c504c27edbfd6cc831601137073dc365c03818e9b42d3",
        "locations": [
         "archive"
        ]
@@ -4906,8 +4906,8 @@
       },
       {
        "path": "stolpersteine-meta.ttl.gz",
-       "bytes": 2402,
-       "sha256": "b20c95d2230235ab2187b70844b50ae4dd0cf36e31dc393efe20b16894aafe6a",
+       "bytes": 2595,
+       "sha256": "42f9fdef4c9aeb522ba77439ff5abeb61b2234cc6ffe0e170e8f2fe00b37cc15",
        "locations": [
         "archive"
        ]
@@ -4929,8 +4929,8 @@
       },
       {
        "path": "stolpersteine-meta.ttl.gz",
-       "bytes": 2228,
-       "sha256": "684bbbbfc15f3baa501ba9a376dfc61525025b411e3f4db357ee4c06d4d929f7",
+       "bytes": 2408,
+       "sha256": "724a865c3f2c6aefc9020e4b8eaa533a3342e867206a19d59968e7fe2ee44349",
        "locations": [
         "archive"
        ]
@@ -4973,8 +4973,8 @@
       },
       {
        "path": "ubffm-persons-meta.ttl.gz",
-       "bytes": 1741,
-       "sha256": "c25c32ea8e67f34fe2009316de0160cb517d89df714b655ddb3d423016c18bb9",
+       "bytes": 2088,
+       "sha256": "ae23aa561cf843b9d47dff8d78ed73f7e87c44d429ed99695a505945708b7c42",
        "locations": [
         "archive"
        ]
@@ -5016,8 +5016,8 @@
       },
       {
        "path": "viaf-meta.ttl.gz",
-       "bytes": 2724,
-       "sha256": "46150ddd88941a6cbd4c9c790c2a2f1fda54533901d18ef4409494482aea9ce5",
+       "bytes": 2916,
+       "sha256": "facb7fe929c5e643e4c9d0868784c565085f820277c60d64499c042c94946527",
        "locations": [
         "archive"
        ]
@@ -5047,8 +5047,8 @@
       },
       {
        "path": "viaf-meta.ttl.gz",
-       "bytes": 2662,
-       "sha256": "e1d443434801bc17f869b05d54d1d419b9456f482c7dc02c35a8ed6cb19a6141",
+       "bytes": 2852,
+       "sha256": "3fcf833a049e07135fee77fe9f040800076e2218b3b85ed7b612930a9030ee01",
        "locations": [
         "archive"
        ]
@@ -5078,8 +5078,8 @@
       },
       {
        "path": "viaf-meta.ttl.gz",
-       "bytes": 2706,
-       "sha256": "39b26c8d8b6739ed0e4c9332afae38e55534d574e701dd3feaf4d333635c461a",
+       "bytes": 2867,
+       "sha256": "546f6f474aa708ab56d34da11a77eb9a840f88a4838e17d1eb8b588ef1ab9c74",
        "locations": [
         "archive"
        ]
@@ -5109,8 +5109,8 @@
       },
       {
        "path": "viaf-meta.ttl.gz",
-       "bytes": 2683,
-       "sha256": "fa7dffb00a8746888268645ad7390675fe2fb747950b329ef37ef06543ffda4b",
+       "bytes": 2843,
+       "sha256": "f900c0c28765face6e9bb05aa26825989f233b298a6bd4266ad61db77a0e5fb4",
        "locations": [
         "archive"
        ]
@@ -5152,8 +5152,8 @@
       },
       {
        "path": "wikidata-meta.ttl.gz",
-       "bytes": 2847,
-       "sha256": "de4832b9d3f3b5bf0879c172becc6cc5adbd2e11f72a76519df8e7f3e94a24b2",
+       "bytes": 3002,
+       "sha256": "62129cc59a8d9a08350a8cc001b39ff8afcd23c03bfd7031a165c0c85568f57e",
        "locations": [
         "archive"
        ]
@@ -5183,8 +5183,8 @@
       },
       {
        "path": "wikidata-meta.ttl.gz",
-       "bytes": 2793,
-       "sha256": "08c36a9175bab95ba08c92d5cc93a4091a9c3da2ad379b9bcb6910f3fb948a6c",
+       "bytes": 2950,
+       "sha256": "9f36fffeb5a5b3b48d66bdac965c2733125083c47a0a9b87c9a45d8f52ef5dd1",
        "locations": [
         "archive"
        ]
@@ -5214,8 +5214,8 @@
       },
       {
        "path": "wikidata-meta.ttl.gz",
-       "bytes": 2833,
-       "sha256": "14575cef9c4cdf3e506d2623886d9799fa65b0d7a825e8c471a91ef3dd2341d2",
+       "bytes": 2958,
+       "sha256": "5ef8ea178e45176d131447a1338716ac9333cae3f69122088ab0fa231b00ffac",
        "locations": [
         "archive"
        ]
@@ -5245,8 +5245,8 @@
       },
       {
        "path": "wikidata-meta.ttl.gz",
-       "bytes": 2803,
-       "sha256": "b6d3999ec64649d5cecf028c7b690a572d692fd148e5f35efc17eaec525b1f73",
+       "bytes": 2939,
+       "sha256": "0c34e8b2649c2f8a8feea4abd50758806e4d77b1db53709e300cc93efb66306d",
        "locations": [
         "archive"
        ]
@@ -5289,8 +5289,8 @@
       },
       {
        "path": "yivo-meta.ttl.gz",
-       "bytes": 2024,
-       "sha256": "80a557f5386a401a510fb3b93e2053679a5913fd52866e5186f2867a3e7082da",
+       "bytes": 2264,
+       "sha256": "0d245244a9182cdc50fadffb1a9398e1b5bcfcd33d90476f8194833231c8e4d3",
        "locations": [
         "archive"
        ]
