@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-26T11:51:01Z",
+ "checked": "2026-12-01T09:27:18Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -467,8 +467,8 @@
       },
       {
        "path": "cm-ocr-quality-meta.ttl.gz",
-       "bytes": 2236,
-       "sha256": "e617aa1832a4c6e676077ff3a5d23a1168fdd606fdab06c3615e013a566723bb",
+       "bytes": 2311,
+       "sha256": "46a1ab6660b8972d18867922719d75b71e345729d4da4ba4d8ebcbca50474de2",
        "locations": [
         "archive"
        ]
@@ -649,8 +649,8 @@
       },
       {
        "path": "conflicts-meta.ttl.gz",
-       "bytes": 2368,
-       "sha256": "f489d309c4a5fb4826de6d92e7990b067e09e707c027261a635900f1a75211b6",
+       "bytes": 2407,
+       "sha256": "3cf406e19583969447fd38833ae94db730014aab36dd44e50b9d0c6f18dba5ff",
        "locations": [
         "archive"
        ]
@@ -672,8 +672,8 @@
       },
       {
        "path": "conflicts-meta.ttl.gz",
-       "bytes": 2352,
-       "sha256": "7829c43af21984af5c4789a4fe52552d98426cf89021bab4f09c79e144d0fc2a",
+       "bytes": 2387,
+       "sha256": "a2fe66f03ee4fed846cc1c6f71a7a318d7d97e2f354cf3ee53ec70f0828c2b2e",
        "locations": [
         "archive"
        ]
@@ -695,8 +695,8 @@
       },
       {
        "path": "conflicts-meta.ttl.gz",
-       "bytes": 2359,
-       "sha256": "d99b89c595e7d0893b0f041d84bcf0027837f6ef7560bb3f75b254204d2f73cb",
+       "bytes": 2395,
+       "sha256": "30269402c422b583f193f036526abbddfb53bf4cf0e96abc985db98d098866ca",
        "locations": [
         "archive"
        ]
@@ -4103,8 +4103,8 @@
       },
       {
        "path": "quality-annotations-meta.ttl.gz",
-       "bytes": 2538,
-       "sha256": "6c91eb0776ba20cbcf7b5922650eea02e8b2513de5045fb6383cbe61bf6febe3",
+       "bytes": 2577,
+       "sha256": "fa87811795bd0f8753c0268abf8a9c78b753fc125befcf6d5c8fc5c043574cfe",
        "locations": [
         "archive"
        ]
@@ -4126,8 +4126,8 @@
       },
       {
        "path": "quality-annotations-meta.ttl.gz",
-       "bytes": 2523,
-       "sha256": "04355173a07bbea781aeb84b28ee4a0537575126c16a0e622857a42ca45013d1",
+       "bytes": 2563,
+       "sha256": "96539305cd1c6421d0b6a9bf09449dfc87f35474758504db5108fe1090dc38ed",
        "locations": [
         "archive"
        ]
@@ -4149,8 +4149,8 @@
       },
       {
        "path": "quality-annotations-meta.ttl.gz",
-       "bytes": 2622,
-       "sha256": "6ea5b4de21f1ce3a9c51e76fc08c6462af024ccb844371e95151be0800d62604",
+       "bytes": 2735,
+       "sha256": "b98e29ebf5f75471ebcc547993e13b263b847ad28bcc7ece476b718b100d11c6",
        "locations": [
         "archive"
        ]
@@ -4576,7 +4576,9 @@
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
-   "catalogues": [],
+   "catalogues": [
+    "web"
+   ],
    "versions": [
     {
      "version": "2026-11-26",
