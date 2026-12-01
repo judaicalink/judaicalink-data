@@ -28,6 +28,7 @@ def generate(run):
 class FakeEntry:
     data = {"kind": "records"}
     stable = None
+    withdrawn = False
 
     def version(self, vid):
         return None
