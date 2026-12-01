@@ -35,6 +35,10 @@ and journal); the version 2021-01-18 for the existing page IRIs. Writes `compact
 triples, identical to cm-journals) and `compact-memory-pages.ttl.gz` (4,549,427 triples: cm-structure plus 846,499
 image links and the classes). About one minute.
 
+All its data is the state of Compact Memory of 2020-06-15: MODS records, page table and OCR XML files come from one
+delivery of UB Frankfurt. The inputs dated 2026-10-05 (OCR file list, full-text bundle) were made from that delivery;
+their date is the date they were made, not a newer state of Compact Memory.
+
 The corpus as a whole is `data/compact-memory/corpus` (`schema:Collection`, title, description, `foaf:page`), and
 every journal is `dcterms:isPartOf` it (decided 2026-10-12, for `jl:CorpusPresence` in cm-entities): 340 more
 triples in the journals file.
