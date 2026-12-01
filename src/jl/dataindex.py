@@ -115,6 +115,22 @@ UNLISTED = """
 """
 
 
+def _span(state):
+    """An EDTF date or interval as [first day, end of the last day] in decimal years (for the time scale), or None."""
+    from . import datastate
+    import datetime
+    if not state:
+        return None
+    a, b = datastate.parse(state)
+    lo, hi = datastate.bounds(a)[0], datastate.bounds(b)[1]
+
+    def year(iso, end=False):
+        d = datetime.date.fromisoformat(iso) + datetime.timedelta(days=1 if end else 0)
+        y0 = datetime.date(d.year, 1, 1)
+        return round(d.year + (d - y0).days / (datetime.date(d.year + 1, 1, 1) - y0).days, 4)
+    return [year(lo), year(hi, end=True)]
+
+
 def datastates(cat):
     """{slug: {version: {"state", "bases": [{"input", "title", "date"} | {"dataset", "version", "title", "state"}],
     "notes": [{"version", "use"}]}}}: the data state of every version, what it rests on, and the earlier versions of
@@ -128,13 +144,15 @@ def datastates(cat):
             bases = []
             for b in states.bases(slug, vid):
                 if "input" in b:
-                    bases.append({"input": b["input"], "title": b["title"], "date": b["date"]})
+                    bases.append({"input": b["input"], "title": b["title"], "date": b["date"],
+                                  "span": _span(b["date"])})
                 else:
                     s2, v2 = b["version"]
                     other = cat.get(s2)
                     bases.append({"dataset": s2, "version": v2, "title": other.title if other else s2,
-                                  "state": b["state"]})
-            out.setdefault(slug, {})[vid] = {"state": states.state(slug, vid), "bases": bases,
+                                  "state": b["state"], "span": _span(b["state"])})
+            out.setdefault(slug, {})[vid] = {"state": states.state(slug, vid), "span": _span(states.state(slug, vid)),
+                                             "bases": bases,
                                              "notes": states.notes(slug, vid)}
     return out
 
