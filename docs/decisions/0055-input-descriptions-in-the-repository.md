@@ -1,6 +1,6 @@
 # 0055 The descriptions of the inputs are in the repository
 
-Status: proposed (built 2026-12-01) · Date: 2026-12-01 · Amends [0021](0021-store-and-inputs-area.md); basis of [0054](0054-data-state-from-external-inputs.md)
+Status: accepted · Date: 2026-12-01 · Amends [0021](0021-store-and-inputs-area.md); basis of [0054](0054-data-state-from-external-inputs.md)
 
 ## Context
 
