@@ -80,9 +80,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "gnd-persons-meta.ttl.gz"
-  bytes = 3256
-  sha256 = "1caef25bf8bdaa0ad5986a9a9dd53d134becb579457e21de99f4ce1e13478b88"
-  triples = 155
+  bytes = 3500
+  sha256 = "6fd5953284304a18304fbdf8b589976ddb7a221e75aa73066d83d404848d4ce4"
+  triples = 177
 
 [[changelog]]
 date = "2026-12-01"

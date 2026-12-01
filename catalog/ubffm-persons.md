@@ -44,9 +44,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "ubffm-persons-meta.ttl.gz"
-  bytes = 2017
-  sha256 = "38a26d1459bca17fc239636d6995356228a014b24e2478fc0eab64c22ac3a6d6"
-  triples = 77
+  bytes = 2088
+  sha256 = "ae23aa561cf843b9d47dff8d78ed73f7e87c44d429ed99695a505945708b7c42"
+  triples = 82
 +++
 
 This first dataset contains authors names from Judaica collection of University Library of Frankfurt.

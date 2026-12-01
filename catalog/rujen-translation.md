@@ -161,9 +161,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "rujen-translation-meta.ttl.gz"
-  bytes = 2167
-  sha256 = "4c71c6ca32c0ae58e9c2b3807c20cacbd0b60ca0ea0a6a2c8a28ccb4088a7604"
-  triples = 93
+  bytes = 2240
+  sha256 = "81c1ec8e7ea62a7fb2d83a8a53f79efe08b64d8f1c30a337a681f0e9ae6032e1"
+  triples = 100
 
 [[changelog]]
 date = "2026-12-01"

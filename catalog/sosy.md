@@ -51,9 +51,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "sosy-meta.ttl.gz"
-  bytes = 1986
-  sha256 = "478b25c8acf3ce4bb3401893aaed35ad99921cd5051d858a11649836148fdf83"
-  triples = 65
+  bytes = 2037
+  sha256 = "d44420b65505dc6fc38c504c27edbfd6cc831601137073dc365c03818e9b42d3"
+  triples = 71
 
 [[changelog]]
 date = "2026-12-01"

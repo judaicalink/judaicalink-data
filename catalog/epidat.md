@@ -93,9 +93,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "epidat-meta.ttl.gz"
-  bytes = 2300
-  sha256 = "b6395aaa95d455850cd9378b8fe856c6aa83aab6929200059f140ae5400ec03b"
-  triples = 68
+  bytes = 2355
+  sha256 = "7c31d09feac33a85249c3c186efe1be507cebb3a3ba5187cd29a2556bf30c41c"
+  triples = 74
 
 [[changelog]]
 date = "2026-12-01"

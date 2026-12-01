@@ -53,9 +53,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "dbpedia-persons-meta.ttl.gz"
-  bytes = 2295
-  sha256 = "0f2ef198d560c5006a422c3c5661f88631f8184f59881e969fa58b72e4cccb2f"
-  triples = 97
+  bytes = 2482
+  sha256 = "182104d676f2813f3dc4a3f51185ee3f998dfa20cbc8692d16a8a83f363f1d1b"
+  triples = 113
 
 [[changelog]]
 date = "2026-12-01"

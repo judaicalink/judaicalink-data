@@ -56,9 +56,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "gba-meta.ttl.gz"
-  bytes = 2320
-  sha256 = "6f65595dedb862ff7f284ad9243413c6cca197c2ae64618595954e216b5e6e04"
-  triples = 66
+  bytes = 2428
+  sha256 = "c56c9b545f1b11604e3f289bfaabe9d0c05ed2eb9fe15bace10c0ac0066b1015"
+  triples = 72
 
 [[changelog]]
 date = "2026-12-01"

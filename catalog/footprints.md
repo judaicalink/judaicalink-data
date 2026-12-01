@@ -107,9 +107,9 @@ description = "Regenerated with a rewritten generator that keeps only the person
 
   [[versions.files]]
   path = "footprints-meta.ttl.gz"
-  bytes = 2615
-  sha256 = "9309ae9cdf34739c2c5e1bc3db01b43ce39121369fc4b221cfda2077d503fe99"
-  triples = 65
+  bytes = 2669
+  sha256 = "5cb8e6cbfc001cd0080d4b7a301c266685b129d6b23be3ad4b852313db4d0d7a"
+  triples = 71
 
 [[versions]]
 version = "2024-03-18"
@@ -125,9 +125,9 @@ description = "The richer version: books with titles, owners, former owners, pla
 
   [[versions.files]]
   path = "footprints-meta.ttl.gz"
-  bytes = 2629
-  sha256 = "d5407064d63df12439a52e145b3d60d98e60d462c8f7bf8ccf5dadd965c2d208"
-  triples = 72
+  bytes = 2680
+  sha256 = "84507babe8ac857e0a409c05386c3b5055ece3bc10646a1d566ca0862159f479"
+  triples = 78
 
 [[changelog]]
 date = "2026-12-01"

@@ -43,9 +43,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "yivo-meta.ttl.gz"
-  bytes = 2212
-  sha256 = "eca5a14e14530067e1569459de1d2b12f9ebfefbd68982bb8c78b5befd6af1b1"
-  triples = 74
+  bytes = 2264
+  sha256 = "0d245244a9182cdc50fadffb1a9398e1b5bcfcd33d90476f8194833231c8e4d3"
+  triples = 80
 
 [[changelog]]
 date = "2026-12-01"

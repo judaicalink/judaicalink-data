@@ -82,9 +82,9 @@ description = "Regenerated; the persons are split into Haskala.ttl and Haskala_n
 
   [[versions.files]]
   path = "haskala-meta.ttl.gz"
-  bytes = 3612
-  sha256 = "4a4a9da7306b7e366f34aa0906e400b12fa9754fada68924f54df45b95dde68d"
-  triples = 83
+  bytes = 3782
+  sha256 = "4b319e068a9210bd774decd580424efaa68bd242783b5d0c68054f0b78d99b6a"
+  triples = 95
 
 [[versions]]
 version = "2019-07-01"
@@ -100,9 +100,9 @@ description = "The enriched version of 2019, with birth and death dates and plac
 
   [[versions.files]]
   path = "haskala-meta.ttl.gz"
-  bytes = 3450
-  sha256 = "8ae3f272bc44de81b0c95620d38a97b627ca1129b0988b6b4fe3c99f7b1fadeb"
-  triples = 72
+  bytes = 3632
+  sha256 = "0ec0377622bb92aae1b0935f6aba30b0c4e40e6d722d159f170cddf9caf34798"
+  triples = 84
 
 [[changelog]]
 date = "2026-12-01"

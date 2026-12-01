@@ -38,9 +38,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "djh-meta.ttl.gz"
-  bytes = 2345
-  sha256 = "4b1b90d50767119e10a95dd2fcfd36750613b1484c9ccd07a038f5deb526ee72"
-  triples = 71
+  bytes = 2386
+  sha256 = "6d09397045051f5335881e5de58d4d8d0e67571c84ff87b625bdac7c58080eb6"
+  triples = 77
 
 [[changelog]]
 date = "2026-12-01"

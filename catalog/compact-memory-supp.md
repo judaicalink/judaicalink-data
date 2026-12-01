@@ -33,9 +33,9 @@ description = "The original page metadata of the Visual Library (input of cm-str
 
   [[versions.files]]
   path = "compact-memory-supp-meta.ttl.gz"
-  bytes = 1609
-  sha256 = "5e8a6d22c957209eb54cc7dc618d483e93d1e491e6f08ba48e106b9e96c9e521"
-  triples = 52
+  bytes = 1671
+  sha256 = "e156eff1dd2ea7b09301ae44708164371218a89cc7497ba5409df230a12a887d"
+  triples = 57
 
 [[changelog]]
 date = "2026-12-01"

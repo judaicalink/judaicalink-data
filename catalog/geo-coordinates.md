@@ -60,9 +60,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "geo-coordinates-meta.ttl.gz"
-  bytes = 1848
-  sha256 = "2fab599990fbb43b9eaa059123e4adf6e3ced3ba89196caa533c00984fff1385"
-  triples = 68
+  bytes = 1961
+  sha256 = "c23e3fe4daf9e1c71483d3301b3f4c1cd93d3baeb33f69aba87eea38c6b53954"
+  triples = 78
 
 [[changelog]]
 date = "2026-12-01"
