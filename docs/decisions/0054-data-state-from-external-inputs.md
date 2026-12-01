@@ -1,6 +1,6 @@
 # 0054 The data state of a version: the dates of its external inputs
 
-Status: proposed · Date: 2026-12-01 · Amends [0018](0018-generator-framework.md), [0021](0021-store-and-inputs-area.md)
+Status: proposed · Date: 2026-12-01 · Amends [0018](0018-generator-framework.md), [0021](0021-store-and-inputs-area.md) · Needs [0055](0055-input-descriptions-in-the-repository.md)
 
 ## Context
 
