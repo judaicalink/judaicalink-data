@@ -1,0 +1,6 @@
+title = "Das Jüdische Hamburg: the crawl of 2016"
+kind = "external"
+origin = "http://dasjuedischehamburg.de/"
+description = "The crawl of the website by the CoffeeScript crawler, as djh.n3 (changelog 2016-07-12); the crawl JSON is not on file."
+date = "2016"
+note = "Not in the inputs area: djh.n3 is on the labs VM and in the private backup."

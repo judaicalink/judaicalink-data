@@ -1,0 +1,6 @@
+title = "Google Translate, 2020-09-28"
+kind = "external"
+origin = "https://translate.google.com"
+description = "The machine translation of the labels and abstracts of rujen 2020-09-28 into English and German; the translation caches (four CSV files) are on the labs VM and in the private backup."
+date = "2020-09-28"
+note = "Not in the inputs area: on the labs VM and in the private backup."

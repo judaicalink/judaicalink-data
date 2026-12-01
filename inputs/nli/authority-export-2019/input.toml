@@ -2,7 +2,7 @@ title = "Authority export of the National Library of Israel (persons and works),
 kind = "external"
 origin = "https://github.com/judaicalink/judaicalink-generators/blob/0a400686af681c79d712a7fb79bb876201594acc/nli-persons/input/auth.json.gz"
 description = "Gzipped JSON lines, one MARC authority record per line as a JSON object (field tag -> list of subfield objects, e.g. 100 heading with $9 script, 046 dates, 370 places, 374 occupations, 375 gender, 678 notes, 901 VIAF number, 010 Library of Congress number). The input of the legacy generator NLI-persons-03.py (nli-persons, 2019); provided to JudaicaLink in 2019 (according to the README of nli-persons, by Aaron), committed by Maral Dadvar on 2019-08-05."
-date = "2019"
+date = "2019-01"
 note = "Also in judaicalink-generators (legacy/nli-persons/input/)."
 
 [files."auth.json.gz"]

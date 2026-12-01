@@ -1,0 +1,6 @@
+title = "Compact Memory: the page table of UB Frankfurt (xlsx, 2020-06-15)"
+kind = "external"
+origin = "Delivered by UB Frankfurt with the OCR XML and the MODS export (inputs:compact-memory/ocr-xml-2020-06-15)"
+description = "The xlsx export of the pages of Compact Memory, the source of compact-memory-supp (CM_Seiten_Metadaten.csv)."
+date = "2020-06-15"
+note = "Not in the inputs area: in the workflow repository (metadata/, 60 MB) and in the private backup."

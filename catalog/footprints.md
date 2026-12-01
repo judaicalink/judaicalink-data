@@ -95,7 +95,7 @@ description = "Made from 2024-03-18 with its systematic errors fixed: identifier
 
 [[versions]]
 version = "2025-03-21"
-data_state = "2025-03-21"
+rests_on = ["inputs:footprints/api-2025-03-21"]
 issued = "2025-03-21"
 author = "Benjamin Schnabel"
 description = "Regenerated with a rewritten generator that keeps only the person loop (the book and place sections and the GND, VIAF and translation lookups were dropped, apparently because the old generator no longer ran); contains only the types and names of the resources. 2024-03-18 stays the stable version."
@@ -113,7 +113,7 @@ description = "Regenerated with a rewritten generator that keeps only the person
 
 [[versions]]
 version = "2024-03-18"
-data_state = "2024-03-18"
+rests_on = ["inputs:footprints/api-2024-03-18"]
 issued = "2024-03-18"
 author = "Christian Deuschle"
 description = "The richer version: books with titles, owners, former owners, places, dates of publication, authors and languages; from the backup of the dumps of 2025-02-06."
@@ -132,7 +132,7 @@ description = "The richer version: books with titles, owners, former owners, pla
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the versions made before the framework, by hand: 2025-03-21: 2025-03-21, the run of 2025-03-21 against the live API; 2024-03-18: 2024-03-18, the run of 2024-03-18 against the live API, lobid and VIAF."
+text = "What the versions made before the framework rest on (decision 0054, `rests_on`), with the dates of their sources: 2025-03-21: 2025-03-21, the run of 2025-03-21 against the live API; 2024-03-18: 2024-03-18, the run of 2024-03-18 against the live API, lobid and VIAF."
 
 [[changelog]]
 date = "2026-10-26"

@@ -1,0 +1,6 @@
+title = "DBpedia and Wikidata SPARQL, queried 2017-03"
+kind = "external"
+origin = "https://dbpedia.org/sparql, https://query.wikidata.org/"
+description = "The live endpoints queried by the person generator of dbpedia-persons (dbp-person-occupation.py) and for the GND numbers via Wikidata (gndid-generator.py), 2017-03."
+date = "2017-03"
+note = "Not on file."

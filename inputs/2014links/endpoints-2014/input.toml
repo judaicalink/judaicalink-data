@@ -1,0 +1,6 @@
+title = "The SPARQL endpoints linked by Silk in 2014"
+kind = "external"
+origin = "dbpedia.org/sparql, factforge.net (Freebase), linkedgeodata.org/sparql, and endpoints of DM2E, GeoNames and the New York Times (not recorded)"
+description = "The link targets of the Silk runs of 2014links, queried live in 2014; they have changed or are gone since."
+date = "2014"
+note = "Not on file."

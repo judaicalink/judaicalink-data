@@ -97,7 +97,15 @@ description = "Made again (decision 0024): the birth and death places that our r
 
 [[versions]]
 version = "2019-12-18"
-data_state = "2015-04-20/2019-12-18"
+rests_on = [
+  "bhr/2018-10-24",
+  "djh/2018-10-22",
+  "gnd-persons/2018-11-29",
+  "haskala/2019-07-01",
+  "hirsch-family/2018-10-30",
+  "ubffm-persons/2019-01-24",
+  "inputs:geonames/search-api-2019",
+]
 issued = "2019-12-18"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -146,7 +154,7 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2019-12-18: 2015-04-20/2019-12-18, made from bhr, djh, gnd-persons, haskala 2019, hirsch-family and ubffm-persons, with the GeoNames API asked live in 2019."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2019-12-18: 2015-04-20/2019-12-18, made from bhr, djh, gnd-persons, haskala 2019, hirsch-family and ubffm-persons, with the GeoNames API asked live in 2019."
 
 [[changelog]]
 date = "2026-11-26"

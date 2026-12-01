@@ -1,0 +1,6 @@
+title = "Biographisches Handbuch der Rabbiner: the website crawled in 2017/2018"
+kind = "external"
+origin = "http://www.steinheim-institut.de/wiki/index.php/Biographisches_Handbuch_der_Rabbiner_%28BHR%29"
+description = "The crawl of the BHR website by Maral Dadvar (Scrapping_Persons_01.py): first crawl 2017-09/10, a second one before 2018-05-03; the Round 1 sources (CSV) are in judaicalink-loader."
+date = "2017-09/2018-05-03"
+note = "Not in the inputs area: the CSVs of the crawl are in the repositories (judaicalink-loader, judaicalink-generators legacy/bhr/)."

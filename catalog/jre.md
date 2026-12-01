@@ -25,7 +25,7 @@ path = "generators/jre"
 
 [[versions]]
 version = "2019-11-29"
-data_state = "2019-11-29"
+rests_on = ["inputs:jre/export-2019"]
 issued = "2019-11-29"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -44,7 +44,7 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2019-11-29: 2019-11-29, no generator or input on file; the date of the file (upper bound)."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2019-11-29: 2019-11-29, no generator or input on file; the date of the file (upper bound)."
 
 [[changelog]]
 date = "2021-08-25"

@@ -1,0 +1,6 @@
+title = "TagMe annotations of Compact Memory (2020)"
+kind = "external"
+origin = "TagMe of D4Science (https://tagme.d4science.org/tagme/), on the Wikipedia of its time"
+description = "The entity annotation of the OCR texts by the TagMe service, between the delivery of 2020-06-15 and the version of cm-tagme; the raw output (791,306 JSON files) and cm_entities_tagme.pickle are on the labs VM."
+date = "2020-06-15/2021-01-18"
+note = "Not in the inputs area: on the labs VM and in the private backup."

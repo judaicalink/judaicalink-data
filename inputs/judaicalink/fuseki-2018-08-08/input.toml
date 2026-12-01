@@ -1,0 +1,6 @@
+title = "JudaicaLink in a local Fuseki (2018), for geo-coordinates"
+kind = "external"
+origin = "A local Fuseki of Maral Dadvar"
+description = "The birth and death places of the JudaicaLink datasets in a local Fuseki, queried in 2018-07/08 by the geo-coordinates scripts; the loaded versions are not recorded."
+date = "2018-07/2018-08-08"
+note = "Not on file."

@@ -1,0 +1,10 @@
+title = "rujen.ru: the crawl of 2020"
+kind = "external"
+origin = "http://www.rujen.ru"
+description = "The Scrapy crawl of rujen.ru by the judaicalink-labs command generate_rujen.py (1ac14f1), one JSON object per article page (uri, id, title, abstract, ...), 15,751 pages; the HTTP cache was on, so the pages were fetched from 2020-09-27 until the run of 2020-09-28. The input of every version of rujen."
+date = "2020-09-27/2020-09-28"
+note = "Also published as rujen.jsonl.gz in rujen/2020-09-28."
+
+[files."rujen.jsonl.gz"]
+bytes = 7829862
+sha256 = "2ded560739a06d39eee86c0506aa093d961a144491a246efc09755f1d49b3d6e"

@@ -1,0 +1,10 @@
+title = "YIVO Encyclopedia: the crawl of 2020"
+kind = "external"
+origin = "https://yivoencyclopedia.org"
+description = "The Scrapy crawl of the YIVO Encyclopedia of Jews in Eastern Europe by the judaicalink-labs command generate_yivo.py (79440ed), one JSON object per article (1,798); first complete crawl 2020-09-25, final run 2020-09-30."
+date = "2020-09-25/2020-09-30"
+note = "Also published as yivo.jsonl.gz in yivo/2020-09-30."
+
+[files."yivo.jsonl.gz"]
+bytes = 913257
+sha256 = "d86ff6504e24f869ae1e286e533b175c289b033ed735107add218f31269be6c1"

@@ -1,0 +1,6 @@
+title = "GeoNames mirror of lotico, queried 2021-01-13"
+kind = "external"
+origin = "http://www.lotico.com:3030/lotico/sparql"
+description = "The GeoNames mirror queried by dbp-wiki-geo-linking on 2021-01-13; it now answers 401."
+date = "2021-01-13"
+note = "Not on file."

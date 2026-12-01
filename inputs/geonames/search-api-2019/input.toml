@@ -1,0 +1,6 @@
+title = "GeoNames search API, queried 2019"
+kind = "external"
+origin = "http://api.geonames.org/search"
+description = "The live GeoNames search, queried for the places of geo-enriched 2019-07 to 2019-12; the ranking changes."
+date = "2019-07/2019-12-18"
+note = "Not on file."

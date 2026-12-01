@@ -1,0 +1,6 @@
+title = "YIVO Encyclopedia: the crawl of 2014 as RDF"
+kind = "external"
+origin = "labs VM, /data/archive/data-loading/yivo/ (yivo.n3)"
+description = "The 2014 crawl of the YIVO Encyclopedia (CoffeeScript crawler 18bd57a, writer 954ac14), the source graph of the Silk runs of 2014links."
+date = "2014"
+note = "Not in the inputs area: on the labs VM and in the private backup."

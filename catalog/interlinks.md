@@ -25,7 +25,7 @@ path = "generators/interlinks"
 
 [[versions]]
 version = "2018-07-18"
-data_state = "2014/2018-07-18"
+rests_on = ["2014links/2017-02-15", "inputs:judaicalink/fuseki-2018-07-18"]
 issued = "2018-07-18"
 author = ["Kai Eckert", "Maral Dadvar"]
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -49,7 +49,7 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-07-18: 2014/2018-07-18, from 2014links and a local triple store of 2017-10 to 2018-07."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2018-07-18: 2014/2018-07-18, from 2014links and a local triple store of 2017-10 to 2018-07."
 
 [[changelog]]
 date = "2025-06-05"

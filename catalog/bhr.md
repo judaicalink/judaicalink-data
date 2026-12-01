@@ -116,7 +116,7 @@ commit = "95dca09e53d201cb60058b58a4b3a3f65541dec4"
 
 [[versions]]
 version = "2018-10-24"
-data_state = "2017/2018-10-24"
+rests_on = ["inputs:bhr/website-2017", "inputs:gnd/fuseki-2017", "inputs:gnd/entityfacts-2018-10-24"]
 issued = "2018-10-24"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded). The EntityFacts links were on the dumps server but not in the catalogue."
@@ -140,7 +140,7 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-10-24: 2017/2018-10-24, crawl of the portal 2017-09/10, crawled again before 2018-05-03, EntityFacts asked on 2018-10-24."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2018-10-24: 2017/2018-10-24, crawl of the portal 2017-09/10, crawled again before 2018-05-03, EntityFacts asked on 2018-10-24."
 
 [[changelog]]
 date = "2026-10-18"

@@ -65,7 +65,7 @@ description = "Made from the Drupal database of the Library of Haskala (dump of 
 
 [[versions]]
 version = "2025-03-24"
-data_state = "2015-04-20/2025-03-24"
+rests_on = ["inputs:haskala/drupal-2015-04-20", "inputs:haskala/website-2025-03-24"]
 issued = "2025-03-24"
 author = "Benjamin Schnabel"
 description = "Regenerated; the persons are split into Haskala.ttl and Haskala_net.ttl (only the first was in the catalogue before). Most birth and death dates and places of the version of 2019 are missing, so 2019-07-01 stays the stable version."
@@ -88,7 +88,7 @@ description = "Regenerated; the persons are split into Haskala.ttl and Haskala_n
 
 [[versions]]
 version = "2019-07-01"
-data_state = "2015-04-20/2019-07-01"
+rests_on = ["inputs:haskala/drupal-2015-04-20", "inputs:haskala/website-2019"]
 issued = "2019-07-01"
 author = "Maral Dadvar"
 description = "The enriched version of 2019, with birth and death dates and places."
@@ -107,7 +107,7 @@ description = "The enriched version of 2019, with birth and death dates and plac
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the versions made before the framework, by hand: 2025-03-24: 2015-04-20/2025-03-24, the pages of haskala-library.net scraped in 2025, whose content is the database of 2015-04-20; 2019-07-01: 2015-04-20/2019-07-01, the pages of haskala-library.net scraped 2019-04 to 2019-07, whose content is the database of 2015-04-20."
+text = "What the versions made before the framework rest on (decision 0054, `rests_on`), with the dates of their sources: 2025-03-24: 2015-04-20/2025-03-24, the pages of haskala-library.net scraped in 2025, whose content is the database of 2015-04-20; 2019-07-01: 2015-04-20/2019-07-01, the pages of haskala-library.net scraped 2019-04 to 2019-07, whose content is the database of 2015-04-20."
 
 [[changelog]]
 date = "2026-10-13"

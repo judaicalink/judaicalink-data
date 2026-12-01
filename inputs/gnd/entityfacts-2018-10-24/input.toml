@@ -1,0 +1,6 @@
+title = "EntityFacts of the DNB, queried 2018-10-24"
+kind = "external"
+origin = "https://hub.culturegraph.org/entityfacts/"
+description = "The live EntityFacts service, queried by Entityfacts-01.py (abe8e67) for the sameAs links of bhr, dbpedia-persons and gnd-persons."
+date = "2018-10-24"
+note = "Not on file."

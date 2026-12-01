@@ -1,0 +1,6 @@
+title = "The GND in a local Fuseki (2017/2018)"
+kind = "external"
+origin = "A GND dump loaded into a local Fuseki by Maral Dadvar"
+description = "The GND as queried by the generators of 2017 and 2018 (gnd-persons, dbpedia-persons, bhr, geo-coordinates); loaded in 2017, the snapshot is not recorded. The labs VM has a GND of 2021-03-02, a later state."
+date = "2017"
+note = "Not on file."

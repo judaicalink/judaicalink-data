@@ -1,0 +1,6 @@
+title = "JudaicaLink in a local Fuseki (2017/2018), for interlinks"
+kind = "external"
+origin = "A local Fuseki of Maral Dadvar"
+description = "The JudaicaLink datasets of 2017-10 to 2018-07 in a local Fuseki, queried for the links of interlinks (-09); the loaded versions are not recorded."
+date = "2017-10/2018-07-18"
+note = "Not on file."

@@ -1,0 +1,10 @@
+title = "Stolpersteine in Mainz: the crawl of the Wikipedia lists (2020)"
+kind = "external"
+origin = "https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Mainz"
+description = "The Scrapy crawl of the German Wikipedia lists of the Stolpersteine in Mainz (the list and its parts per district) by the judaicalink-labs command generate_stolpersteine.py (4a9e253), one JSON object per list page (9) with the texts of its stones; the HTTP cache was on from 2020-09-26 until the run of 2020-10-06."
+date = "2020-09-26/2020-10-06"
+note = "Also published as stolpersteine.jsonl.gz in stolpersteine/2020-10-06."
+
+[files."stolpersteine.jsonl.gz"]
+bytes = 13665
+sha256 = "40add27011df4c3ae69f71a0d538e560dacb1cf2ac3613a5fcef8510f4e59a26"

@@ -28,7 +28,12 @@ path = "generators/gnd-persons"
 
 [[versions]]
 version = "2018-11-29"
-data_state = "2017-04/2018-11-29"
+rests_on = [
+  "inputs:gnd/fuseki-2017",
+  "inputs:gnd/ubffm-lists-2018",
+  "inputs:gnd/entityfacts-2018-10-24",
+  "inputs:zbw/pressemappe-2018-11-29",
+]
 issued = "2018-11-29"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -82,7 +87,7 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-11-29: 2017-04/2018-11-29, GND in a local triple store of 2017-04, Freimann lists 2018-01, UB Frankfurt list 2018-07, EntityFacts 2018-10-24, ZBW links 2018-11-29."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2018-11-29: 2017-04/2018-11-29, GND in a local triple store of 2017-04, Freimann lists 2018-01, UB Frankfurt list 2018-07, EntityFacts 2018-10-24, ZBW links 2018-11-29."
 
 [[changelog]]
 date = "2026-10-16"

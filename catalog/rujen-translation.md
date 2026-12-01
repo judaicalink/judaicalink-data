@@ -134,7 +134,7 @@ commit = "2a08eec30199d8d95bdd2593e69e760c33a8d0dd"
 
 [[versions]]
 version = "2020-09-28"
-data_state = "2020-09-27/2020-09-28"
+rests_on = ["rujen/2020-09-28", "inputs:rujen-translation/google-2020-09-28"]
 issued = "2020-09-28"
 author = "Kai Eckert"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -168,7 +168,7 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 [[changelog]]
 date = "2026-12-01"
 author = "Kai Eckert"
-text = "Data state (decision 0054) of the version made before the framework, by hand: 2020-09-28: 2020-09-27/2020-09-28, Google Translate asked on 2020-09-28 for the crawl of 2020-09-28."
+text = "What the version made before the framework rests on (decision 0054, `rests_on`), with the dates of its sources: 2020-09-28: 2020-09-27/2020-09-28, Google Translate asked on 2020-09-28 for the crawl of 2020-09-28."
 
 [[changelog]]
 date = "2026-11-28"
