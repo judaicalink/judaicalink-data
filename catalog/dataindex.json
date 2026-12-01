@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T09:35:59Z",
+ "checked": "2026-12-01T10:01:24Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -3845,8 +3845,8 @@
       },
       {
        "path": "nli-records-meta.ttl.gz",
-       "bytes": 2392,
-       "sha256": "6d2c962c8f781527e92d8a846c5ef04c0a7b5a6bbb9059a4a5d5cb1f6e02ae16",
+       "bytes": 2551,
+       "sha256": "bbefc2bc8fab251fba0e73c7fa25c866c61b9fcf48c4dd714ee4fc01dded4045",
        "locations": [
         "archive"
        ]
