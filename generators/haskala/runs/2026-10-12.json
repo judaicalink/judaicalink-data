@@ -7,6 +7,9 @@
  "python": "3.14.8",
  "params": {},
  "input_overrides": [],
+ "selection": [
+  "previous"
+ ],
  "started": "2026-10-12T23:19:07Z",
  "shared_code": [
   "generators/haskala/drupal_sql.py"

@@ -10,6 +10,13 @@
   "drop_placeholders": true
  },
  "input_overrides": [],
+ "selection": [
+  "freimann",
+  "linked_*",
+  "previous",
+  "selection",
+  "ubffm_authors"
+ ],
  "started": "2026-10-31T11:21:40Z",
  "inputs": [
   {

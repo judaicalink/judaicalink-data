@@ -26,6 +26,7 @@ path = "generators/yivo"
 
 [[versions]]
 version = "2020-09-30"
+data_state = "2020-09-25/2020-09-30"
 issued = "2020-09-30"
 author = "Kai Eckert"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -45,6 +46,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 2024
   sha256 = "80a557f5386a401a510fb3b93e2053679a5913fd52866e5186f2867a3e7082da"
   triples = 68
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2020-09-30: 2020-09-25/2020-09-30, the crawl of 2020-09-30 (first complete crawl 2020-09-25, HTTP cache on)."
 
 [[changelog]]
 date = "2026-10-11"

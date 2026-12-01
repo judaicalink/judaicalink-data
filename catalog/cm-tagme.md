@@ -25,6 +25,7 @@ path = "generators/cm-tagme"
 
 [[versions]]
 version = "2021-01-18"
+data_state = "2020-06-15/2021-01-18"
 issued = "2021-01-18"
 author = "Marco Rovera"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -44,6 +45,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 1881
   sha256 = "abfdb2d893565bcc748b22acf9f2148ad45bb9a00e938e89d11b4ffaa1602a1c"
   triples = 73
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2021-01-18: 2020-06-15/2021-01-18, the OCR of the UB Frankfurt delivery of 2020-06-15, annotated by TagMe in 2020 (date not on file)."
 
 [[changelog]]
 date = "2025-06-05"

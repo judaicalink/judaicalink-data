@@ -7,6 +7,9 @@
  "python": "3.14.8",
  "params": {},
  "input_overrides": [],
+ "selection": [
+  "linked_*"
+ ],
  "started": "2026-10-16T16:26:29Z",
  "inputs": [
   {

@@ -39,6 +39,7 @@ commit = "0e9e6a8837f89b2042d674113dd4cfcb08640034"
 
 [[versions]]
 version = "2022-07-07"
+data_state = "2022-07-07"
 issued = "2022-07-07"
 author = "Benjamin Schnabel"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -53,6 +54,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 1870
   sha256 = "9083e2d4d96b96244d3160543c984517e924a1c4f34b25846a1e6944e89322be"
   triples = 57
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2022-07-07: 2022-07-07, the run of 2022-07-07 against the Soundscape Synagoge API."
 
 [[changelog]]
 date = "2026-10-12"

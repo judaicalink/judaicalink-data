@@ -9,6 +9,13 @@
   "area_rule": "off"
  },
  "input_overrides": [],
+ "selection": [
+  "freimann",
+  "linked_*",
+  "previous",
+  "selection",
+  "ubffm_authors"
+ ],
  "started": "2026-10-16T15:00:54Z",
  "inputs": [
   {

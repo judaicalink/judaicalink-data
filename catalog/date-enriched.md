@@ -23,6 +23,7 @@ path = "generators/date-enriched"
 
 [[versions]]
 version = "2020-07-31"
+data_state = "2015-04-20/2019-11-29"
 issued = "2020-07-31"
 author = "Kai Eckert"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -37,6 +38,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 1775
   sha256 = "831c47848d2c4b84c6ebef1fe9fd8151e63f1f3fd39a0945d6e0e07a3c90bd05"
   triples = 56
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2020-07-31: 2015-04-20/2019-11-29, made from bhr, dbpedia-persons, djh and gnd-persons 2018, jre 2019-11-29, ubffm-persons 2019-01-24, nli-persons 2019-01-25 and haskala 2019-07-01: the interval of their data states."
 
 [[changelog]]
 date = "2026-10-17"

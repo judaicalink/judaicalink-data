@@ -43,6 +43,7 @@ description = "Made from a new harvest of the bibliography (BEACON and the list 
 
 [[versions]]
 version = "2024-05-24"
+data_state = "2024-05-24"
 issued = "2024-05-24"
 author = "Christian Deuschle"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -57,6 +58,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 1960
   sha256 = "ba6dd259c1c7eac0f847faf33dc03703f71fe2b3228687c06476d2df7bfea0ec"
   triples = 58
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2024-05-24: 2024-05-24, the run of 2024-05-24 against the BEACON, the OPAC and the DNB."
 
 [[changelog]]
 date = "2026-10-18"

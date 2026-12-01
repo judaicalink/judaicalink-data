@@ -21,6 +21,7 @@ path = "generators/compact-memory-supp"
 
 [[versions]]
 version = "2021-01-19"
+data_state = "2020-06-15"
 issued = "2021-01-19"
 author = "Marco Rovera"
 description = "The original page metadata of the Visual Library (input of cm-structure and cm-journals); the pickle file of that catalogue state duplicated compact-memory and is not kept."
@@ -35,6 +36,11 @@ description = "The original page metadata of the Visual Library (input of cm-str
   bytes = 1570
   sha256 = "ac88a0648638567390b4ccb07db153d05f6e90ae80216e2cab3792fd66d5138f"
   triples = 50
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2021-01-19: 2020-06-15, the export of UB Frankfurt of 2020-06-15."
 
 [[changelog]]
 date = "2025-12-31"

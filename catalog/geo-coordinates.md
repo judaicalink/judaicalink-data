@@ -48,6 +48,7 @@ description = "Made from 2018-08-08 with its places in the namespace geo-coordin
 
 [[versions]]
 version = "2018-08-08"
+data_state = "2017/2018-08-08"
 issued = "2018-08-08"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -62,6 +63,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 1685
   sha256 = "efc82260bfc9a0db00ee1e137e50d3c16fd359b256904dfd4c7b237ec982a4d4"
   triples = 59
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-08-08: 2017/2018-08-08, GND and places in a local triple store of 2018 (GND snapshot of 2017 or later)."
 
 [[changelog]]
 date = "2026-10-12"

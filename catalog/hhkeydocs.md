@@ -44,6 +44,7 @@ description = "Made again from the source (JSON-LD of schluesseldokumente.net, h
 
 [[versions]]
 version = "2025-03-21"
+data_state = "2025-03-21"
 issued = "2025-03-21"
 author = "Benjamin Schnabel"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -58,6 +59,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 1780
   sha256 = "618f2e6321ed3d328d274172d3e05854a564594cda6291ca932e126c753bc3c9"
   triples = 58
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2025-03-21: 2025-03-21, the run of 2025-03-21 against schluesseldokumente.net, lobid and Wikidata."
 
 [[changelog]]
 date = "2026-10-16"

@@ -23,6 +23,7 @@ path = "generators/nli-persons"
 
 [[versions]]
 version = "2019-01-25"
+data_state = "2019-01"
 issued = "2019-01-25"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -37,6 +38,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 1630
   sha256 = "6c1f747ba9e04cff971aaab3e2eb7819710343b247efe5310a262fb9f9628029"
   triples = 57
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2019-01-25: 2019-01, the authority export of the NLI, at hand by 2019-01-04."
 
 [[changelog]]
 date = "2026-10-12"

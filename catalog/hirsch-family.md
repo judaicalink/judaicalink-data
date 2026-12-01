@@ -23,6 +23,7 @@ path = "generators/hirsch-family"
 
 [[versions]]
 version = "2018-10-30"
+data_state = "2018-10-30"
 issued = "2018-10-30"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded)."
@@ -48,4 +49,9 @@ Approximately 35 volunteers throughout Lower Franconia support this work. The so
 
 Origin: Biographical database - Jewish Lower Franconia
 
-http://www.historisches-unterfranken.uni-wuerzburg.de/juf/Datenbank/
+http://www.historisches-unterfranken.uni-wuerzburg.de/juf/Datenbank/[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-10-30: 2018-10-30, the CSV export of 2018-10-30 (or earlier)."
+
+

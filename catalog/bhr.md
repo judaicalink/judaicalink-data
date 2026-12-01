@@ -116,6 +116,7 @@ commit = "95dca09e53d201cb60058b58a4b3a3f65541dec4"
 
 [[versions]]
 version = "2018-10-24"
+data_state = "2017/2018-10-24"
 issued = "2018-10-24"
 author = "Maral Dadvar"
 description = "Data files of the catalogue state judaicalink-site 81b42a5 (the state Frankfurt loaded). The EntityFacts links were on the dumps server but not in the catalogue."
@@ -135,6 +136,11 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
   bytes = 2646
   sha256 = "38843d50dc0f7f3e2281f466b21643d4990121fa64e9f9699fb042086e413090"
   triples = 83
+
+[[changelog]]
+date = "2026-12-01"
+author = "Kai Eckert"
+text = "Data state (decision 0054) of the version made before the framework, by hand: 2018-10-24: 2017/2018-10-24, crawl of the portal 2017-09/10, crawled again before 2018-05-03, EntityFacts asked on 2018-10-24."
 
 [[changelog]]
 date = "2026-10-18"

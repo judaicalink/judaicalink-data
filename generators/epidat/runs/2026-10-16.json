@@ -12,6 +12,9 @@
   "canonical_forms": true
  },
  "input_overrides": [],
+ "selection": [
+  "previous"
+ ],
  "started": "2026-10-16T14:26:58Z",
  "inputs": [
   {
