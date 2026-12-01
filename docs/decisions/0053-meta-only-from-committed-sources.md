@@ -1,4 +1,4 @@
-# 0052 A -meta is rendered only from committed sources
+# 0053 A -meta is rendered only from committed sources
 
 Status: accepted · Date: 2026-12-01 · Amends [0018](0018-generator-framework.md)
 

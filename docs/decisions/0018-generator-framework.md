@@ -1,6 +1,6 @@
 # 0018 Generator framework
 
-Status: accepted 2026-10-12 (drafted from 2026-10-10, points added as they were agreed and built; later changes get decisions of their own) · Date: 2026-10-10 · Amended by [0021](0021-store-and-inputs-area.md) (no files kept only in the store; inputs made outside are in the inputs area); [0052](0052-meta-only-from-committed-sources.md) (a `-meta` only from committed sources, `render-meta --force`)
+Status: accepted 2026-10-12 (drafted from 2026-10-10, points added as they were agreed and built; later changes get decisions of their own) · Date: 2026-10-10 · Amended by [0021](0021-store-and-inputs-area.md) (no files kept only in the store; inputs made outside are in the inputs area); [0053](0053-meta-only-from-committed-sources.md) (a `-meta` only from committed sources, `render-meta --force`)
 
 ## Context
 
@@ -348,7 +348,7 @@ the version's `dcterms:issued` (fixed) and the end of the metadata rendering (ch
   agent, `prov:used` the framework at its commit; the `-meta` file `prov:wasGeneratedBy` it. `render-meta`
   compares the content without these triples (about or linking to this activity) and rewrites the file, and its
   size and checksum in the entry, only when the content changed. Both commands refuse uncommitted framework
-  code (except `--dry-run`, `render-meta --out`); since [0052](0052-meta-only-from-committed-sources.md) also
+  code (except `--dry-run`, `render-meta --out`); since [0053](0053-meta-only-from-committed-sources.md) also
   uncommitted changes to the entry and the other files the `-meta` is rendered from, and `render-meta --force`
   rewrites it when only the provenance would change.
 
