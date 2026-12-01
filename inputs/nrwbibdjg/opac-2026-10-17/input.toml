@@ -1,4 +1,5 @@
 title = "Bibliografie deutsch-jüdische Geschichte Nordrhein-Westfalen: BEACON and the titles of each GND number (2026-10-17)"
+kind = "external"
 origin = "https://www.steinheim-institut.de/ebib-djg-nrw/ebib-djg-nrw-beacon.txt and https://www.steinheim-institut.de/ebib-djg-nrw/query.html?database=NRW-Bibliografie&text1=<GND>&kategorie1=gnd"
 description = "The BEACON of the Bibliografie deutsch-jüdische Geschichte Nordrhein-Westfalen (Steinheim-Institut; timestamp 2026-10-13, 806 GND numbers) and, for each number, the OPAC's list of its titles, fetched 2026-10-17 by generators/nrwbibdjg/harvest.py, unchanged, as nrwbibdjg-pages-2026-10-17.tar.gz (gnd/<number>.html)."
 date = "2026-10-17"

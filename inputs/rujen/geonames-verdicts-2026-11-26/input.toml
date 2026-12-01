@@ -1,8 +1,10 @@
 title = "rujen: the GeoNames places of the articles the rules leave, judged by an LLM (2026-11-26)"
+kind = "made"
 origin = "LLM judging (Claude Opus 5.5, Claude Code agents) of the evidence made by generators/rujen-geonames/evidence.py"
 description = "The judgements behind rujen-geonames (decision 0051). First pass: four agents judged 676 articles (evidence-pass1.jsonl, made by the prototype of evidence.py: same rules, but region and district compared by the Russian names only, and the seat of a district sometimes another place of its name) by instruction.md (verdicts-pass1.jsonl, by i: 575 ids, 57 none, 44 undecidable). evidence.jsonl: the cases of evidence.py as committed (679; seat lookup fixed, region and district by all Cyrillic names). Second pass: two agents judged again 247 articles (review.jsonl: the evidence of evidence.jsonl with the first verdict) by instruction-review.md, with the rules the first judges had applied differently (only the evidence of the line, entries less than 2 km apart one place, populated before abandoned or historical, 30 km from the district seat, regions of the past): verdicts-pass2.jsonl. verdicts.jsonl: the final verdict per record (second pass where it judged, else the first; the cases of evidence.jsonl only): 560 ids, 71 none, 48 undecidable."
 date = "2026-11-26"
 note = "Not published as such: the decisions file of the dataset gives the outcome and reason for every place."
+from = ["rujen/2026-11-26", "inputs:geonames/dump-2026-10-15"]
 
 [files."evidence-pass1.jsonl"]
 bytes = 798518

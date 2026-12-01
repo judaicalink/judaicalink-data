@@ -1,4 +1,5 @@
 title = "RDF vocabulary (Turtle)"
+kind = "external"
 origin = "https://www.w3.org/1999/02/22-rdf-syntax-ns.ttl"
 description = "The vocabulary as its publisher offers it at https://www.w3.org/1999/02/22-rdf-syntax-ns.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

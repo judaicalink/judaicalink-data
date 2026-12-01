@@ -1,4 +1,5 @@
 title = "Answers of the Wikipedia, Wikidata and DNB EntityFacts APIs (kg-complements, 2026-10-06)"
+kind = "external"
 origin = "Queried by the kg-complements builders on 2026-10-06 (cm-entities-wikidata: https://de.wikipedia.org/w/api.php and https://www.wikidata.org/w/api.php; gnd-persons-entityfacts: https://hub.culturegraph.org/entityfacts/)."
 description = "1,464 JSON answers, one file per request, named by the sha1 of the request (URL + '?' + its parameters as JSON with sorted keys) under a folder of the first two hex digits: <xx>/<sha1>.json. A file holds the answer as returned (null for no record); it does not repeat the request. 97 Wikidata answers with complete entities make 365 of the 372 MB."
 date = "2026-10-06"

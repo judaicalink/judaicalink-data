@@ -1,8 +1,10 @@
 title = "List of the Compact Memory OCR files"
+kind = "made"
 origin = "Listing of the OCR XML files of Compact Memory on the JudaicaLink labs server in Mannheim (find -name '*.xml' in the XML folder), 2026-10-05. The OCR files come from the same delivery of UB Frankfurt as the MODS export (inputs:compact-memory/mods-2020-06-15): the state of Compact Memory of 2020-06-15."
 description = "Gzipped text, one path per line (856,043 lines), relative to the XML folder: <journal>/<volume>/<issue>/<file prefix>_<page VLID>.xml. The page IRIs of compact-memory are built from these paths: <journal>-<volume>-<issue>--<file prefix>-<page VLID>."
 date = "2026-10-05"
 note = "The OCR files themselves (about 1 TB) are not kept here."
+from = ["inputs:compact-memory/ocr-xml-2020-06-15"]
 
 [files."cm_xml_paths.txt.gz"]
 bytes = 5322820

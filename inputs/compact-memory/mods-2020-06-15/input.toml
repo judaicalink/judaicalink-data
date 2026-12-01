@@ -1,4 +1,5 @@
 title = "Compact Memory metadata export of UB Frankfurt (MODS records and page table)"
+kind = "external"
 origin = "Export of the Visual Library of UB Frankfurt of 2020-06-15, received from UB Frankfurt; kept in the repository of the FID portal (wagtail-common-base, site/portal/judaicalink/sources/, commit ea89ebf3)."
 description = "Zip with two files: CM_Knoten_MODS_XML_15.06.2020, the MODS records of all nodes of Compact Memory (journals, volumes, issues, articles; 64 MB of XML), and CM_Seiten_Metadaten_15.06.2020.xlsx, the page table (its CSV conversion is the file of compact-memory-supp)."
 date = "2020-06-15"

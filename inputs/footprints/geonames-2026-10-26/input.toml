@@ -1,7 +1,8 @@
 title = "Footprints: GeoNames ids of the places, confirmed by the API (2026-10-25/26)"
+kind = "external"
 origin = "https://footprints.ctl.columbia.edu/api/altname/"
 description = "The GeoNames ids of the 1,027 places of inputs:footprints/api-2026-10-20, made by generators/footprints/geonames.py: candidates from inputs:geonames/dump-2026-10-15 (allCountries.zip) within 30 km of the place's coordinates, each asked at the API's altname endpoint (geonameId=<id>); a candidate whose answer names the place is confirmed. places.tsv: place id, canonical name, GeoNames id or empty, how (confirmed 983, not confirmed 16, no candidate 28), the candidates tried with their distances. altname.tar.gz: the answers as the API sent them (altname/<geonames id>.json, 1,003)."
-date = "2026-10-26"
+date = "2026-10-25/2026-10-26"
 note = "Not published: the raw answers of the API."
 
 [files."altname.tar.gz"]

@@ -1,4 +1,5 @@
 title = "GND EntityFacts, complete (NDJSON), 2026-10-13"
+kind = "external"
 origin = "https://data.dnb.de/opendata/authorities-gnd_entityfacts_20261013.ndjson.gz"
 description = "DNB EntityFacts for all GND entities, one JSON-LD object per line, state 2026-10-13, downloaded 2026-10-16: among others the links of each GND entity to other authority files and knowledge bases (sameAs). Licence CC0 1.0 (data.dnb.de/opendata)."
 date = "2026-10-13"

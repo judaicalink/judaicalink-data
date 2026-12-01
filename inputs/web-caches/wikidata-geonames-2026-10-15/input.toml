@@ -1,4 +1,5 @@
 title = "Wikidata: items of the geo-coordinates places by GeoNames ID and GND ID, with their Wikipedia articles (2026-10-15)"
+kind = "external"
 origin = "Queries to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answers as tab-separated values), made by generators/dbp-wiki-geo-linking/fetch_wikidata.py"
 description = "For the places of geo-coordinates 2026-10-12: p1566.tsv, every Wikidata item with one of their GeoNames ids as GeoNames ID (P1566), one row per id and item (2,168 rows); p227.tsv, every item with one of their GND numbers as GND ID (P227) (2,485 rows); sitelinks.tsv, the English, German and Russian Wikipedia articles of all items found (7,457 rows). The .rq files are the query templates; the VALUES were filled in batches of 300 and the rows of all batches sorted."
 date = "2026-10-15"

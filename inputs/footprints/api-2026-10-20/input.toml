@@ -1,7 +1,8 @@
 title = "Footprints: complete harvest of the API (2026-10-19/20)"
+kind = "external"
 origin = "https://footprints.ctl.columbia.edu/api/"
 description = "Every list endpoint of the Footprints API (writtenwork, imprint, book = copy, footprint, person, place, actor, role, language, identifiertype, digitalformat), harvested 2026-10-19 by generators/footprints/harvest.py (one request per second, the framework's User-Agent), and the records that other records refer to but the paging missed, fetched one by one until 2026-10-20 (--fill; the API throttled, harvest_driver.py restarted it). pages.tar.gz: the pages (pages/<endpoint>/<page>.json) and the single records (fill/<endpoint>/<id>.json) as the API sent them; <endpoint>.jsonl.gz: the records by id, each once (assembled from both); harvest.json: per endpoint the count the API reported, the distinct ids, the pages and the records filled."
-date = "2026-10-20"
+date = "2026-10-19/2026-10-20"
 note = "Not published: the raw answers of the API, with the names of Footprints' editors (created_by, last_modified_by), which the dataset leaves out."
 
 [files."actor.jsonl.gz"]

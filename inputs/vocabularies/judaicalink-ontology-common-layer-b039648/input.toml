@@ -1,4 +1,5 @@
 title = "JudaicaLink ontology, branch common-layer (b039648), generated Turtle"
+kind = "external"
 origin = "https://github.com/judaicalink/judaicalink-ontology, branch common-layer, commit b039648b12ee9b784fa0dbefde6de9c6cc881ce2"
 description = "judaicalink-ontology.ttl generated with the repository's generate.py from judaicalink-ontology.md at commit b039648 (branch common-layer, not merged yet): the common layer with jl:label for foreign terms."
 date = "2026-10-17"

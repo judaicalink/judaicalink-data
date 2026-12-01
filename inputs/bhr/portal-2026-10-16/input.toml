@@ -1,4 +1,5 @@
 title = "Biographisches Portal der Rabbiner: all entries and the BEACON (2026-10-16)"
+kind = "external"
 origin = "https://www.steinheim-institut.de/cgi-bin/bhr?id=<n> and https://www.steinheim-institut.de/daten/projekte/work3/beacon.txt"
 description = "The pages of all entries of the Biographisches Portal der Rabbiner (Steinheim-Institut), fetched 2026-10-16 by generators/bhr/harvest_portal.py for n = 1 … 2753 (2703 entries; the numbers above answer 'Eintrag nicht vorhanden'), unchanged, as bhr-pages-2026-10-16.tar.gz (id/<n>.html); harvest.tsv: number, entry yes/no, heading; beacon.txt: the BEACON of the portal (GND numbers with an entry), unchanged."
 date = "2026-10-16"

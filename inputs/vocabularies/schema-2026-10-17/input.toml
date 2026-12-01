@@ -1,4 +1,5 @@
 title = "schema.org, current version, http namespace (Turtle)"
+kind = "external"
 origin = "https://schema.org/version/latest/schemaorg-current-http.ttl"
 description = "The vocabulary as its publisher offers it at https://schema.org/version/latest/schemaorg-current-http.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

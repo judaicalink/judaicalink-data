@@ -1,4 +1,5 @@
 title = "Dublin Core Elements 1.1 (Turtle)"
+kind = "external"
 origin = "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.ttl"
 description = "The vocabulary as its publisher offers it at https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

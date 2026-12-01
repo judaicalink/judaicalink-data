@@ -1,4 +1,5 @@
 title = "Wikidata: items with a Biographisches Portal der Rabbiner ID (P10405) and their GND numbers (2026-10-15)"
+kind = "external"
 origin = "A query to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answer as tab-separated values)."
 description = "p10405.tsv: the answer to p10405.rq, every Wikidata item with a Biographisches Portal der Rabbiner ID (P10405, the BHR id of https://www.steinheim-institut.de/cgi-bin/bhr?id=$1, without leading zeros) and its GND numbers (P227), one row per item, id and GND number (1,050 rows, 1,049 items, 1,045 ids)."
 date = "2026-10-15"

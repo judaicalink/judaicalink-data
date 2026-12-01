@@ -1,4 +1,5 @@
 title = "Gidal-Bildarchiv: the hand-made table of persons (gidal.csv)"
+kind = "external"
 origin = "https://github.com/judaicalink/judaicalink-generators/blob/dd0d4aaec987daabca2565e37b1668f58e90b205/gba/source/gidal.csv"
 description = "The hand-made input of the gba generator: 24 persons and one organisation of the Gidal-Bildarchiv of the Steinheim-Institut (from its BEACON), with GND number, type, name, birth and death year, occupation, publications, relation, alternative name and abstract; unchanged since 2022-07-08 (judaicalink-generators gidal/ until 2025, gba/source/ since 2025-11)."
 date = "2022-07-08"

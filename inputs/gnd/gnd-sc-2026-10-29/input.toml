@@ -1,4 +1,5 @@
 title = "GND subject categories (GND-Systematik), SKOS"
+kind = "external"
 origin = "https://d-nb.info/standards/vocab/gnd/gnd-sc.ttl"
 description = "The GND subject categories (gnd-sc) as published by the Deutsche Nationalbibliothek, downloaded 2026-10-29. Hierarchy only through the notations (hardly any skos:narrower)."
 date = "2026-10-29"

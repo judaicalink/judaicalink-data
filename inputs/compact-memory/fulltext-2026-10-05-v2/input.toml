@@ -1,8 +1,10 @@
 title = "Compact Memory full text for the Solr core cm_meta (bundle v2)"
+kind = "made"
 origin = "Made on 2026-10-05 by extract_cm_fulltext.py (cm_indexer in the repository of the FID portal, handed over to Frankfurt) from the OCR XML files of Compact Memory on the JudaicaLink labs server in Mannheim, the page table (compact-memory-supp) and the MODS records (inputs:compact-memory/mods-2020-06-15); a copy is on that server. OCR files, page table and MODS records come from one delivery of UB Frankfurt: the state of Compact Memory of 2020-06-15."
 description = "846,500 pages of Compact Memory as documents for the Solr core cm_meta, one JSON object per line in 35 gzipped parts (docs-NNNN.jsonl.gz): page VLID, journal, date of issue, page label, volume, OCR text. manifest.json lists the parts with their checksums, the pages left out (no OCR file, no metadata, no text) and the corrections (Hebrew calendar years converted to Gregorian, which can be one year off; '(null)' removed; volumes rebuilt from the MODS records). date_review.tsv lists 513 pages whose year is isolated from the rest of their journal (not changed). The bundle also holds its README.md, the scripts that made and corrected it (extract_cm_fulltext.py, fix_bundle.py with fix_bundle.log), the loader for Solr (load_cm_fulltext.py) and dropped.tsv.gz (the pages left out, with the reason)."
 date = "2026-10-05"
 note = "Not published: 2 GB of OCR full text, needed only to make datasets; the full-text search of the FID portal is built from it."
+from = ["inputs:compact-memory/ocr-xml-2020-06-15", "inputs:compact-memory/mods-2020-06-15", "compact-memory-supp/2021-01-19"]
 
 [files."README.md"]
 bytes = 4807

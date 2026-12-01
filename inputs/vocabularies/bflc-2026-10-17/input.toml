@@ -1,4 +1,5 @@
 title = "BIBFRAME LC extensions (RDF/XML)"
+kind = "external"
 origin = "https://id.loc.gov/ontologies/bflc.rdf"
 description = "The vocabulary as its publisher offers it at https://id.loc.gov/ontologies/bflc.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

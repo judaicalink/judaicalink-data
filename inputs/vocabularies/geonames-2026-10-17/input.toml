@@ -1,4 +1,5 @@
 title = "GeoNames ontology 3.3 (RDF/XML)"
+kind = "external"
 origin = "https://www.geonames.org/ontology/ontology_v3.3.rdf"
 description = "The vocabulary as its publisher offers it at https://www.geonames.org/ontology/ontology_v3.3.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

@@ -1,0 +1,6 @@
+title = "Wikidata and Wikipedia: the answers of the cascade of 2026-10-19"
+kind = "external"
+origin = "The Wikidata API (https://www.wikidata.org/w/api.php, wbgetentities), the Wikidata Query Service (https://query.wikidata.org/sparql) and the Wikipedia API (https://en.wikipedia.org/w/api.php, https://de.wikipedia.org/w/api.php), asked by the lookups of the dataset wikidata and dbpedia in jl cascade; each answer is asked once and kept in the cache of the lookups, which was begun on 2026-10-16."
+description = "The answers the cascade of 2026-10-19 used: the content of the Wikidata items and the items that state an identifier, the current Wikipedia articles of titles. The answers for the selected items are files of inputs:cascade/2026-10-19 (entities.jsonl.gz, find-<P>.tsv, titles-<lang>.jsonl); the date is the interval in which they were asked."
+date = "2026-10-16/2026-10-19"
+note = "Files in inputs:cascade/2026-10-19, not here."

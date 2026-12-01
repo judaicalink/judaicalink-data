@@ -1,4 +1,5 @@
 title = "GND redirects and deletions (JSON-LD), 2026-10-13"
+kind = "external"
 origin = "https://data.dnb.de/opendata/authorities-gnd_umlenk_loesch_20261013.jsonld.gz"
 description = "The GND numbers that the DNB has redirected to another record (owl:sameAs, dnb:canonicalUri) or deleted, state 2026-10-13, downloaded 2026-10-16. Licence CC0 1.0 (data.dnb.de/opendata)."
 date = "2026-10-13"

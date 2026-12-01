@@ -1,0 +1,6 @@
+title = "Compact Memory OCR XML of UB Frankfurt (2020-06-15)"
+kind = "external"
+origin = "Delivered by UB Frankfurt together with the MODS export (inputs:compact-memory/mods-2020-06-15) and the page table (compact-memory-supp): one delivery, the state of Compact Memory of 2020-06-15."
+description = "The OCR of the pages of Compact Memory, one XML file per page, about 1 TB. Not read by a generator: the inputs made from it are (the full-text bundle, inputs:compact-memory/fulltext-2026-10-05-v2, and the list of the OCR files, inputs:compact-memory/ocr-paths-2026-10-05)."
+date = "2020-06-15"
+note = "Files not kept in the inputs area (about 1 TB); on 2026-10-05 they were on the JudaicaLink labs server in Mannheim."

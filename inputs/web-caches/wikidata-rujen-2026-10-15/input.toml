@@ -1,4 +1,5 @@
 title = "Wikidata: items with an Encyclopedia of Russian Jewry ID (P10278) (2026-10-15)"
+kind = "external"
 origin = "A query to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answer as tab-separated values)."
 description = "p10278.tsv: the answer to p10278.rq, every Wikidata item with an Encyclopedia of Russian Jewry ID (P10278; mostly the page id of rujen.ru, index.php?curid=<id>, sometimes the page name), one row per item and value (28 rows)."
 date = "2026-10-15"

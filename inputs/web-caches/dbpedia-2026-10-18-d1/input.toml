@@ -1,4 +1,5 @@
 title = "Wikipedia: the current articles of the titles JudaicaLink names (2026-10-18, round 1)"
+kind = "external"
 origin = "The Wikipedia API (en, de: action=query, redirects, pageprops wikibase_item), asked by generators/dbpedia/query.py on 2026-10-18"
 description = "As inputs:web-caches/dbpedia-2026-10-18, for the titles named in round 1 of the cascade (query.py --use wikidata/run-20261018T172647Z)."
 date = "2026-10-18"

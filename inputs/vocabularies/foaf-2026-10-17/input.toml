@@ -1,4 +1,5 @@
 title = "FOAF (RDF/XML)"
+kind = "external"
 origin = "http://xmlns.com/foaf/spec/index.rdf"
 description = "The vocabulary as its publisher offers it at http://xmlns.com/foaf/spec/index.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

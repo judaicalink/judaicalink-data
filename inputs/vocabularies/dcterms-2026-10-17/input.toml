@@ -1,4 +1,5 @@
 title = "DCMI Metadata Terms (Turtle)"
+kind = "external"
 origin = "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl"
 description = "The vocabulary as its publisher offers it at https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

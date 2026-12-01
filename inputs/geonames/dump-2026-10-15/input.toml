@@ -1,4 +1,5 @@
 title = "GeoNames: the full dump (allCountries), alternate names, admin1 codes and country info (2026-10-15)"
+kind = "external"
 origin = "https://download.geonames.org/export/dump/"
 description = "The GeoNames data dump as offered on 2026-10-15 (files dated 2026-10-15 by the server): allCountries.zip (all features, one line per GeoNames record: id, name, ASCII name, alternate names, coordinates, feature class and code, country, admin codes, population, ...), alternateNamesV2.zip (the alternate names with their language, preferred/short/colloquial/historic flags), admin1CodesASCII.txt (names of the first-level administrative divisions), countryInfo.txt (countries), readme.txt (the format). Licence CC BY 4.0 (readme.txt). Used to find GeoNames ids for place names offline and deterministically."
 date = "2026-10-15"

@@ -1,4 +1,5 @@
 title = "Wikidata: items with the VIAF and LC numbers of nli-records (2026-10-15)"
+kind = "external"
 origin = "Queries to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answers as tab-separated values)"
 description = "p214.tsv: for every VIAF number linked by nli-records 2026-10-12 (182,548 numbers), the Wikidata items that state it as VIAF ID (P214), one row per number and item. p244.tsv: the same for the LC name authority numbers (P244, 54,095 numbers). The queries p214.rq and p244.rq, with VALUES_ for the numbers, were sent in batches of 4,000 by generators/ls-nli-wikidata/query.py."
 date = "2026-10-15"

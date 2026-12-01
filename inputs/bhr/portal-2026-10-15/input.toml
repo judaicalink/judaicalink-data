@@ -1,4 +1,5 @@
 title = "Biographisches Portal der Rabbiner: BEACON and the pages of its GND numbers (2026-10-15)"
+kind = "external"
 origin = "https://www.steinheim-institut.de/daten/projekte/work3/beacon.txt and https://www.steinheim-institut.de/cgi-bin/bhr?gnd=<GND number>, fetched 2026-10-15 by generators/bhr/fetch_portal.py"
 description = "beacon.txt: the BEACON of the Biographisches Portal der Rabbiner (Steinheim-Institut), timestamp 2025-06-05, 805 GND numbers, target bhr?gnd={ID}. gnd-pages.tar.gz: for each number the portal page it leads to, unchanged (gnd/<number>.html). gnd-bhr.tsv: made from the pages by fetch_portal.py: GND number, BHR id (zero-padded, as the page gives it), heading of the page; all 805 numbers lead to a page, each to a different id."
 date = "2026-10-15"

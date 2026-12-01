@@ -1,8 +1,10 @@
 title = "rujen: the English translation by Claude (2026-11-28)"
+kind = "made"
 origin = "Claude Code subagents in the workspace (2026-11-27/28): Claude Haiku 5.5 translated, Claude Sonnet 5.5 corrected the articles an automatic check flagged, normalize.py made forms uniform; reviewed by Claude Opus 5.5"
 description = "rujen-en.txt.gz: the English of all 15,729 texts of rujen 2026-11-26 (15,761 units; articles over 12,000 characters in parts <name>#N), in blocks '=== <name>' and the text, in the order of the 494 work packages; the input of rujen-translation. rujen-en-model-output.txt.gz: the same before normalize.py (headwords, cross-reference targets, name forms; log in changes.tsv, variants.tsv). unsure.tsv: the translators' notes on articles they were unsure of (garbled source, ambiguous names). review/: the blind reviews by Opus (wave one 4.1, final text 4.2 of 5; Google 2020: 1.6) and the automatic check of the final text. method/: guidelines, prompts, scripts and the workflow as used (also in generators/rujen-translation/translation/)."
 date = "2026-11-28"
 note = "Not published: the input of rujen-translation 2026-11-28; the text is published there."
+from = ["rujen/2026-11-26"]
 
 [files."changes.tsv"]
 bytes = 81242

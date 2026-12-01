@@ -1,4 +1,5 @@
 title = "Web Annotation Vocabulary (Turtle)"
+kind = "external"
 origin = "https://www.w3.org/ns/oa.ttl"
 description = "The vocabulary as its publisher offers it at https://www.w3.org/ns/oa.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"

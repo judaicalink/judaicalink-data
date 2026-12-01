@@ -1,8 +1,10 @@
 title = "The cascade of the authority datasets, 2026-10-26"
+kind = "made"
 origin = "jl cascade (src/jl/cascade.py) on the stable versions of 2026-10-26 (footprints 2026-10-26 new; 2014links withdrawn), with the lookups of generators/<slug>/lookup.py: the indexes of the GND, LC, VIAF and GeoNames dumps (the inputs of those generators) and the Wikidata and Wikipedia APIs (answers cached)"
 description = "<slug>-selection.tsv.gz: the selection of each authority dataset (gnd, lc, geonames, viaf, wikidata, dbpedia; source, identifier, current identifier, reason, detail); entities.jsonl.gz, find-<P>.tsv: the Wikidata answers for the selected items; titles-<lang>.jsonl: the Wikipedia answers for the selected titles; cascade.json: rounds and sizes."
 date = "2026-10-26"
 note = "Not published: the intermediate result the authority generators read (decision 0029)."
+from = ["inputs:web-caches/cascade-2026-10-26"]
 
 [files."articles.tsv"]
 bytes = 11

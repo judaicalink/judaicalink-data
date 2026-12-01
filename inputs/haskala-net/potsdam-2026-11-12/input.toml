@@ -1,4 +1,5 @@
 title = "haskala.net: the pages of the site at the University of Potsdam"
+kind = "external"
 origin = "https://www.uni-potsdam.de/de/haskala/"
 description = "Every page below /de/haskala/ and /en/haskala/ of www.uni-potsdam.de (haskala.net, the online lexicon of the Jewish Enlightenment, ed. Christoph Schulte), found from the two site maps by following the links within these paths, saved as served: de/haskala/<path>.html and en/haskala/<path>.html; manifest.tsv lists path, URL and sha256. Fetched on 2026-11-12 by generators/haskala-net/fetch.py (one request per second). The English pages have the German content."
 date = "2026-11-12"

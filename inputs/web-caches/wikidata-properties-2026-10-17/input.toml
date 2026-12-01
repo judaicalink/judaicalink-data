@@ -1,4 +1,5 @@
 title = "Wikidata: labels of the properties used in the dataset wikidata"
+kind = "external"
 origin = "https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels&languages=en|de"
 description = "pids.txt: the 12 properties (wdt:, wdtn:) of the wikidata run run-20261016T210958Z; properties.jsonl: their English and German labels from the Wikidata API (wbgetentities), 2026-10-17."
 date = "2026-10-17"

@@ -1,4 +1,5 @@
 title = "GeoSPARQL 1.0 vocabulary (RDF/XML)"
+kind = "external"
 origin = "http://schemas.opengis.net/geosparql/1.0/geosparql_vocab_all.rdf"
 description = "The vocabulary as its publisher offers it at http://schemas.opengis.net/geosparql/1.0/geosparql_vocab_all.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
 date = "2026-10-17"
