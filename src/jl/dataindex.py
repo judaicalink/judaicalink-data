@@ -7,8 +7,9 @@ and per dataset its title, stable version, replaces/replaced_by, the catalogues 
 the index: a dataset if a catalogue lists it or a file of it was found, a version if a file of it was found.
 
 sync(): copies the entries that a site already has (content/datasets/<slug>.md) and the index (data/dataindex.json)
-into a Hugo site, with the labels of kinds and methods (data/catalogvocabulary.json); it adds entries only when
-they are named explicitly and never removes any.
+into a Hugo site, with the labels of kinds and methods (data/catalogvocabulary.json) and the data state of every
+version with its bases (data/datastates.json, decision 0054); it adds entries only when they are named explicitly and
+never removes any.
 """
 
 import datetime
@@ -114,6 +115,29 @@ UNLISTED = """
 """
 
 
+def datastates(cat):
+    """{slug: {version: {"state", "bases": [{"input", "title", "date"} | {"dataset", "version", "title", "state"}]}}}:
+    the data state of every version and what it rests on (0054); made inputs are left out (they are in the -meta)."""
+    from . import datastate
+    states = datastate.States(cat)
+    out = {}
+    for slug, e in sorted(cat.entries.items()):
+        for v in e.versions():
+            vid = v["version"]
+            bases = []
+            if not v.get("data_state"):
+                for b in states.bases(slug, vid):
+                    if "input" in b:
+                        bases.append({"input": b["input"], "title": b["title"], "date": b["date"]})
+                    else:
+                        s2, v2 = b["version"]
+                        other = cat.get(s2)
+                        bases.append({"dataset": s2, "version": v2, "title": other.title if other else s2,
+                                      "state": b["state"]})
+            out.setdefault(slug, {})[vid] = {"state": states.state(slug, vid), "bases": bases}
+    return out
+
+
 def sync(site, index_path=INDEX, add=(), out=print):
     """Copy the entries the site has (and those in add) and the index into the Hugo site at `site`."""
     site = Path(site)
@@ -156,4 +180,6 @@ def sync(site, index_path=INDEX, add=(), out=print):
     vocab = tomllib.loads((CATALOG / "vocabulary.toml").read_text(encoding="utf-8"))
     (data / "catalogvocabulary.json").write_text(json.dumps(vocab, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (data / "dataindex.json").write_text(json.dumps(index, ensure_ascii=False) + "\n", encoding="utf-8")
+    (data / "datastates.json").write_text(json.dumps(datastates(cat), ensure_ascii=False, indent=1) + "\n",
+                                          encoding="utf-8")
     out(f"data/dataindex.json: checked {index['checked']}" + (" (TEST: assumed locations)" if index.get("assumed") else ""))
