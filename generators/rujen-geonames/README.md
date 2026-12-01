@@ -24,7 +24,7 @@ so we match. New dataset (Kai Eckert, 2026-11-26).
 ## The judging (2026-11-26)
 
 A prototype of the rules (`lokal/work/rujen-linking/`) found one candidate for 3,692 places and left 676; four LLM
-agents judged them by `instruction.md` (575 ids, 57 none, 44 undecidable). They applied rules beyond it, and
+agents (Claude Opus 5.5 in Claude Code) judged them by `instruction.md` (575 ids, 57 none, 44 undecidable). They applied rules beyond it, and
 differently (remembered coordinates, entries a few km apart, distances over 30 km); the evidence also measured some
 distances to the wrong seat. A second pass judged 247 articles again by `instruction-review.md` with the same rules
 for all and the corrected evidence (two agents; 49 verdicts changed). `evidence.py` as committed compares regions

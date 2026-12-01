@@ -2,7 +2,7 @@
 
 The identity links of footprints 2026-10-26 (from the API, decision 0034), measured as in
 `2026-10-18-link-quality.md`: `jl sample-links --dataset footprints --seed 2026`, 100 links per unit, on the runs of
-the authority datasets of 2026-10-26; judged by an agent per unit with the instruction of 2026-10-18. The samples,
+the authority datasets of 2026-10-26; judged by an agent per unit with the instruction of 2026-10-18 (a Claude Code agent, the model not recorded). The samples,
 evidence and verdicts are in `lokal/work/link-quality-2026-10-26/`. They replace the units of footprints 2026-10-12
 (GND by `gndo:gndIdentifier`, GND, VIAF and LC by `owl:sameAs`), whose links the version no longer has.
 

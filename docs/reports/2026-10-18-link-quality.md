@@ -4,7 +4,7 @@ State 2026-10-18. The identity links of every dataset, per property and target s
 (`jl sample-links`, seed 2026; 100 links per unit, all links of a unit with up to 150), on the stable versions and the
 final runs of the authority datasets (gnd, lc, geonames, viaf, wikidata of 2026-10-18). Each link shows the facts of
 the record that states it and of our record of the target (names, dates, places, classes, description). Each was
-judged by an agent (six in parallel, one instruction): correct, wrong (different entities: a namesake, a family
+judged by an agent (six in parallel, one instruction; Claude Code agents, the model not recorded): correct, wrong (different entities: a namesake, a family
 member, a work instead of a person, a different place), or undecidable (no record of the target in our data, or too
 few facts: a common name and nothing else). A place and its administrative unit of the same name count as correct.
 Accuracy = correct / (correct + wrong), with its 95% interval (Wilson). The samples, evidence and verdicts are in
