@@ -35,6 +35,7 @@ from jl.turtle import PREFIXES
 
 INPUTS = {"entities": cascade.CASCADE + "entities.jsonl.gz",
           "selection": cascade.selection_input("wikidata")}   # the cascade input (jl cascade)
+SELECTION = ("selection",)   # the selection of the cascade: no bases of the data state (0054)
 PARAMS = {}
 
 JL = "http://data.judaicalink.org/data/"

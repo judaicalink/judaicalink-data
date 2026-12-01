@@ -46,6 +46,7 @@ INPUTS = {
     "previous": "footprints/2026-10-12",
     "geonames": "inputs:footprints/geonames-2026-10-26/places.tsv",
 }
+SELECTION = ("previous",)   # read to replace the IRIs of the previous version: no bases of the data state (0054)
 PARAMS = {}
 
 NS = "http://data.judaicalink.org/data/footprints/"

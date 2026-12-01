@@ -54,6 +54,7 @@ INPUTS = {
     **LINKED,   # for our own records data/gnd/<n> (replacements of our IRIs)
 }
 # area_rule: "occupation" (the 2017 rule with any occupation) or "off"
+SELECTION = ("previous", "linked_*", "selection", "freimann", "ubffm_authors")   # read to choose the records and to replace our IRIs: no bases of the data state (0054)
 PARAMS = {"area_rule": "off",   # decided 2026-10-16: off (see README)
           "drop_placeholders": True}   # EntityFacts links with an unfilled "[ID]" (2026-10-18; off: as 2026-10-16)
 REASONS = ["linked", "replaces", "area-occupation", "freimann", "ubffm-authors", "previous"]   # replaces: the current number of a selected one (jl.cascade)

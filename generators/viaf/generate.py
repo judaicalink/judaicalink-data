@@ -31,6 +31,7 @@ from jl.turtle import PREFIXES
 
 INPUTS = {"dump": "inputs:viaf/clusters-2024-08-04/viaf-20240804-clusters-rdf.nt.gz",
           "selection": cascade.selection_input("viaf")}   # the selection of the cascade (jl cascade)
+SELECTION = ("selection",)   # the selection of the cascade: no bases of the data state (0054)
 PARAMS = {}
 
 JL = "http://data.judaicalink.org/data/viaf/"

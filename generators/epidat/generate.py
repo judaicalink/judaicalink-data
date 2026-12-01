@@ -47,6 +47,7 @@ INPUTS = {
     "persdata": "inputs:epidat/persdata-2026-08-13/epidat_persdata.tsv",
     "previous": "epidat/2023-07-14",
 }
+SELECTION = ("previous",)   # read to replace the IRIs of the previous version: no bases of the data state (0054)
 PARAMS = {"birth_dates": True, "memorial_links": True, "family_relations": True, "canonical_forms": True, "burial_terms": True}
 
 T = "{http://www.tei-c.org/ns/1.0}"

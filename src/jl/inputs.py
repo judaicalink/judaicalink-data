@@ -4,17 +4,20 @@ An input is <source>/<name>. Its description is a file of this repository, input
 files are in the inputs area (`inputs` in local.toml, not in git), <inputs>/<source>/<name>/, in any layout:
 
     title = "Compact Memory full text for the Solr core cm_meta (v2)"
+    kind = "made"                        # external: content from outside; made: made by us outside the framework (0054)
     origin = "where it comes from: a URL where there is one, else text (who made or sent it, when)"
     description = "what it is: content, format, how it was made"
-    date = "2026-10-05"                  # when it was made or received
+    date = "2026-10-05"                  # external: the state of the source (EDTF, also "2026-10-19/2026-10-20");
+                                         # made: when it was made
     note = "optional: why it is not published, where else it is"
+    from = ["inputs:compact-memory/ocr-xml-2020-06-15", "compact-memory-supp/2021-01-19"]   # made only (0054)
 
     [files."docs-0000.jsonl.gz"]
     bytes = 58723411
     sha256 = "…"
     description = "optional, for this file"
 
-`jl add-input` puts the files into the inputs area and writes the description with its files table here; the texts
+An external input whose files we do not keep has no files table (0054). `jl add-input` puts the files into the inputs area and writes the description with its files table here; the texts
 are edited by hand. `jl check-inputs` checks the files of the area against the descriptions. Generators name an input
 as "inputs:<source>/<name>/" (all its files) or "inputs:<source>/<name>/<path>"; the run record copies the texts and
 names every file by its path in the area and its checksum, never by a local path.
@@ -30,7 +33,8 @@ from . import catalog
 from .config import ROOT
 
 DESCRIPTION = "input.toml"
-TEXTS = ("title", "origin", "description", "date", "note")
+TEXTS = ("title", "kind", "origin", "description", "date", "note")
+KINDS = ("external", "made")
 IGNORED = {DESCRIPTION, ".DS_Store"}
 DESCRIPTIONS = ROOT / "inputs"   # the descriptions, in this repository (0055)
 
@@ -90,6 +94,8 @@ def find(ref, descs=None):
 def write(name, texts, files, descs=None):
     """Write the description: the texts in order, then the files (sorted)."""
     lines = [f"{k} = {toml_str(texts[k])}" for k in TEXTS if texts.get(k)]
+    if texts.get("from"):
+        lines.append("from = [" + ", ".join(toml_str(r) for r in texts["from"]) + "]")
     for path in sorted(files):
         f = files[path]
         lines += ["", f"[files.{toml_str(path)}]", f"bytes = {f['bytes']}", f"sha256 = {toml_str(f['sha256'])}"]
@@ -108,9 +114,11 @@ def add(root, name, paths, texts, move=False, descs=None):
     folder = root / name
     existing = load(name, descs) if (descriptions(descs) / name / DESCRIPTION).is_file() else None
     if existing is None:
-        for k in ("title", "origin", "description"):
+        for k in ("title", "kind", "origin", "description"):
             if not texts.get(k):
                 raise InputError(f"a new input needs --{k}")
+    if texts.get("kind") and texts["kind"] not in KINDS:
+        raise InputError(f"--kind: one of {', '.join(KINDS)}")
     folder.mkdir(parents=True, exist_ok=True)
     added = []
     for src in paths:
@@ -128,7 +136,7 @@ def add(root, name, paths, texts, move=False, descs=None):
             shutil.copyfile(src, dst)
         added.append(src.name)
     data = existing or {}
-    merged = {k: texts.get(k) or data.get(k) for k in TEXTS}
+    merged = {k: texts.get(k) or data.get(k) for k in TEXTS + ("from",)}
     if not merged.get("date"):
         merged["date"] = datetime.date.today().isoformat()
     files = dict(data.get("files", {}))
@@ -140,7 +148,41 @@ def add(root, name, paths, texts, move=False, descs=None):
     return added
 
 
-def check(root, verify=True, descs=None):
+def check_description(name, data, cat=None, descs=None):
+    """Problems of the texts of a description (0054): kind, from of made inputs, the date."""
+    from . import datastate
+    problems = []
+    kind = data.get("kind")
+    if kind not in KINDS:
+        problems.append(f"kind: one of {', '.join(KINDS)} is required")
+    if not data.get("date"):
+        problems.append("date is required")
+    elif not datastate.valid(data["date"]):
+        problems.append(f"date {data['date']!r}: not an EDTF date or interval (YYYY[-MM[-DD]][/…])")
+    refs = data.get("from")
+    if kind == "made":
+        if not isinstance(refs, list) or not refs or not all(isinstance(r, str) for r in refs):
+            problems.append("from: a made input names what it was made from (a non-empty list of references)")
+            refs = []
+        for r in refs:
+            if r.startswith("inputs:"):
+                n = r[len("inputs:"):].strip("/")
+                if not (descriptions(descs) / n / DESCRIPTION).is_file():
+                    problems.append(f"from: {r}: no such input")
+                elif n == name:
+                    problems.append(f"from: {r}: itself")
+            else:
+                v = datastate.version_ref(r)
+                if v is None or r.strip("/") != f"{v[0]}/{v[1]}":
+                    problems.append(f"from: {r}: give inputs:<source>/<name> or <slug>/<version>")
+                elif cat is not None and (cat.get(v[0]) is None or cat.get(v[0]).version(v[1]) is None):
+                    problems.append(f"from: {r}: no such version in the catalogue")
+    elif refs:
+        problems.append("from: only a made input names what it was made from")
+    return problems
+
+
+def check(root, verify=True, descs=None, cat=None):
     """Check the inputs area <root> against the descriptions: the described files present (size, checksum), no file
     undescribed, no files without a description. An input whose description has no files table (its files are not
     kept, 0054) is not checked. Returns [(name, number of files, problems)]."""
@@ -153,13 +195,15 @@ def check(root, verify=True, descs=None):
             out.append((name, 0, [str(e)]))
             continue
         folder = root / name if root else None
+        problems = check_description(name, data, cat, descs)
         if not data["files"]:
-            out.append((name, 0, []))
+            if data.get("kind") == "made":
+                problems.append("a made input needs its files")
+            out.append((name, 0, problems))
             continue
         if folder is None or not folder.is_dir():
-            out.append((name, len(data["files"]), ["files not in the inputs area"]))
+            out.append((name, len(data["files"]), problems + ["files not in the inputs area"]))
             continue
-        problems = []
         present = set(files_of(folder))
         for path, f in data["files"].items():
             p = folder / path
@@ -219,6 +263,6 @@ def resolve(root, ref, verify=True, descs=None):
             raise InputError(f"inputs:{name}/{p} differs from its description ({DESCRIPTION})")
         out.append({"ref": f"inputs:{name}/{p}", "file": Path(p).name, "sha256": f["sha256"],
                     "bytes": f["bytes"], "path": local})
-    texts = {k: data[k] for k in TEXTS if data.get(k)}
+    texts = {k: data[k] for k in TEXTS + ("from",) if data.get(k)}
     texts["input"] = f"inputs:{name}"
     return texts, out

@@ -29,7 +29,7 @@ import shutil
 import subprocess
 import tomllib
 
-from . import canonical, catalog, generator, inputs, meta, rdf, runs, turtle
+from . import canonical, catalog, datastate, generator, inputs, meta, rdf, runs, turtle
 from .agents import Registry
 from .config import ROOT
 
@@ -137,6 +137,18 @@ def catalog_state(slugs):
     paths = ["catalog/vocabulary.toml", "catalog/agents.toml"] + [f"generators/{s}/runs" for s in sorted(set(slugs))]
     status = generator.git("status", "--porcelain", "--untracked-files=all", "--", *paths) or ""
     return dirty + [line[3:] for line in status.splitlines()] + inputs_state(version_inputs(slugs))
+
+
+def closure_state(states, keys, exclude=()):
+    """Uncommitted changes to what the data state of these versions rests on (0054): the catalogue entries, run
+    records and input descriptions of the versions and inputs reached; datasets in exclude are left out (checked
+    already)."""
+    slugs, names = set(), set()
+    for slug, vid in keys:
+        s, n = states.closure(slug, vid)
+        slugs |= s
+        names |= n
+    return catalog_state(slugs - set(exclude)) + inputs_state(names)
 
 
 def uncommitted_sources(slugs):
@@ -303,10 +315,10 @@ def measure(cfg, files, base):
     return meta.statistics(infos) if infos else None
 
 
-def write_meta(path, entry, version, public, record, stats, registry, commit):
+def write_meta(path, entry, version, public, record, stats, registry, commit, states=None):
     """Render and write the -meta; returns its file info."""
     slug, vid = entry.name, version["version"]
-    triples = meta.render(entry, version, public, record, stats, registry)
+    triples = meta.render(entry, version, public, record, stats, registry, states)
     triples += meta.provenance(slug, vid, commit, now_utc())
     info = turtle.write(path, triples, header=meta.header(slug, vid, meta=True))
     return {"path": meta.meta_path(slug), "bytes": info["bytes"], "sha256": info["sha256"], "triples": info["triples"]}
@@ -375,8 +387,13 @@ def add_versions(cfg, items, version=None, author=None, description=None, text=N
         version_of = {j["slug"]: j for j in jobs}
         for j in jobs:
             relink(j, version_of)
+        states = datastate.States(cat, extra={(j["slug"], j["vid"]): j["rec"] for j in jobs})
+        dirty = closure_state(states, [(j["slug"], j["vid"]) for j in jobs], exclude=batch)
+        if dirty and not dry_run:
+            raise VersionError(f"uncommitted changes to what the data state rests on ({', '.join(dirty)}): commit "
+                               "them first")
         for j in jobs:
-            prepare(cfg, j, author, description, text, issued, registry, commit)
+            prepare(cfg, j, author, description, text, issued, registry, commit, states)
     except BaseException:
         for j in jobs:
             if j.get("stage"):
@@ -486,7 +503,7 @@ def relink(j, version_of):
             info["selection"] = f"{s}/{version_of[s]['vid']}"
 
 
-def prepare(cfg, j, author, description, text, issued, registry, commit):
+def prepare(cfg, j, author, description, text, issued, registry, commit, states=None):
     """The -meta (in the staging directory), the catalogue entry and the run record of the version, not written."""
     slug, e, rec, vid, files, stage = (j[k] for k in ("slug", "e", "rec", "vid", "files", "stage"))
     warnings = []
@@ -499,7 +516,7 @@ def prepare(cfg, j, author, description, text, issued, registry, commit):
     vtable = {"version": vid, "issued": issued or rec["started"][:10], "author": author, "commit": rec["commit"]}
     if description:
         vtable["description"] = description
-    m = write_meta(stage / meta.meta_path(slug), e, vtable, public, rec, stats, registry, commit)
+    m = write_meta(stage / meta.meta_path(slug), e, vtable, public, rec, stats, registry, commit, states)
     vtable["files"] = [{k: v for k, v in f.items() if v is not None} for f in public] + [m]
     change = {"date": datetime.date.today().isoformat(), "version": vid, "author": author,
               "text": text or (f"New version, imported ({j['run_id']})." if rec.get("mode") == "import" else
@@ -533,19 +550,25 @@ def finish(j, dry_run):
 
 # --- render-meta -----------------------------------------------------------------------------------
 
-def render_meta(cfg, slug, vid, dry_run=False, out=None, force=False):
+def render_meta(cfg, slug, vid, dry_run=False, out=None, force=False, states=None, checked=None):
     """Render the -meta of a version again. Returns (status, info): 'unchanged', 'written' or 'would write'.
     With out, the -meta is written to that file instead (nothing else changes). force: write it also when only
-    the provenance of the metadata would change (its commit and time), e.g. to correct the commit it names."""
+    the provenance of the metadata would change (its commit and time), e.g. to correct the commit it names.
+    states: datastate.States to reuse; checked: the commit, when the sources were checked already (render_meta_all)."""
     cat = catalog.Catalog()
     e = cat.get(slug)
     v = e.version(vid) if e else None
     if v is None:
         raise VersionError(f"no version {slug}/{vid} in the catalogue")
-    commit, dirty = uncommitted_sources([slug])
-    if dirty and not (dry_run or out):
-        raise VersionError(f"uncommitted changes to the framework or the catalogue ({', '.join(dirty)}); the -meta "
-                           "names the commit it was rendered from: commit them first")
+    states = states or datastate.States(cat)
+    if checked is None:
+        commit, dirty = uncommitted_sources([slug])
+        dirty += closure_state(states, [(slug, vid)], exclude=[slug])
+        if dirty and not (dry_run or out):
+            raise VersionError(f"uncommitted changes to the framework or the catalogue ({', '.join(dirty)}); the "
+                               "-meta names the commit it was rendered from: commit them first")
+    else:
+        commit = checked
     base = cfg.require("store") / slug / vid
     mp = meta.meta_path(slug)
     public = [{k: f.get(k) for k in ("path", "bytes", "sha256", "triples", "description")}
@@ -556,16 +579,16 @@ def render_meta(cfg, slug, vid, dry_run=False, out=None, force=False):
     stats = measure(cfg, public, base)
     rec = runs.version_record(slug, vid)
     registry = Registry()
-    content = meta.content_lines(meta.render(e, v, public, rec, stats, registry), slug, vid)
+    content = meta.content_lines(meta.render(e, v, public, rec, stats, registry, states), slug, vid)
     existing = base / mp
     if out is None and not force and existing.is_file() and meta.read_content(existing, slug, vid) == content:
         return "unchanged", None
     if out is not None:
-        return "written", write_meta(out, e, v, public, rec, stats, registry, commit)
+        return "written", write_meta(out, e, v, public, rec, stats, registry, commit, states)
     if dry_run:
         return "would write", None
     tmp = base / f".tmp-{mp}"
-    info = write_meta(tmp, e, v, public, rec, stats, registry, commit)
+    info = write_meta(tmp, e, v, public, rec, stats, registry, commit, states)
     entry_text = set_file_text(e.path.read_text(encoding="utf-8"), e.data, vid,
                                {k: info[k] for k in ("path", "bytes", "sha256", "triples")})
     os.replace(tmp, existing)
@@ -574,15 +597,23 @@ def render_meta(cfg, slug, vid, dry_run=False, out=None, force=False):
 
 
 def render_meta_all(cfg, dry_run=False, log=print, force=False):
-    """render-meta for every version of the catalogue that has files. Returns {status: count}."""
+    """render-meta for every version of the catalogue that has files, each after the versions it rests on (0054).
+    The sources are checked once for all. Returns {status: count}."""
+    cat = catalog.Catalog()
+    states = datastate.States(cat)
+    commit, dirty = uncommitted_sources(list(cat.entries))
+    dirty += inputs_state(inputs.names())
+    if dirty and not dry_run:
+        raise VersionError(f"uncommitted changes to the framework or the catalogue ({', '.join(dirty)}); the -meta "
+                           "names the commit it was rendered from: commit them first")
     counts = {}
-    for slug, e in sorted(catalog.Catalog().entries.items()):
-        for v in e.versions():
-            if not any(isinstance(f, dict) and f.get("path") != meta.meta_path(slug) for f in v.get("files", [])):
-                continue
-            status, info = render_meta(cfg, slug, v["version"], dry_run=dry_run, force=force)
-            counts[status] = counts.get(status, 0) + 1
-            log(f"{slug}/{v['version']}: {status}" + (f" ({info['triples']} triples)" if info else ""))
+    for slug, vid in states.order():
+        v = cat.get(slug).version(vid)
+        if not any(isinstance(f, dict) and f.get("path") != meta.meta_path(slug) for f in v.get("files", [])):
+            continue
+        status, info = render_meta(cfg, slug, vid, dry_run=dry_run, force=force, states=states, checked=commit)
+        counts[status] = counts.get(status, 0) + 1
+        log(f"{slug}/{vid}: {status}" + (f" ({info['triples']} triples)" if info else ""))
     return counts
 
 

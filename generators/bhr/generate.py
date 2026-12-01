@@ -41,6 +41,7 @@ from jl.turtle import PREFIXES
 INPUTS = {"pages": "inputs:bhr/portal-2026-10-16/bhr-pages-2026-10-16.tar.gz",
           "beacon": "inputs:bhr/portal-2026-10-16/beacon.txt",
           "previous": "bhr/2026-10-12"}
+SELECTION = ("previous",)   # read to replace the IRIs of the previous version: no bases of the data state (0054)
 PARAMS = {"rabbi": True}
 XSD_BOOLEAN = XSD + "boolean"
 

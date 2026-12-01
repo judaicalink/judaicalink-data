@@ -32,6 +32,7 @@ q = load_shared("dbpedia", "query")   # is_article, LANGS
 
 INPUTS = {"titles_en": cascade.CASCADE + "titles-en.jsonl", "titles_de": cascade.CASCADE + "titles-de.jsonl",
           "selection": cascade.selection_input("dbpedia"), "previous": "dbpedia-persons/2018-10-24"}
+SELECTION = ("selection",)   # the selection of the cascade: no bases of the data state (0054)
 PARAMS = {}
 
 JL = "http://data.judaicalink.org/data/"

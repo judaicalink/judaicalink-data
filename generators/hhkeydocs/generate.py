@@ -35,6 +35,7 @@ INPUTS = {
     "harvest": "inputs:hhkeydocs/jsonld-2026-10-15/jsonld.jsonl.gz",
     "previous": "hhkeydocs/2025-03-21",
 }
+SELECTION = ("previous",)   # read to replace the IRIs of the previous version: no bases of the data state (0054)
 PARAMS = {}
 
 NS = "http://data.judaicalink.org/data/hhkeydocs"

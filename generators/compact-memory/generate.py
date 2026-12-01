@@ -28,6 +28,7 @@ INPUTS = {
     "fulltext": "inputs:compact-memory/fulltext-2026-10-05-v2/",
     "previous": "compact-memory/2021-01-18",
 }
+SELECTION = ("previous",)   # read to keep the IRIs of the pages: no bases of the data state (0054)
 PARAMS = {}
 
 JLO = PREFIXES["jl"]

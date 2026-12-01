@@ -646,8 +646,8 @@ def cmd_remove_version(args, cfg):
 
 def cmd_add_input(args, cfg):
     root = cfg.require("inputs")
-    texts = {"title": args.title, "origin": args.origin, "description": args.description, "date": args.date,
-             "note": args.note}
+    texts = {"title": args.title, "kind": args.kind, "origin": args.origin, "description": args.description,
+             "date": args.date, "note": args.note, "from": args.from_}
     added = inputs.add(root, args.name, args.files, texts, move=args.move)
     print(f"inputs:{args.name}: {'moved' if args.move else 'copied'} {', '.join(added) or 'nothing'}; "
           f"described in inputs/{args.name}/{inputs.DESCRIPTION} (commit it)")
@@ -656,7 +656,7 @@ def cmd_add_input(args, cfg):
 
 def cmd_check_inputs(args, cfg):
     root = cfg.require("inputs")
-    res = inputs.check(root, verify=not args.quick)
+    res = inputs.check(root, verify=not args.quick, cat=catalog.Catalog())
     bad = 0
     for name, n, problems in res:
         print(f"inputs:{name}: {n} file{'s' if n != 1 else ''}" + (f", {len(problems)} problem(s)" if problems else ""))
@@ -863,8 +863,13 @@ def parser():
     add("add-input", cmd_add_input, "put files into the inputs area and describe them in inputs/<source>/<name>/input.toml (0021, 0055)",
         (("name",), {"metavar": "<source>/<name>"}),
         (("files",), {"nargs": "+", "type": Path, "metavar": "FILE_OR_DIR"}),
-        (("--title",), {}), (("--origin",), {"help": "a URL where there is one, else text"}),
-        (("--description",), {}), (("--date",), {"help": "when it was made or received (default: today)"}),
+        (("--title",), {}), (("--kind",), {"choices": ("external", "made"),
+                                           "help": "external: content from outside; made: made by us (0054)"}),
+        (("--origin",), {"help": "a URL where there is one, else text"}),
+        (("--description",), {}),
+        (("--date",), {"help": "external: the state of the source (EDTF); made: when it was made (default: today)"}),
+        (("--from",), {"dest": "from_", "action": "append", "metavar": "REF",
+                       "help": "made: what it was made from (inputs:<source>/<name>, <slug>/<version>); repeat"}),
         (("--note",), {"help": "e.g. why it is not published"}),
         (("--move",), {"action": "store_true", "help": "move instead of copy"}), json_out=False)
     add("check-inputs", cmd_check_inputs, "check the files of the inputs area against the descriptions in inputs/: sizes, checksums (0055)",

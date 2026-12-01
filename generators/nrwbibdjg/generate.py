@@ -44,6 +44,7 @@ INPUTS = {"pages": "inputs:nrwbibdjg/opac-2026-10-17/nrwbibdjg-pages-2026-10-17.
           "gnd": stable_inputs()["gnd"] + "/gnd.ttl.gz",
           "gnd-selection": stable_inputs()["gnd"] + "/gnd-selection.tsv.gz",
           "previous": "nrwbibdjg/2024-05-24"}
+SELECTION = ("previous",)   # read to replace the IRIs of the previous version: no bases of the data state (0054)
 PARAMS = {}
 
 NS = "http://data.judaicalink.org/data/nrwbibdjg/"

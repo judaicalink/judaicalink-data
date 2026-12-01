@@ -5,6 +5,8 @@ A generator is a Python file with module constants and one function:
     INPUTS = {"crawl": "rujen/2020-09-28/rujen.jsonl.gz"}   # name -> input reference
     PARAMS = {"limit": 0}                                    # defaults; jl generate --param limit=10
     PINNED = {"crawl": "the crawl of 2020, the source"}      # optional: inputs read at a fixed version, with the reason
+    SELECTION = ("linked_*",)                                # optional: inputs read only to choose records (fnmatch
+                                                             # patterns of names); not bases of the data state (0054)
     def generate(run): ...
 
 Inputs of other datasets are their stable versions (stable_inputs). An input that reads another dataset at another
@@ -446,6 +448,7 @@ def generate(cfg, slug, given_params=(), input_overrides=(), log=print, use=None
     if unknown:
         raise GeneratorError(f"PINNED names inputs that are not declared: {', '.join(unknown)}")
     outdated = outdated_inputs(cat, slug, declared.items(), pinned)
+    selection = sorted(getattr(module, "SELECTION", ()))
     shared = getattr(module, "_jl_shared", [])
     commit, dirty = code_state(slug, [r[5:] for r in declared.values() if isinstance(r, str) and r.startswith("repo:")]
                                + shared)
@@ -465,6 +468,8 @@ def generate(cfg, slug, given_params=(), input_overrides=(), log=print, use=None
         record["use"] = dict(sorted(use.items()))
     if pinned:
         record["pinned"] = pinned
+    if selection:
+        record["selection"] = selection
     if outdated:
         record["outdated_inputs"] = [{"name": n, "ref": r, "why": w} for n, r, w in outdated]
     if shared:

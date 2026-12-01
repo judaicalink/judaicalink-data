@@ -231,6 +231,11 @@ def check_table(r, where, value, fields, required=()):
             r.error(where, f"'{f}' must be {fields[f][1]}")
 
 
+def _edtf(v):
+    from . import datastate
+    return datastate.valid(v)
+
+
 TEXT = (is_str, "a non-empty string")
 URL = (is_url, "an http(s) URL")
 DATE = (is_date, "a date (YYYY-MM-DD...)")
@@ -254,7 +259,8 @@ VERSION = {"version": (lambda v: isinstance(v, str) and SLUG.match(v),
                        "a slug (lower-case letters, digits, '-', '.')"),
            "issued": DATE, "author": AUTHOR,
            "commit": (lambda v: isinstance(v, str) and re.match(r"^[0-9a-f]{7,40}$", v), "a commit hash"),
-           "description": TEXT, "withdrawn": TEXT, "files": (lambda v: True, "")}
+           "description": TEXT, "withdrawn": TEXT, "files": (lambda v: True, ""),
+           "data_state": (lambda v: _edtf(v), "an EDTF date or interval (YYYY[-MM[-DD]][/…], decision 0054)")}
 
 # Dataset fields; tables and lists of tables are checked separately.
 DATASET = {
@@ -463,6 +469,23 @@ def check_version_inputs(r, cat):
                     r.error(f"{e.path.name} {e.name}/{v.get('version')}", f"made from {slug}/{vid}, which is not in the catalogue")
 
 
+def check_data_states(r, cat):
+    """A data state by hand (0054) only where the run record gives no bases; every input it names is described."""
+    from . import datastate, inputs
+    states = datastate.States(cat)
+    for e in cat.entries.values():
+        for v in e.versions():
+            vid = v.get("version")
+            try:
+                derived = states.derived(e.name, vid)
+                if v.get("data_state") and derived:
+                    r.warn(f"{e.path.name} {e.name}/{vid}", "data_state by hand, but the run record names its bases: "
+                                                           "remove it (decision 0054)")
+                states.state(e.name, vid)
+            except (inputs.InputError, datastate.StateError) as x:
+                r.error(f"{e.path.name} {e.name}/{vid}", f"data state: {x}")
+
+
 def check_vocabulary(r, cat):
     """kind and method use the values of catalog/vocabulary.toml (0013, 0018)."""
     from . import vocabulary
@@ -605,6 +628,7 @@ def check(catalog=CATALOG, dumps=(), complete=False, out=print, registry=None, s
     check_agents(r, cat, registry)
     check_vocabulary(r, cat)
     check_version_inputs(r, cat)
+    check_data_states(r, cat)
     check_namespaces(r, cat)
     if subjects:
         check_subjects(r, cat, subjects, out)

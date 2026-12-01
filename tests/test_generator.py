@@ -51,7 +51,8 @@ class Generate(unittest.TestCase):
         (t / "src").mkdir()
         (t / "src" / "data.txt").write_text("hello ")
         inputs.add(t / "inputs", "test/data-2020", [t / "src" / "data.txt"],
-                   {"title": "Test data", "origin": "https://example.org/data.txt", "description": "a test file"})
+                   {"title": "Test data", "kind": "external", "origin": "https://example.org/data.txt",
+                    "description": "a test file", "date": "2020-01-01"})
         (t / "generators" / "test").mkdir(parents=True)
         (t / "generators" / "test" / "generate.py").write_text(GENERATE)
         self.cfg = config.Config({"build": str(t / "build"), "inputs": str(t / "inputs")}, None)
@@ -99,10 +100,12 @@ class Generate(unittest.TestCase):
         descs = Path(self.tmp.name) / "descriptions"
         self.assertTrue((descs / "test" / "data-2020" / "input.toml").is_file())   # the description: repository
         self.assertFalse((root / "test" / "data-2020" / "input.toml").exists())    # the files: inputs area
-        inputs.write("test/kept-elsewhere", {"title": "t", "origin": "o", "description": "d"}, {})
+        inputs.write("test/kept-elsewhere", {"title": "t", "kind": "external", "origin": "o", "description": "d",
+                                            "date": "2020"}, {})
         (root / "other" / "x").mkdir(parents=True)
         (root / "other" / "x" / "f.txt").write_text("f")
-        inputs.add(root, "test/gone", [root / "other" / "x" / "f.txt"], {"title": "t", "origin": "o", "description": "d"})
+        inputs.add(root, "test/gone", [root / "other" / "x" / "f.txt"],
+                   {"title": "t", "kind": "made", "origin": "o", "description": "d", "from": ["inputs:test/data-2020"]})
         import shutil
         shutil.rmtree(root / "test" / "gone")
         self.assertEqual(inputs.check(root), [("other/x", 0, ["files in the inputs area, but no description in the "

@@ -29,6 +29,7 @@ from jl.turtle import PREFIXES
 DUMP = "inputs:geonames/dump-2026-10-15/"
 INPUTS = {"all": DUMP + "allCountries.zip", "alternate": DUMP + "alternateNamesV2.zip",
           "admin1": DUMP + "admin1CodesASCII.txt", "selection": cascade.selection_input("geonames")}
+SELECTION = ("selection",)   # the selection of the cascade: no bases of the data state (0054)
 PARAMS = {}
 
 JL = "http://data.judaicalink.org/data/"

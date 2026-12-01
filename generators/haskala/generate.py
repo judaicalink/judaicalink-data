@@ -51,6 +51,7 @@ INPUTS = {
     "previous": "haskala/2019-07-01",
     "pages": "inputs:haskala/wayback-books-2026-10-13",   # fetched by fetch_wayback.py
 }
+SELECTION = ("previous",)   # read to replace the IRIs of the previous version: no bases of the data state (0054)
 PARAMS = {}
 
 NS = "http://data.judaicalink.org/data/haskala/"
