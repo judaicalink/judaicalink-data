@@ -1,0 +1,33 @@
+title = "Footprints: the VIAF numbers of the persons, judged by an LLM (2026-10-26)"
+origin = "LLM judging (Claude Opus 5.5, Claude Code agents) of the evidence made by generators/ls-footprints-viaf/evidence.py"
+description = "The judgements behind ls-footprints-viaf (decision 0037). evidence.jsonl: for each of the 1,556 VIAF numbers of the persons of footprints 2026-10-26 what both sides say (evidence.py, from the store versions of footprints, record-classes, viaf, gnd and wikidata of 2026-10-26). First pass: ten agents judged the 1,447 links whose cluster is in viaf and not a work, one chunk each, by instruction.md (verdicts-pass1.jsonl: 1,219 correct, 122 wrong, 106 undecidable). Second pass: one agent judged again the 115 links of the first pass's correct that fall under rules the judges had applied differently, by instruction-review.md (review.jsonl: the evidence with the first verdict and why it was reviewed; verdicts-pass2.jsonl: 81 kept, 18 wrong, 16 undecidable). verdicts.tsv: the final verdict per link (person, viaf, verdict, reason, pass): 1,185 correct, 140 wrong, 122 undecidable."
+date = "2026-10-26"
+note = "Not published as such: the decisions file of the linkset gives the outcome and reason of every link."
+
+[files."evidence.jsonl"]
+bytes = 2257015
+sha256 = "01f2d7fbac551ae72704c8ca7ceb01a2cd90bbec0e783c5947d12dac5a160b2e"
+
+[files."instruction-review.md"]
+bytes = 2432
+sha256 = "05e597602d1fd940a836ca72e10551577af9563e465a62f7f2a7e645af83372c"
+
+[files."instruction.md"]
+bytes = 2332
+sha256 = "a6b452bc3cb3ad868c109f82114747c44186294141acaac742031c634a276a63"
+
+[files."review.jsonl"]
+bytes = 273495
+sha256 = "871d5d19e7d4fc997e191eac8209ea799b25bd4bddd89cb51d5a8fd2d53e3ee5"
+
+[files."verdicts-pass1.jsonl"]
+bytes = 145542
+sha256 = "d40a4e8dc02040fe379d6a5b1fc42d9532e1fae9e0886eb58a8bf73e84674e42"
+
+[files."verdicts-pass2.jsonl"]
+bytes = 13312
+sha256 = "4daa645ff01313a107cc4a0d525ce7e37464f1c86d0b59356e5c9cd5ff1b3855"
+
+[files."verdicts.tsv"]
+bytes = 189203
+sha256 = "e40e1b49614eb126eb146596a0e8cf27c71530eb410c808db7ad4bf68f122cd2"

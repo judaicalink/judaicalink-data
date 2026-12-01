@@ -1,0 +1,25 @@
+title = "GeoNames: the full dump (allCountries), alternate names, admin1 codes and country info (2026-10-15)"
+origin = "https://download.geonames.org/export/dump/"
+description = "The GeoNames data dump as offered on 2026-10-15 (files dated 2026-10-15 by the server): allCountries.zip (all features, one line per GeoNames record: id, name, ASCII name, alternate names, coordinates, feature class and code, country, admin codes, population, ...), alternateNamesV2.zip (the alternate names with their language, preferred/short/colloquial/historic flags), admin1CodesASCII.txt (names of the first-level administrative divisions), countryInfo.txt (countries), readme.txt (the format). Licence CC BY 4.0 (readme.txt). Used to find GeoNames ids for place names offline and deterministically."
+date = "2026-10-15"
+note = "Not published: a copy of a third-party dump (CC BY 4.0), kept to make datasets that match places against GeoNames again without network access."
+
+[files."admin1CodesASCII.txt"]
+bytes = 151583
+sha256 = "1da92a6323a5fec3176f3f743bf4cf4040fd56a876da55e46fbca23c863aa60a"
+
+[files."allCountries.zip"]
+bytes = 422029404
+sha256 = "2fbf54cea14028837ed0571fc424402fd6a84afe09ed5208b0553bcd2815223b"
+
+[files."alternateNamesV2.zip"]
+bytes = 204846759
+sha256 = "8f3e7b963d0bd31c3465df489fc59f2eda4930f1b28d0c0a6a4d0b37bb3dbe51"
+
+[files."countryInfo.txt"]
+bytes = 31690
+sha256 = "c55f638cfaafb4fe45a9aa15120a0f1f78e8a34a8e1847d7b9320cf740fbc9ab"
+
+[files."readme.txt"]
+bytes = 8843
+sha256 = "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5"

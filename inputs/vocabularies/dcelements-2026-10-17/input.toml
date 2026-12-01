@@ -1,0 +1,9 @@
+title = "Dublin Core Elements 1.1 (Turtle)"
+origin = "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.ttl"
+description = "The vocabulary as its publisher offers it at https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."dcelements.ttl"]
+bytes = 14329
+sha256 = "ffb46b7a21e40344b93bc4ad2e6808b24dd53e261995ec3a926df6bcd87bbfa5"

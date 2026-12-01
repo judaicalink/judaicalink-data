@@ -1,0 +1,13 @@
+title = "Epidat research data (TEI/EpiDoc and cemetery table), commit 61046f3"
+origin = "https://gitlab.rlp.net/epidat/data/-/tree/61046f34c3e9e898bfc0c43d27cde8dd6abbd28d"
+description = "The research data repository of Epidat (Steinheim-Institut), named as the harvesting interface by https://www.steinheim-institut.de/cgi-bin/epidat?info=howtoharvest, at commit 61046f34c3e9e898bfc0c43d27cde8dd6abbd28d (2026-08-13). epidat-tei.tar.gz is the GitLab repository archive of the folder xml/tei at that commit (api/v4/projects/49332/repository/archive.tar.gz?sha=61046f34c3e9e898bfc0c43d27cde8dd6abbd28d&path=xml/tei, downloaded 2026-10-12): 48,041 EpiDoc TEI files, one per gravestone, in 268 cemetery folders; 63 are not well-formed XML. epidat-metadata.tsv is tsv/epidat-metadata.tsv at that commit: 603 cemeteries with code, name, country, coordinates, TGN and GeoNames numbers. Licence CC BY 4.0 (stated in every TEI file)."
+date = "2026-08-13"
+note = "Not published: a copy of a public source, kept to make the dataset epidat reproducibly."
+
+[files."epidat-metadata.tsv"]
+bytes = 38639
+sha256 = "19d7dfa4cf48b4c15f7a930cf0b7b2f0c4440e0d880109bc16456fc4bfd34f67"
+
+[files."epidat-tei.tar.gz"]
+bytes = 25403942
+sha256 = "c6abfc01d1dea13a5f6e8b910a8ca64b4abb97c46a7546cfda8f65d2a8d6ad85"

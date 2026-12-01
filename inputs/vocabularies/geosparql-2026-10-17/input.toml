@@ -1,0 +1,9 @@
+title = "GeoSPARQL 1.0 vocabulary (RDF/XML)"
+origin = "http://schemas.opengis.net/geosparql/1.0/geosparql_vocab_all.rdf"
+description = "The vocabulary as its publisher offers it at http://schemas.opengis.net/geosparql/1.0/geosparql_vocab_all.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."geosparql.rdf"]
+bytes = 46372
+sha256 = "4b835ce5469f0cbef201fbbddc366c15c98f83d101002b5cd896bcea671af9fb"

@@ -1,0 +1,9 @@
+title = "VIAF clusters (RDF, N-Triples), 2024-08-04"
+origin = "https://downloads.viaf.org/download/yearly/viaf-20240804-clusters-rdf.nt.gz"
+description = "The yearly VIAF dump of 2024-08-04, all clusters in RDF as N-Triples, sorted by line, as offered on https://viaf.org/en/viaf/data (the only RDF file of the dump). Downloaded on the labs VM 2026-10-17/18 (downloads.viaf.org ignores byte ranges, so interrupted downloads cannot be resumed), copied here, unchanged; SHA-256 checked against the copy on the labs VM. Licence ODC Attribution 1.0 (viaf.org/en/viaf/data)."
+date = "2024-08-04"
+note = "Not published: a copy of a public source, the input of the dataset viaf (decision 0029)."
+
+[files."viaf-20240804-clusters-rdf.nt.gz"]
+bytes = 14653578835
+sha256 = "e3e3f46fae45a82dbeffa464eb5c38d1314e766b01188ab46b36b6c06bc3f217"

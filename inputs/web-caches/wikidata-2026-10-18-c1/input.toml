@@ -1,0 +1,53 @@
+title = "Wikidata: the items JudaicaLink reaches and their content (2026-10-18, round 1)"
+origin = "The Wikidata Query Service (https://query.wikidata.org/sparql) and the Wikidata API (https://www.wikidata.org/w/api.php, wbgetentities), asked by generators/wikidata/query.py on 2026-10-18"
+description = "As inputs:web-caches/wikidata-2026-10-16 (find-<P>.tsv, articles.tsv, entities.jsonl.gz), for the identifiers named in round 1 of the cascade of the authority datasets (query.py ; jl.authorities). Licence of the data: CC0."
+date = "2026-10-18"
+note = "Not published: answers of a third-party service, the input of the dataset wikidata (decision 0029)."
+
+[files."articles.tsv"]
+bytes = 284461
+sha256 = "c773e247c36561b57fdefcde020e5ebb1f46ac219fd1ffa610447892346040b8"
+
+[files."entities.jsonl.gz"]
+bytes = 10645090
+sha256 = "d990f3d2f5fe36441b2fe3318a14a978bb3ee7339c2a9fba64181e01049695e0"
+
+[files."find-P1566.rq"]
+bytes = 72
+sha256 = "bea0373ae5423bc9c3627d6c7a31ffec24654b595673d46ce545212ddf8d6e89"
+
+[files."find-P1566.tsv"]
+bytes = 297180
+sha256 = "7dd381a342d9a34c64f1c266ed5a6df1e25ba769ecf8c7a32fa727ccad5b0b75"
+
+[files."find-P213.rq"]
+bytes = 71
+sha256 = "3b2e24909217b803e22d5ae851faab2dedfc56a678884813e337429c3d88a5cb"
+
+[files."find-P213.tsv"]
+bytes = 1978900
+sha256 = "695c041aa1c57128f6fb291faeffb96092048a5eef1694ffb5fbf44852740737"
+
+[files."find-P214.rq"]
+bytes = 71
+sha256 = "cc1f88c5d4869886e944abc211d34055fa5c110238f677aaea478b5a23a75229"
+
+[files."find-P214.tsv"]
+bytes = 4229463
+sha256 = "ff275561f8d5ba0fc00dc17879a5a2f8cf09650e23d2e10fd2b684724e522f56"
+
+[files."find-P227.rq"]
+bytes = 71
+sha256 = "2bbe2d5532f0878518e8df4c45bd0543f4fb838f22d8dae9b448df40ba2dc507"
+
+[files."find-P227.tsv"]
+bytes = 2089084
+sha256 = "cc9fb8043aab0e91ef58cc6413a57ff1fe84f45bdd41834b43c1c90d664b3ec4"
+
+[files."find-P244.rq"]
+bytes = 71
+sha256 = "7a41ea80f59dd09c3871a66e25d90d6c79baf3f00b31ff30899e28d3b42af360"
+
+[files."find-P244.tsv"]
+bytes = 2918081
+sha256 = "a69479c98e234ef9cfaf8523fccc32f2e9b07619da0c780b9fc890fc909d5925"

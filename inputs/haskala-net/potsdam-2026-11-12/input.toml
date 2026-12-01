@@ -1,0 +1,529 @@
+title = "haskala.net: the pages of the site at the University of Potsdam"
+origin = "https://www.uni-potsdam.de/de/haskala/"
+description = "Every page below /de/haskala/ and /en/haskala/ of www.uni-potsdam.de (haskala.net, the online lexicon of the Jewish Enlightenment, ed. Christoph Schulte), found from the two site maps by following the links within these paths, saved as served: de/haskala/<path>.html and en/haskala/<path>.html; manifest.tsv lists path, URL and sha256. Fetched on 2026-11-12 by generators/haskala-net/fetch.py (one request per second). The English pages have the German content."
+date = "2026-11-12"
+note = "Not published: copies of web pages, kept to make the dataset haskala-net reproducibly."
+
+[files."de/haskala/abbildungsverzeichnis.html"]
+bytes = 79152
+sha256 = "e3f61593540720e40a8af6c425d17ae6a2c09ee892cae2ec56e66984cea90ebd"
+
+[files."de/haskala/haskala-im-raum/vom-dachstuben-salon-zur-synagoge.html"]
+bytes = 91092
+sha256 = "0fce5f505548b365b36ab252a4973b1e244a118afb8c2c958826cc40b35295bf"
+
+[files."de/haskala/haskala-in-bildern.html"]
+bytes = 77641
+sha256 = "627ccd150cb894e56492e2765108e47663473aef0b341d025c52209767f027a7"
+
+[files."de/haskala/haskala-in-bildern/portrait-isaac-daniel-itzig.html"]
+bytes = 83053
+sha256 = "f624218b303ba522b659419e5f32d5ce79a78afc2782f19666a2b92412bb3abf"
+
+[files."de/haskala/haskala-in-bildern/portrait-marcus-herz.html"]
+bytes = 84645
+sha256 = "094be4f740f015bb9962a6b1d6bc34e25bfc6fd021ff2235939a29f5089f26ae"
+
+[files."de/haskala/haskala-in-bildern/portraitherz.html"]
+bytes = 89486
+sha256 = "9ad0daa05ece7b086069f43a5bf3b677c8dfb4e6e03bbb8a7f96683b1a8eaabc"
+
+[files."de/haskala/haskala-in-bildern/portraititzigs.html"]
+bytes = 86095
+sha256 = "e478f9ad56b994463ecf2dbfa45b6cad53c2b24a29f8cbf11d9e44d2087d400c"
+
+[files."de/haskala/haskala-in-bildern/portraitlevi.html"]
+bytes = 79148
+sha256 = "86e28682fa5781ef44043394a16b47bdb37a0132489ba7f56db2005c9ce38029"
+
+[files."de/haskala/haskala-in-biographien.html"]
+bytes = 82329
+sha256 = "08dec32e1c2bfb1d641d35589555ac4489fe9d0cdcfc43f54a7983b8f55088b1"
+
+[files."de/haskala/haskala-in-biographien/alexander.html"]
+bytes = 70368
+sha256 = "2e0218f6ba97d442c044ba80f6fe0b00628fe889992398a3034755bf84dcaffc"
+
+[files."de/haskala/haskala-in-biographien/ascher.html"]
+bytes = 82434
+sha256 = "128371688addae7bad1452449546c42a4ea35478aaeffaabf282d14496274f91"
+
+[files."de/haskala/haskala-in-biographien/beer.html"]
+bytes = 76061
+sha256 = "07ad7e705325ba04ecf81d8199a48ed4bb07061f37a59a9ccaa8753e877364fb"
+
+[files."de/haskala/haskala-in-biographien/bendavid.html"]
+bytes = 88299
+sha256 = "3b1217f09670b1d6744357c66e93c031fd7dc51fc76569dddacb2f5b8a5343cd"
+
+[files."de/haskala/haskala-in-biographien/bendavid/material/bourel-bibliographie.html"]
+bytes = 76442
+sha256 = "f2e4e3e8680e63ea8920353976be05f1aa8d93b0755d43f6706f27a7605ee408"
+
+[files."de/haskala/haskala-in-biographien/bendavid/material/guttmann1917.html"]
+bytes = 213346
+sha256 = "d6102b26a1e8f65bbc7e28395bb508d0271b8d9449459f6da6b5f74a59939be5"
+
+[files."de/haskala/haskala-in-biographien/bendavid/material/quelle.html"]
+bytes = 132959
+sha256 = "53a0de57317110658a943f3bf032d984578ba053e3701c6894169d2b9b1101ae"
+
+[files."de/haskala/haskala-in-biographien/berlin.html"]
+bytes = 66790
+sha256 = "d0e9933231eb32c0bc3111a426ad5e4d4417a271db8ebcc81418405d7e7926e9"
+
+[files."de/haskala/haskala-in-biographien/bjeitteles.html"]
+bytes = 70156
+sha256 = "11b0cdaa59e07afb7c6e6b6dee4e61d0b0034bfabe88231a27c945f69a1bce69"
+
+[files."de/haskala/haskala-in-biographien/bloch.html"]
+bytes = 80853
+sha256 = "45ab9fc005d8bee7adaf440c63676312613910ad04b08e9d9b2fb672c3b419c1"
+
+[files."de/haskala/haskala-in-biographien/david-oppenheimer.html"]
+bytes = 71219
+sha256 = "38dd7e13827de46d5d51ccb67ef23806c2c83253b0b930b9797c1f28182a0e2c"
+
+[files."de/haskala/haskala-in-biographien/david-oppenheimer/frankel1917.html"]
+bytes = 88682
+sha256 = "7e78d14d7c5f16d62014493dca3732b12e0cbc4465857cd65420fc5c3dc07f65"
+
+[files."de/haskala/haskala-in-biographien/euchel.html"]
+bytes = 96308
+sha256 = "b4d29d0e0340ac922f01cf2b8ab976e71b111097adcc89ec218a747bfbc2e9c6"
+
+[files."de/haskala/haskala-in-biographien/friedlaender.html"]
+bytes = 114179
+sha256 = "6cbe05cd1e971a488dffe79c7e885aafd50a31522f21c0147a20530c109fac6e"
+
+[files."de/haskala/haskala-in-biographien/friedlaender/frankel1917.html"]
+bytes = 117635
+sha256 = "ae7f2d34a0e6410d494fcf1463a8dcf2d74451569fe3d5ba807717f31afce72b"
+
+[files."de/haskala/haskala-in-biographien/gumpertz.html"]
+bytes = 91859
+sha256 = "69d3e8c717253401c1d841318b9e1b3ff557fa7d7a88dbe6ca0e01007e039691"
+
+[files."de/haskala/haskala-in-biographien/gumpertz/briefe.html"]
+bytes = 86506
+sha256 = "9fec5ebf717b329d5b56072d0cf9aee2397c1c4ec648a1f9078caf66a1700ddf"
+
+[files."de/haskala/haskala-in-biographien/halle-wolfsohn.html"]
+bytes = 115661
+sha256 = "ff5c2c7465abf43f01e548518003d8069466f894515eacca572e7b0b2358aead"
+
+[files."de/haskala/haskala-in-biographien/henriette-herz-1.html"]
+bytes = 86099
+sha256 = "e4bcd2d356042f85e252f919ab2fd65785fd9d6ea63ed2c2b85a55ce0a7900af"
+
+[files."de/haskala/haskala-in-biographien/henriette-herz.html"]
+bytes = 85489
+sha256 = "8b3222609130de45ceb393d67112794813ce2ef85287007020eb7d14df4805f0"
+
+[files."de/haskala/haskala-in-biographien/homberg.html"]
+bytes = 72914
+sha256 = "714581b1e9d32295e7fe2ff1e1d32df0118b583e4432e53e7873670f628dc01e"
+
+[files."de/haskala/haskala-in-biographien/hwessely.html"]
+bytes = 71325
+sha256 = "a4418f8fde5e0f776d3bf04e6309986277f0f1e82d145c8a3d95cab0d40e9df5"
+
+[files."de/haskala/haskala-in-biographien/ijeitteles.html"]
+bytes = 70748
+sha256 = "b6a502f1ec6dc3b7fe8000271854f150ee2db66147a2900e4efc8667c82b1df0"
+
+[files."de/haskala/haskala-in-biographien/isaac-daniel-itzig.html"]
+bytes = 84641
+sha256 = "172ff6f6bf6932c0c7abe73265ecaebaa605e7affa7f55b64483f04affbd6d71"
+
+[files."de/haskala/haskala-in-biographien/isaac-daniel-itzig/bibliographie.html"]
+bytes = 72997
+sha256 = "8c30055972db01840d6a46357ae929dd4f1b7970e2f7b0974352df2a63c8bc5d"
+
+[files."de/haskala/haskala-in-biographien/isaac-daniel-itzig/das-itzig-palais.html"]
+bytes = 69314
+sha256 = "362e73deaabfd0ce4bc6b39d30cf9fe8ad25ee10017c13be291a64120d9c429f"
+
+[files."de/haskala/haskala-in-biographien/isaac-daniel-itzig/naturalisationspatent.html"]
+bytes = 77718
+sha256 = "ee2e66332240ca0118635b732b9b51baa1be6ef04a07956b971480a5e81ef1e6"
+
+[files."de/haskala/haskala-in-biographien/kuh.html"]
+bytes = 70929
+sha256 = "623ca8091cc9827418f2b5aa22b18eab5a584b3570d1879c0e990eec336c3b08"
+
+[files."de/haskala/haskala-in-biographien/levi-1.html"]
+bytes = 77055
+sha256 = "ada41c22618462d1a7920be618c9a01c46c6ae1d1513e8accb679afdbce3f1ad"
+
+[files."de/haskala/haskala-in-biographien/levi-1/bibliographie.html"]
+bytes = 103363
+sha256 = "14d9ac20c68022ff062d61031caf6d5cd181d2634bc14e68c6caa8ab38df54ee"
+
+[files."de/haskala/haskala-in-biographien/levi.html"]
+bytes = 84365
+sha256 = "b4eb51015c27cf830f1b0fae778ba96aabd02ee5a72876dc42ce7d03e1e93c26"
+
+[files."de/haskala/haskala-in-biographien/maimon.html"]
+bytes = 71409
+sha256 = "4a17c48365c082854f3d7752327d8fe31fdf0659aa296327b30c91dba21aee3a"
+
+[files."de/haskala/haskala-in-biographien/mendel-breslau.html"]
+bytes = 66893
+sha256 = "92d54d2768b9e831cdfa92e562c2d0ef8cb8f9a948939bd120e34ae363194f1d"
+
+[files."de/haskala/haskala-in-biographien/mendelssohn.html"]
+bytes = 101158
+sha256 = "33eec46408171113cb93e1d561da4d92fd32146035571541bf36df3ac0ef1442"
+
+[files."de/haskala/haskala-in-biographien/mherz.html"]
+bytes = 94847
+sha256 = "9450aa77f18eeaaf8a473c57af62699ce12b8740ada85d1fff7a1480b0017cb4"
+
+[files."de/haskala/haskala-in-biographien/moses-hirschel.html"]
+bytes = 98612
+sha256 = "93a8b075d07fe020191123f3174566ee83ce9179c2ce904951af2a4b6c06bd24"
+
+[files."de/haskala/haskala-in-biographien/mwessely.html"]
+bytes = 67934
+sha256 = "e387118d3e7ca04d53108b9a5aa2547fb3ff0d9b73d3421ed0675d8c05aef144"
+
+[files."de/haskala/haskala-in-biographien/neumann.html"]
+bytes = 73563
+sha256 = "9548c6aaf3c922092d0fb26bcdc6be487cf0a4c7a949ba65d961bb54e6b77399"
+
+[files."de/haskala/haskala-in-biographien/philipson.html"]
+bytes = 89814
+sha256 = "93bf80b6a8d04869010ce2803bf5025bc19990d1be9b82705deefb9b237a1480"
+
+[files."de/haskala/haskala-in-biographien/sabattia-j-wolff.html"]
+bytes = 106478
+sha256 = "2b80e077a4cf41813064bc3feb82b20d1b55f8de26e6092f6248aabd49eea36e"
+
+[files."de/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken.html"]
+bytes = 137815
+sha256 = "8b6efaa80c35811e1f00e784629030c92da2d40ed7c4cfa737b1b12d44d808a6"
+
+[files."de/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken/quellenkommentar.html"]
+bytes = 81329
+sha256 = "0326f9c7d2b962eed7a64d555bdbf28f608668a5ebf362d5924e144fa587f54f"
+
+[files."de/haskala/haskala-in-biographien/salomon-pappenheim.html"]
+bytes = 71613
+sha256 = "f494388f486ad04f4614b5682eb4491c36435488711d7d943ce83ba30adb50fc"
+
+[files."de/haskala/haskala-in-biographien/satanow.html"]
+bytes = 70076
+sha256 = "da0f014255460aaaaab6b02a71eb31f74e865907d3a064ba9cb0173a98af7fe4"
+
+[files."de/haskala/haskala-in-biographien/ulmann.html"]
+bytes = 83679
+sha256 = "a89bb17e9541bdf165079aa390442f72c785f04014cc3f5be1d22c240290686d"
+
+[files."de/haskala/haskala-in-biographien/wolf-davidsohn.html"]
+bytes = 69513
+sha256 = "bac832e2745034e6f24b36cb51fe4b4cf1e4cd3bf90e4753a9f74e822a3488ad"
+
+[files."de/haskala/haskala-in-der-forschung.html"]
+bytes = 70197
+sha256 = "860f9c6c2ac899bc5e7d48a154a16e8bf33a4b3ea5fecd2c0872415937f2c0b5"
+
+[files."de/haskala/haskala-in-der-forschung/2016-2018-dfg-haskala-im-dialog.html"]
+bytes = 73519
+sha256 = "e9174886467e8a9abfb3054a14b7cc2f88a1f0bd57ed04da322fa2e5f8429b61"
+
+[files."de/haskala/haskala-in-der-forschung/2018-mendelssohn-symposien.html"]
+bytes = 71035
+sha256 = "327860d9c3fb8a0c78d6c4efeda47900a67356545713f69914144be5154fab03"
+
+[files."de/haskala/haskala-in-der-forschung/euchel-tagung.html"]
+bytes = 90065
+sha256 = "ef80b042d3854f20abce7f0b0dcb698775b32010d78ff8c7e0844507e590812b"
+
+[files."de/haskala/haskala-in-wenigen-worten.html"]
+bytes = 70507
+sha256 = "835f4b760f4372d32ddf39519577f2ea19cd1a79705a3e8235a578c5828194c1"
+
+[files."de/haskala/impressum.html"]
+bytes = 50364
+sha256 = "8fa3203a974503f4b6d832deb1c89949d2b7bebe2710c964595e6da66c5e4488"
+
+[files."de/haskala/index.html"]
+bytes = 84047
+sha256 = "a636c67db6ca991501b9ac6217642f3e2fc589d163b05a4ce963e368d573f15a"
+
+[files."de/haskala/projektmitarbeiterinnen.html"]
+bytes = 79309
+sha256 = "4616ad1ac7ff3816bf0f65fce341d438c191efbd183706568b5ec006dde4f8cb"
+
+[files."de/haskala/projektmitarbeiterinnen/nachruf.html"]
+bytes = 70147
+sha256 = "9f9daeb9417e2165b1ffc0c636880e7e4eabd780f1a230f2741c367505a9c2bf"
+
+[files."de/haskala/sitemap.html"]
+bytes = 56968
+sha256 = "b7252526333a6566958bd2de9126b2698c2809410bfd60069157b19cdfc91eeb"
+
+[files."en/haskala/abbildungsverzeichnis.html"]
+bytes = 79670
+sha256 = "0616e1481a74bc424ac47340379d99cf6a9a8a00533255fdf7d3ebeb30117244"
+
+[files."en/haskala/haskala-im-raum/vom-dachstuben-salon-zur-synagoge.html"]
+bytes = 91674
+sha256 = "7a11976203809e6a25fd58041ebca4f624afe877ff8d36f7b0832e1920d2138d"
+
+[files."en/haskala/haskala-in-bildern.html"]
+bytes = 78153
+sha256 = "6dd10d1c5a76d0853a0e61836993b9fa287fc70b0c83750b6ac2217223545e36"
+
+[files."en/haskala/haskala-in-bildern/portrait-isaac-daniel-itzig.html"]
+bytes = 83629
+sha256 = "1b45c71f4137d7b59d6db60873fdbef95752037d725438dd07cd32040b7aa0a9"
+
+[files."en/haskala/haskala-in-bildern/portrait-marcus-herz.html"]
+bytes = 85205
+sha256 = "7bdf506519aac0678a0543de0813416e1b095a2579ebb863d1cde642e16bc071"
+
+[files."en/haskala/haskala-in-bildern/portraitherz.html"]
+bytes = 90036
+sha256 = "ea9105a1216e8aa5d76422ed55925058618aa55924bc258c9691bb9060ff1a65"
+
+[files."en/haskala/haskala-in-bildern/portraititzigs.html"]
+bytes = 86647
+sha256 = "ad7b0a1b2c014369775958d489513cc195885157f8bab9be166b75d10dd2644e"
+
+[files."en/haskala/haskala-in-bildern/portraitlevi.html"]
+bytes = 79690
+sha256 = "39d2a92ea2de7a3a17a5e6d134d5580eecb3fd22ecb38754dda742c3d1a2ce0c"
+
+[files."en/haskala/haskala-in-biographien.html"]
+bytes = 82849
+sha256 = "60021d686296ccae0ffdc3d6af2fe359b84ed84de595782ad25d61d1c2a33771"
+
+[files."en/haskala/haskala-in-biographien/alexander.html"]
+bytes = 70908
+sha256 = "9f04cb3c2086da601e5c11a17d3aec77856cebff7a562ae0f11c25c04d61c249"
+
+[files."en/haskala/haskala-in-biographien/ascher.html"]
+bytes = 82968
+sha256 = "94ab0918d51178246f0549b98d8db98e32a2ed1a3448b25b1aa2613db6717de3"
+
+[files."en/haskala/haskala-in-biographien/beer.html"]
+bytes = 76593
+sha256 = "57f37562458e3da88e133724d8f456b30446f37c1fe0bcfa9dcf9ba3ac156a2c"
+
+[files."en/haskala/haskala-in-biographien/bendavid.html"]
+bytes = 88839
+sha256 = "fed50ab777ffda6077407561203fb0bb4080a489b9011517920d17833f238167"
+
+[files."en/haskala/haskala-in-biographien/bendavid/material/bourel-bibliographie.html"]
+bytes = 77040
+sha256 = "501a8bf4eef2a418135db20ef6135c49fe3a6f47dd74fe5a0b930c6b98aaa71f"
+
+[files."en/haskala/haskala-in-biographien/bendavid/material/guttmann1917.html"]
+bytes = 213928
+sha256 = "531e256a46ec8ddcf2cf11575ac240a805451d72dd8fd9c728c7efe9c941b439"
+
+[files."en/haskala/haskala-in-biographien/bendavid/material/quelle.html"]
+bytes = 133529
+sha256 = "30a3fc28364077e5fcd4100c384da52c578540d8c7b2adb3171892be5523eb65"
+
+[files."en/haskala/haskala-in-biographien/berlin.html"]
+bytes = 67324
+sha256 = "353a733132aac2d9ca7f2c9ebfb889e0e7264cf5565feb491d3546bb9f0874c9"
+
+[files."en/haskala/haskala-in-biographien/bjeitteles.html"]
+bytes = 70698
+sha256 = "e73d965b19c3ffddc312141a0b756f7f506a206506e2ac6c7fb191d1b6f19891"
+
+[files."en/haskala/haskala-in-biographien/bloch.html"]
+bytes = 81387
+sha256 = "dc50fd4ba98ed0a0943e63e4748479dc6cd121a5b67db6e3c0ad9fb24181fc22"
+
+[files."en/haskala/haskala-in-biographien/david-oppenheimer.html"]
+bytes = 71775
+sha256 = "df18c6a9dce56b269f0bbf908a9bb9a9cfabd30064ac82e1d3d79e5b87578af2"
+
+[files."en/haskala/haskala-in-biographien/david-oppenheimer/frankel1917.html"]
+bytes = 89262
+sha256 = "ee6deffd8338d387c8d857b7515d9da155e5bca51501c7f02a6fa668c5a38611"
+
+[files."en/haskala/haskala-in-biographien/euchel.html"]
+bytes = 96842
+sha256 = "0a869452e32b6cb39cdb39ccf35ed47f463c96faeaf93b189e5d24bea60b2a6a"
+
+[files."en/haskala/haskala-in-biographien/friedlaender.html"]
+bytes = 114727
+sha256 = "497e6a9ed28b00f99801c6691fc71900229c65ac942aee73a36e9775d78586cc"
+
+[files."en/haskala/haskala-in-biographien/friedlaender/frankel1917.html"]
+bytes = 118205
+sha256 = "b1b68aee8f45c9a7897716af64615cf6600ddcba4826dc0c1bc13a69ef1dcc17"
+
+[files."en/haskala/haskala-in-biographien/gumpertz.html"]
+bytes = 92397
+sha256 = "bc734c5fed513537e0ed29b6aea0b8401fa72cbffdc115b5ba3f0146161a8f3f"
+
+[files."en/haskala/haskala-in-biographien/gumpertz/briefe.html"]
+bytes = 87058
+sha256 = "fdc314c42cc3f3dc656d536706712d56436400c2e0e766ecf7207f4b4b4759f3"
+
+[files."en/haskala/haskala-in-biographien/halle-wolfsohn.html"]
+bytes = 116211
+sha256 = "49b0d59acbf47164dd871389b94439f3afb44113e4c7b35775c723cd1e476f3c"
+
+[files."en/haskala/haskala-in-biographien/henriette-herz-1.html"]
+bytes = 86653
+sha256 = "c57cd5b1fe24146807e35e6f7412e4687f6e62a8d19393fcba54a2b32c6002da"
+
+[files."en/haskala/haskala-in-biographien/henriette-herz.html"]
+bytes = 86041
+sha256 = "b1653ff5f56d47d0bef7be9eac0fea18f01f3204679841bd2c3401989285c761"
+
+[files."en/haskala/haskala-in-biographien/homberg.html"]
+bytes = 73452
+sha256 = "34b822ff992cb4d3c057801895bef7631ac0c8bac3710c4fd3157c16b2fdf2ac"
+
+[files."en/haskala/haskala-in-biographien/hwessely.html"]
+bytes = 71865
+sha256 = "3c79bcc5807222db9240b57b8455a7dcc7f8bb1b850bc963d34b4221155848be"
+
+[files."en/haskala/haskala-in-biographien/ijeitteles.html"]
+bytes = 71290
+sha256 = "72de933ace27c258b0fe8adcd385877cbdda2cf19ead976881e3fc2f61074c10"
+
+[files."en/haskala/haskala-in-biographien/isaac-daniel-itzig.html"]
+bytes = 85201
+sha256 = "6fbe37d5ab96acfec01df843383cd674b5d0c448b9ccd655b80e6caf162e66a3"
+
+[files."en/haskala/haskala-in-biographien/isaac-daniel-itzig/bibliographie.html"]
+bytes = 73583
+sha256 = "250ed3664addbd0fa2a11d685e537ce40e8f8bb0dd0620e42307d232f53b7be6"
+
+[files."en/haskala/haskala-in-biographien/isaac-daniel-itzig/das-itzig-palais.html"]
+bytes = 69906
+sha256 = "96ddeaa1bf6d6c6c74b2feab0a4e506f222fce664f75d032de7ff0c3ccba4193"
+
+[files."en/haskala/haskala-in-biographien/isaac-daniel-itzig/naturalisationspatent.html"]
+bytes = 78320
+sha256 = "c68279d6547e989294d506c72635cfdf1912223faffa1de52ea483a2d9087107"
+
+[files."en/haskala/haskala-in-biographien/kuh.html"]
+bytes = 71457
+sha256 = "ff0d25fbdbaa3f0d856d14c0698c92721137e078c38c37bac2f135026189c8ff"
+
+[files."en/haskala/haskala-in-biographien/levi-1.html"]
+bytes = 77591
+sha256 = "a35d5ef00dd167005088ea2a40283b992426381387a72c5954209e9c35e112c8"
+
+[files."en/haskala/haskala-in-biographien/levi-1/bibliographie.html"]
+bytes = 103925
+sha256 = "9ed3ae44a5c87da8423dd3982a10cc9473d3456fb941963e18e0fc30a0527629"
+
+[files."en/haskala/haskala-in-biographien/levi.html"]
+bytes = 84897
+sha256 = "041401992fdf2da799740e0d4ba98c86858080433015bdc06fd523b84a60ac85"
+
+[files."en/haskala/haskala-in-biographien/maimon.html"]
+bytes = 71945
+sha256 = "7dae3cece24b42ed2caac3ff055c92f70ba2c33bb5ae36c666256bed93dd856e"
+
+[files."en/haskala/haskala-in-biographien/mendel-breslau.html"]
+bytes = 67443
+sha256 = "16611bb8b8e335e253a090c189ded8f83041caaa45701712a921dae961cf6ad9"
+
+[files."en/haskala/haskala-in-biographien/mendelssohn.html"]
+bytes = 101704
+sha256 = "ca0755642e342d59cae7023b055448a304a630a06587fb77f900968b89c2281f"
+
+[files."en/haskala/haskala-in-biographien/mherz.html"]
+bytes = 95379
+sha256 = "4d38aad35bd85e45f841a38876c356984ae2bc06a5f27bf1544a5aabeba49be6"
+
+[files."en/haskala/haskala-in-biographien/moses-hirschel.html"]
+bytes = 99162
+sha256 = "110a18949f829b598c61fb31c6efda92b6d6e230634fc130a4fcef392758670f"
+
+[files."en/haskala/haskala-in-biographien/mwessely.html"]
+bytes = 68472
+sha256 = "156c3fa8406ef1c12a5f2d16389fcfd1849dc884e2602e44c4cfff55c3a513c1"
+
+[files."en/haskala/haskala-in-biographien/neumann.html"]
+bytes = 74099
+sha256 = "d3c5fc4b6f19b4aa1ed9ac8f49256e7fd3a9182f341391651628a4a93f543a74"
+
+[files."en/haskala/haskala-in-biographien/philipson.html"]
+bytes = 90358
+sha256 = "c338bdf1798fdade792c28c63d760b51ae644a96f28b89deb0c8c452794b4d15"
+
+[files."en/haskala/haskala-in-biographien/sabattia-j-wolff.html"]
+bytes = 107032
+sha256 = "b97373291a7f9da519895d2471685f28f1bd03009417e7330c0cb6d246520e22"
+
+[files."en/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken.html"]
+bytes = 138413
+sha256 = "2a7dcbc9efaf0756132227d2d6c194773e626816888b0f2f3c260b2f581dae8d"
+
+[files."en/haskala/haskala-in-biographien/sabattia-j-wolff/freymuethige-gedanken/quellenkommentar.html"]
+bytes = 81961
+sha256 = "3300fca407e829f0e539161e198a412366bc45c78967f8127739fe4f0252a9cb"
+
+[files."en/haskala/haskala-in-biographien/salomon-pappenheim.html"]
+bytes = 72173
+sha256 = "63603b1b27085d95b6eca413d78b6f40312ddf2d7d722359e784eddb415c4b50"
+
+[files."en/haskala/haskala-in-biographien/satanow.html"]
+bytes = 70612
+sha256 = "cb8c0934cd08fd68b23a05795d7b537be54567111e7455c72c7fb6716249ac7e"
+
+[files."en/haskala/haskala-in-biographien/ulmann.html"]
+bytes = 84213
+sha256 = "c1a3bff7f455542b7d3c87e5bd7a42a6430359d30ff560143a2656e572432108"
+
+[files."en/haskala/haskala-in-biographien/wolf-davidsohn.html"]
+bytes = 70063
+sha256 = "8f2b33c1dbe287fabc22324e74460d0c74269b2905a70301c54fc67e32593ff5"
+
+[files."en/haskala/haskala-in-der-forschung.html"]
+bytes = 70723
+sha256 = "2b15d64e77063df4f4acd1c9a70ddd757ca73d3766a355b825e3512b466dbe62"
+
+[files."en/haskala/haskala-in-der-forschung/2016-2018-dfg-haskala-im-dialog.html"]
+bytes = 74109
+sha256 = "6fd34697c2a9a621d4acf12d628cbff7b73ccf94ca20b03b014c3d4003d58ea6"
+
+[files."en/haskala/haskala-in-der-forschung/2018-mendelssohn-symposien.html"]
+bytes = 71615
+sha256 = "05aa01f8ea15616601c291dfe775ef53588edf67673e2e3bb6e78fbf11c73d4e"
+
+[files."en/haskala/haskala-in-der-forschung/euchel-tagung.html"]
+bytes = 90617
+sha256 = "bb59d0f52cfbd2fa0a37169ace886afdd219be1f70fad6ecb717b9af15cdf4b2"
+
+[files."en/haskala/haskala-in-wenigen-worten.html"]
+bytes = 71035
+sha256 = "afb156c9ba475f1c648a166559eb9bef41bbdd00151f2f39f5149c7ec204a91e"
+
+[files."en/haskala/impressum.html"]
+bytes = 50858
+sha256 = "e3f6a2fea4d89756b6dd8472dd8d91ba644f8a1867022e6f70201e528d2c9745"
+
+[files."en/haskala/index.html"]
+bytes = 84678
+sha256 = "1a04016fdf193b81258740b71ee8b93ef4c1006dcb56230bad33d50ba11bc9b8"
+
+[files."en/haskala/projektmitarbeiterinnen.html"]
+bytes = 79893
+sha256 = "8e78883f0db8e80104a74f6d073472e19ea99df167782bea96eda05331ac354a"
+
+[files."en/haskala/projektmitarbeiterinnen/nachruf.html"]
+bytes = 70685
+sha256 = "313e996401a217bc7aec808afd6b1db270e2d07c0c8c155583337ebe075ec6e3"
+
+[files."en/haskala/sitemap.html"]
+bytes = 57336
+sha256 = "dfa291249d59668ceb2adb093a0a91d027db0cf55540703642bd7abda395b207"
+
+[files."manifest.tsv"]
+bytes = 24518
+sha256 = "191751462fc755a38efe240a80b93972080b58825f48a647b1edf838cc4ac1c9"

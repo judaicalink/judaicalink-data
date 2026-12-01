@@ -1,0 +1,57 @@
+title = "Footprints: complete harvest of the API (2026-10-19/20)"
+origin = "https://footprints.ctl.columbia.edu/api/"
+description = "Every list endpoint of the Footprints API (writtenwork, imprint, book = copy, footprint, person, place, actor, role, language, identifiertype, digitalformat), harvested 2026-10-19 by generators/footprints/harvest.py (one request per second, the framework's User-Agent), and the records that other records refer to but the paging missed, fetched one by one until 2026-10-20 (--fill; the API throttled, harvest_driver.py restarted it). pages.tar.gz: the pages (pages/<endpoint>/<page>.json) and the single records (fill/<endpoint>/<id>.json) as the API sent them; <endpoint>.jsonl.gz: the records by id, each once (assembled from both); harvest.json: per endpoint the count the API reported, the distinct ids, the pages and the records filled."
+date = "2026-10-20"
+note = "Not published: the raw answers of the API, with the names of Footprints' editors (created_by, last_modified_by), which the dataset leaves out."
+
+[files."actor.jsonl.gz"]
+bytes = 8114
+sha256 = "0fb08eb9bf724abdbdb2625f2c5da6881b0ffb896b3f900cb39a3f4baf680679"
+
+[files."book.jsonl.gz"]
+bytes = 3336676
+sha256 = "ac72a7a812ea514d5f75f9cb02a4450a6a5fd6b6cf5cd4b546d7324be91e32a6"
+
+[files."digitalformat.jsonl.gz"]
+bytes = 118
+sha256 = "c4c53054bd038ac6f13bb8757e5369d1b6da3c9269e85c7d3ae8293f8e5c91d6"
+
+[files."footprint.jsonl.gz"]
+bytes = 4625146
+sha256 = "c9f9dc2a4c109a6f23e009f2eea2f7a7f318080853a15dfcdecad90689ae2d86"
+
+[files."harvest.json"]
+bytes = 1769
+sha256 = "f50aa59eaff7e894ee3c46f47b40487bc6dcd7fa6a03abf06eb47bcc28ac8429"
+
+[files."identifiertype.jsonl.gz"]
+bytes = 341
+sha256 = "1558e7733a20a2bf33491b0831f3faf671ae09b13393736ab6941800924c9c8d"
+
+[files."imprint.jsonl.gz"]
+bytes = 1496492
+sha256 = "4aae96b8f66914b9a9c8962afa5743587a3625bd366f4bb0cacbdf067668490a"
+
+[files."language.jsonl.gz"]
+bytes = 304
+sha256 = "5b035f207c3e89367ee1c7c8555e3cd0448d7a7bf0e2615579f3904060b90e1c"
+
+[files."pages.tar.gz"]
+bytes = 11419055
+sha256 = "bb093c0bb240789c1e67ef2fe73be09442bc1a055f391c61eec1a84f08447b1e"
+
+[files."person.jsonl.gz"]
+bytes = 229694
+sha256 = "b8415cf3d231f3990ab38b8c68568f56d3ccfccf35d5dddb55da26c395737b4a"
+
+[files."place.jsonl.gz"]
+bytes = 2842
+sha256 = "4bf8a27bbb3371e3f1ecd562db654784d97fe7b296e05b37ecb86ca5a8fae492"
+
+[files."role.jsonl.gz"]
+bytes = 254
+sha256 = "8f9f90118df303d1169d164fc3edfe35d7b9cc6d37477141e84d1fcd2c51a8d5"
+
+[files."writtenwork.jsonl.gz"]
+bytes = 270746
+sha256 = "cc368b07c9a58b63c9ded6adfade9c3ea9ee442622ed50e16c80f6e844cfca77"

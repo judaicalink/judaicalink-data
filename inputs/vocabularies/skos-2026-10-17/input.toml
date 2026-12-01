@@ -1,0 +1,9 @@
+title = "SKOS core (RDF/XML)"
+origin = "https://www.w3.org/2004/02/skos/core.rdf"
+description = "The vocabulary as its publisher offers it at https://www.w3.org/2004/02/skos/core.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."skos.rdf"]
+bytes = 28966
+sha256 = "e79633b8d0564816cee8a99f5c9acf9a0e6fc7257c7209acd684ecad53a89dd6"

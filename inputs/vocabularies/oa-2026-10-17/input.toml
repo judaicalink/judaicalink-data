@@ -1,0 +1,9 @@
+title = "Web Annotation Vocabulary (Turtle)"
+origin = "https://www.w3.org/ns/oa.ttl"
+description = "The vocabulary as its publisher offers it at https://www.w3.org/ns/oa.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."oa.ttl"]
+bytes = 21632
+sha256 = "f661e37d33bf29176390101687711734a7e33a716bdecfb66b90c732373d7af5"

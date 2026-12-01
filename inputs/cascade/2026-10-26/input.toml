@@ -1,0 +1,89 @@
+title = "The cascade of the authority datasets, 2026-10-26"
+origin = "jl cascade (src/jl/cascade.py) on the stable versions of 2026-10-26 (footprints 2026-10-26 new; 2014links withdrawn), with the lookups of generators/<slug>/lookup.py: the indexes of the GND, LC, VIAF and GeoNames dumps (the inputs of those generators) and the Wikidata and Wikipedia APIs (answers cached)"
+description = "<slug>-selection.tsv.gz: the selection of each authority dataset (gnd, lc, geonames, viaf, wikidata, dbpedia; source, identifier, current identifier, reason, detail); entities.jsonl.gz, find-<P>.tsv: the Wikidata answers for the selected items; titles-<lang>.jsonl: the Wikipedia answers for the selected titles; cascade.json: rounds and sizes."
+date = "2026-10-26"
+note = "Not published: the intermediate result the authority generators read (decision 0029)."
+
+[files."articles.tsv"]
+bytes = 11
+sha256 = "2463df9324a5563371d46a8f8d18a47171d7375936fd466f04ad6f3d3249c968"
+
+[files."cascade.json"]
+bytes = 174
+sha256 = "8fe1cbd835103958a4f26e556b69961afadef12a8a825ed6aaa165c0b857974e"
+
+[files."dbpedia-selection.tsv.gz"]
+bytes = 1161625
+sha256 = "9ef96d03af430095bd2f632153ec3fd3f3e1b75418181fbcf0d2cae14f827fb5"
+
+[files."entities.jsonl.gz"]
+bytes = 11353225
+sha256 = "1bc58c37904df79b6efc92c2623cc02faaa6a41b4159b3fb1fe04269e530be0f"
+
+[files."find-P1566.rq"]
+bytes = 72
+sha256 = "bea0373ae5423bc9c3627d6c7a31ffec24654b595673d46ce545212ddf8d6e89"
+
+[files."find-P1566.tsv"]
+bytes = 413632
+sha256 = "c706f4fcba946422973719f7d473d799282849f247697779f8ce3fd5574bd5ed"
+
+[files."find-P213.rq"]
+bytes = 71
+sha256 = "3b2e24909217b803e22d5ae851faab2dedfc56a678884813e337429c3d88a5cb"
+
+[files."find-P213.tsv"]
+bytes = 3923294
+sha256 = "e4f7dca4d14f0a554aa251a52b729404e95c5ffb2d7de289422829bde6d74183"
+
+[files."find-P214.rq"]
+bytes = 71
+sha256 = "cc1f88c5d4869886e944abc211d34055fa5c110238f677aaea478b5a23a75229"
+
+[files."find-P214.tsv"]
+bytes = 4831497
+sha256 = "5f2c86c5f284d30a9f7c7e38183dd80c08d6c1b5724a13bc90bc053b52d05060"
+
+[files."find-P227.rq"]
+bytes = 71
+sha256 = "2bbe2d5532f0878518e8df4c45bd0543f4fb838f22d8dae9b448df40ba2dc507"
+
+[files."find-P227.tsv"]
+bytes = 3337714
+sha256 = "386babdd1668149981c177ced9bab3fc0529ede5ef61909e7827d1abd18f6fd9"
+
+[files."find-P244.rq"]
+bytes = 71
+sha256 = "7a41ea80f59dd09c3871a66e25d90d6c79baf3f00b31ff30899e28d3b42af360"
+
+[files."find-P244.tsv"]
+bytes = 3339687
+sha256 = "60240b1eeba00e3149924990da9057cb261b12fb65d58564a055058c98a2da62"
+
+[files."geonames-selection.tsv.gz"]
+bytes = 87495
+sha256 = "98724d475d646abf1218916851bf161efb2c88a8cceff0bdd88096ab688d4597"
+
+[files."gnd-selection.tsv.gz"]
+bytes = 1119087
+sha256 = "7b6b2ac84e82f74ab58b30b4c07108ea62e2869fa93ee8e100c89ab0cac17a8b"
+
+[files."lc-selection.tsv.gz"]
+bytes = 1219374
+sha256 = "595b1531d22e73666a6cb32add47dcfdcc30cdd31a1a7917851dc639b8415b57"
+
+[files."titles-de.jsonl"]
+bytes = 3352161
+sha256 = "3edb6d3027f3bb9058062dcb8910902d2d07306e5d904ac3abbff4405416aedb"
+
+[files."titles-en.jsonl"]
+bytes = 3787400
+sha256 = "029635bf64621e98f3ca01246669e5c927fdba8b9b783419239c28bef2b9925c"
+
+[files."viaf-selection.tsv.gz"]
+bytes = 2434295
+sha256 = "565f30cb3417e1d28b3559a90a33964000d3bdd258fdefa896d7050dc2e5aaca"
+
+[files."wikidata-selection.tsv.gz"]
+bytes = 3446268
+sha256 = "6a09cd3241ffd0448d67625d75ffc8808a2d01e6fcf3b6de6176c3e4d9d676ed"

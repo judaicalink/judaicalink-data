@@ -1,0 +1,9 @@
+title = "schema.org, current version, http namespace (Turtle)"
+origin = "https://schema.org/version/latest/schemaorg-current-http.ttl"
+description = "The vocabulary as its publisher offers it at https://schema.org/version/latest/schemaorg-current-http.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."schema.ttl"]
+bytes = 1087220
+sha256 = "62f11b228082fd5cad332734ae9566c9c93dfe2491aa8048c2954851687390db"

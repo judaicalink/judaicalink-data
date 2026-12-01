@@ -1,0 +1,9 @@
+title = "Data Quality Vocabulary (Turtle)"
+origin = "https://www.w3.org/ns/dqv.ttl"
+description = "The vocabulary as its publisher offers it at https://www.w3.org/ns/dqv.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."dqv.ttl"]
+bytes = 12246
+sha256 = "cc333223d13c663e027456ea43b15a63c1a25505bc752599953f380420573863"

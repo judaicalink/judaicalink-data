@@ -1,0 +1,53 @@
+title = "Wikidata: the items JudaicaLink reaches and their content (2026-10-18, round 1)"
+origin = "The Wikidata Query Service (https://query.wikidata.org/sparql) and the Wikidata API (https://www.wikidata.org/w/api.php, wbgetentities), asked by generators/wikidata/query.py on 2026-10-18"
+description = "As inputs:web-caches/wikidata-2026-10-16 (find-<P>.tsv, articles.tsv, entities.jsonl.gz), for the identifiers named in round 1 of the cascade of the authority datasets (query.py ; jl.authorities). Licence of the data: CC0."
+date = "2026-10-18"
+note = "Not published: answers of a third-party service, the input of the dataset wikidata (decision 0029)."
+
+[files."articles.tsv"]
+bytes = 11
+sha256 = "2463df9324a5563371d46a8f8d18a47171d7375936fd466f04ad6f3d3249c968"
+
+[files."entities.jsonl.gz"]
+bytes = 10256046
+sha256 = "b4d099ac861b324ce66f0ed9fcedffa749023c72bf43b125b4590b39ae2ad50e"
+
+[files."find-P1566.rq"]
+bytes = 72
+sha256 = "bea0373ae5423bc9c3627d6c7a31ffec24654b595673d46ce545212ddf8d6e89"
+
+[files."find-P1566.tsv"]
+bytes = 297180
+sha256 = "7dd381a342d9a34c64f1c266ed5a6df1e25ba769ecf8c7a32fa727ccad5b0b75"
+
+[files."find-P213.rq"]
+bytes = 71
+sha256 = "3b2e24909217b803e22d5ae851faab2dedfc56a678884813e337429c3d88a5cb"
+
+[files."find-P213.tsv"]
+bytes = 1976173
+sha256 = "0adb1a0e6e1b3595d36c41da4b1c4bfea45d6e66ac53b130574d0e541ec04a9f"
+
+[files."find-P214.rq"]
+bytes = 71
+sha256 = "cc1f88c5d4869886e944abc211d34055fa5c110238f677aaea478b5a23a75229"
+
+[files."find-P214.tsv"]
+bytes = 4217471
+sha256 = "98eaa01a1741c0751081dd1e264dd87a945af39f2fc2f9586973eaccea2c013c"
+
+[files."find-P227.rq"]
+bytes = 71
+sha256 = "2bbe2d5532f0878518e8df4c45bd0543f4fb838f22d8dae9b448df40ba2dc507"
+
+[files."find-P227.tsv"]
+bytes = 653998
+sha256 = "9e7cb0f8fe67b8343c7e6eab6b710efc42ec20e0c318368f52f8817bb051d976"
+
+[files."find-P244.rq"]
+bytes = 71
+sha256 = "7a41ea80f59dd09c3871a66e25d90d6c79baf3f00b31ff30899e28d3b42af360"
+
+[files."find-P244.tsv"]
+bytes = 2918026
+sha256 = "d7d503b9bc764fb188037aabcbaf455e7d2d2c9321dccf24a9eaf0f750a2ee96"

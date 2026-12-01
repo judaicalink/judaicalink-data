@@ -1,0 +1,13 @@
+title = "Wikipedia: the current articles of the titles JudaicaLink names (2026-10-18, round 1)"
+origin = "The Wikipedia API (en, de: action=query, redirects, pageprops wikibase_item), asked by generators/dbpedia/query.py on 2026-10-18"
+description = "As inputs:web-caches/dbpedia-2026-10-18, for the titles named in round 1 of the cascade (query.py --use wikidata/run-20261018T172647Z)."
+date = "2026-10-18"
+note = "Not published: answers of a third-party service, the input of the dataset dbpedia."
+
+[files."titles-de.jsonl"]
+bytes = 3184735
+sha256 = "bee753c713784d9e4a478e0def831d7d3cc3eae6e23d68652d1d671256a82371"
+
+[files."titles-en.jsonl"]
+bytes = 3636661
+sha256 = "10297f716d057bb2c5c142fb7b8926405fea00e669789762e9b059729bdc57f1"

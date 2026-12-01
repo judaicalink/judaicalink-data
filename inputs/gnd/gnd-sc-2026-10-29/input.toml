@@ -1,0 +1,9 @@
+title = "GND subject categories (GND-Systematik), SKOS"
+origin = "https://d-nb.info/standards/vocab/gnd/gnd-sc.ttl"
+description = "The GND subject categories (gnd-sc) as published by the Deutsche Nationalbibliothek, downloaded 2026-10-29. Hierarchy only through the notations (hardly any skos:narrower)."
+date = "2026-10-29"
+note = "Not published: a copy of a public source; the upper levels of the occupation hierarchy of the ICE-Map showcase."
+
+[files."gnd-sc.ttl"]
+bytes = 137454
+sha256 = "885739da9b0d5a43fe4758495c1760e941124ac89157f728a1ce830ae58b48c5"

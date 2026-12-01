@@ -1,0 +1,1329 @@
+title = "haskala.net: the archived pages (Internet Archive)"
+origin = "https://web.archive.org/web/*/haskala.net/*"
+description = "The captures of haskala.net (2003-2018, three generations of the site; the domain is parked now) in the Wayback Machine of the Internet Archive: cdx.json is the list of all captures (CDX API, 1,901 captures); for each of the 329 addresses (url keys) the latest capture with status 200 and type text/html, saved as archived (id_ form, without the archive's frame) as page-<n>.html, numbered in the order of the url keys; manifest.tsv lists n, url key, capture time, original URL, archived URL and sha256. Fetched on 2026-11-12 by generators/haskala-net/fetch.py (one request per second)."
+date = "2026-11-12"
+note = "Not published: copies of archived web pages, kept to make the dataset haskala-net reproducibly."
+
+[files."cdx.json"]
+bytes = 261410
+sha256 = "00747d34afedcd3cf95fd0af90c6313d0adfc51efe963c246b95495328c08e74"
+
+[files."manifest.tsv"]
+bytes = 106371
+sha256 = "d0da28b8b4ca31f516e56f2efd2f060aaa061e580cb24fde33649f0218567aab"
+
+[files."page-1.html"]
+bytes = 4967
+sha256 = "3a6eb6840e42dedd3b3656ae17186aee7db2e3503df28a10d0debfc61697dd82"
+
+[files."page-10.html"]
+bytes = 13636
+sha256 = "067df7d22d4d3874ae302a9704a77a17cd5a6c26f29fd93b76d9547e326e1349"
+
+[files."page-100.html"]
+bytes = 121974
+sha256 = "b650897fe48327617122ce65289ada4f3b8766d0962c64130c306ab9ce6c25a1"
+
+[files."page-101.html"]
+bytes = 121980
+sha256 = "1ec4dc3b2e20e7b3c05e6253def59f31a04e5bd3894bcfb7480f9c0c2d150930"
+
+[files."page-102.html"]
+bytes = 176249
+sha256 = "ce46d5be2fd42fde59f90cbe203b85c25b4821253a49023c03c6868571c51323"
+
+[files."page-103.html"]
+bytes = 121980
+sha256 = "5bd589e833946bb1202b39a3aaa526d77bc01247967b521f66bfad7b48a8de12"
+
+[files."page-104.html"]
+bytes = 121978
+sha256 = "b2901352b8119afd5d36b9a78aa7b3a95e7c1854b63b805c99a39c29028ba804"
+
+[files."page-105.html"]
+bytes = 121975
+sha256 = "b3bc5fef6a744fbc6e66cefb8aa6c7a11f95ae7d67e7750dd6030827d16fdcf1"
+
+[files."page-106.html"]
+bytes = 175851
+sha256 = "c4eb5c7f2e3f45a342349ebc65305064f0e74183fb48acfc60d248d7eca9c38d"
+
+[files."page-107.html"]
+bytes = 121974
+sha256 = "40711afc4dda888dcbebb8554042553da27ff8facf8befdae254c73b2f0b5d57"
+
+[files."page-108.html"]
+bytes = 121977
+sha256 = "c2859b7ce68d8a538b11f1018f1b5cd9f9996d7b5117e027eb75b3afdc3bcd9d"
+
+[files."page-109.html"]
+bytes = 121980
+sha256 = "0414523f21fa40609926b7a452130a7000ad35f243e0f2320c775f1aa98842dc"
+
+[files."page-11.html"]
+bytes = 13484
+sha256 = "ab193bfe9d5cd8f149df4641f84084a5e13c5b386b630acf6bff36d42a9731ab"
+
+[files."page-110.html"]
+bytes = 121977
+sha256 = "62d8407d9a8c11fe00b6946652f7b61b5d83e17983dcb3d45bf53be7d9fe862d"
+
+[files."page-111.html"]
+bytes = 121976
+sha256 = "fc7cd23310d7103652257199a9559e1f74d25f68660e37e85fe14fde3f7de583"
+
+[files."page-112.html"]
+bytes = 121978
+sha256 = "f890d5bced30a446c510c8e4959754eb73ca551e185fdd721c09712eb2435721"
+
+[files."page-113.html"]
+bytes = 121984
+sha256 = "b88d7f316643657494103855eff8f21fdccef8aab1c522c018c479650cc6732f"
+
+[files."page-114.html"]
+bytes = 174242
+sha256 = "ab958e54361041f951211a3d7f8193bd5a445b9609057bb80c96c30bc6754c4f"
+
+[files."page-115.html"]
+bytes = 121986
+sha256 = "f09620fd760d082ab65158ae1d89e90da17286b8467637a9d28135b463bceec5"
+
+[files."page-116.html"]
+bytes = 121978
+sha256 = "2047786de240d1110a0b8c9146f6f93daba83a3a0976f667e8ea62a98de82b2d"
+
+[files."page-117.html"]
+bytes = 121981
+sha256 = "240471ed536264f03b287ceedea11819e95ad06c2ff51405c45bf6fba947a0f5"
+
+[files."page-118.html"]
+bytes = 174214
+sha256 = "34e741a81ae48d3f077d4ea99b12cb6a5eeca28ab6abdd64c238233edc088bcb"
+
+[files."page-119.html"]
+bytes = 121980
+sha256 = "a3fd4fba0e06d996a59074fb9b5169cd084bcf302caa77c7d44bee2ea6e35232"
+
+[files."page-12.html"]
+bytes = 9814
+sha256 = "8f91a3ebc34c9aba3ccedc84dc9e9853af1400f63d47970d676541ca92d6326b"
+
+[files."page-120.html"]
+bytes = 174219
+sha256 = "f18d9cd564dd614a1a6892d92ff053f21f455a15ecd2ce056d05adc26c81a401"
+
+[files."page-121.html"]
+bytes = 121976
+sha256 = "1981ff06af14f5a2c8728750875474e1a0124ef7061ae7514637a664d6bbcdb6"
+
+[files."page-122.html"]
+bytes = 120353
+sha256 = "1a98aef9664daad8329dcaaa329d9fbf86ecd119397874928822d603d091721f"
+
+[files."page-123.html"]
+bytes = 128071
+sha256 = "aeb92fd66725c47320017340112775564ab73b728e6dbcfc0f54acf8a0e5c97f"
+
+[files."page-124.html"]
+bytes = 120045
+sha256 = "eb1a47c2e897db965ae9d7283e4ea0c100d76d6cf3095649531ffa130dfbea88"
+
+[files."page-125.html"]
+bytes = 127190
+sha256 = "e4b2c8d27e583b9ef1186dc91e711ac41755b7802478ab0010e80c1b1e214267"
+
+[files."page-126.html"]
+bytes = 112231
+sha256 = "b2c9e9bfbdcc11beb3c8cdb8fe99d2ebc266f117467974230cb8440c30e4d48d"
+
+[files."page-127.html"]
+bytes = 124296
+sha256 = "874ffae35bc6a7bd2507e341a8bc03cff18358ded25db530313aefb05a27ae33"
+
+[files."page-128.html"]
+bytes = 136302
+sha256 = "625845c3cba5dffb4fc904851d21c3b48c33938d96b80f7bd51b1a1b6676950a"
+
+[files."page-129.html"]
+bytes = 138613
+sha256 = "473b2502d58be1ca6d50d0872d4f25ddff8a5971e6f0a7d32e4f4958a35332e6"
+
+[files."page-13.html"]
+bytes = 15978
+sha256 = "068ba5aabf6add670588661f9b9e09b0a5e96323e7cd289168feed8471c7442e"
+
+[files."page-130.html"]
+bytes = 120350
+sha256 = "56bb77a7d12cc23def1be7f797aa15ccdf8a8e55d9b9652575afb5f0480d3583"
+
+[files."page-131.html"]
+bytes = 127568
+sha256 = "1a87e114758cda7e02f81a761a814252ecb5cf8e9ec820de82b8050139087485"
+
+[files."page-132.html"]
+bytes = 133640
+sha256 = "2a41bd7a922c3525eac6c9984c979369b02a40747be2f446caf6bc4e7a79441e"
+
+[files."page-133.html"]
+bytes = 168611
+sha256 = "62a5e0d31ce49d980b4eeb7fb64a7152dca064e3550e28b4091484b0c08c4c38"
+
+[files."page-134.html"]
+bytes = 145045
+sha256 = "fa575ee1a346e185c3cbdeae87a5cfef2c38b91d654a745affc25986b0342621"
+
+[files."page-135.html"]
+bytes = 123513
+sha256 = "af86f1cbac91ab6fb2b7aa0dedcc881d50dc4e255cc4accf8ffa7c8ef860537d"
+
+[files."page-136.html"]
+bytes = 124757
+sha256 = "33a18c81c951a2d747f55f477166cfb09317861035451dbd4a8f57a83f04ea41"
+
+[files."page-137.html"]
+bytes = 131978
+sha256 = "7e8059d2bab793c14077b1c15f714ca9d57e4bd25085b8d8bc7374b0c5188b85"
+
+[files."page-138.html"]
+bytes = 122462
+sha256 = "0ef3b4a9dd00fde5d0681eed6cc575b86a73746169272f91b383a56ab60f0723"
+
+[files."page-139.html"]
+bytes = 119536
+sha256 = "4d6f6311bab5378627aaf4d9b2c57b9d92ea36576cbfe46626961215c49b22b0"
+
+[files."page-14.html"]
+bytes = 13519
+sha256 = "bc988ad223a4fa5482a994edfe0292237b3dc5829811cf24b4057f1772da5ac8"
+
+[files."page-140.html"]
+bytes = 121161
+sha256 = "1958df792d6fb0985962cd63bdd8665f19d03048fdbdd33ef18ac87beb26c403"
+
+[files."page-141.html"]
+bytes = 120382
+sha256 = "7b1e6bb80ce4dd743aa50c8ba40d5c689a14fe305fe931aea837cdc835e94e9d"
+
+[files."page-142.html"]
+bytes = 119649
+sha256 = "a2adf93befdacf470fd244ed069cd85b1c8dadb731bea37afff43aa7910760f4"
+
+[files."page-143.html"]
+bytes = 122392
+sha256 = "70a8c44d876097e8d8581eead8cf7abc56cdab7adec28e5fad4dd7cbcc9a6783"
+
+[files."page-144.html"]
+bytes = 122028
+sha256 = "a28bff02b4c602fd0fa25818aa3ab5b0d7885a4c04103b07a265f7a7abef02f0"
+
+[files."page-145.html"]
+bytes = 119576
+sha256 = "e2ea1c367589f8e0a2ac31229b6f0bb3534a67902e632ae0aa9908182eb54520"
+
+[files."page-146.html"]
+bytes = 125448
+sha256 = "692ec81b38499e16f157bbdd3391b8419da9fee18f19533a834e3450b4fc876c"
+
+[files."page-147.html"]
+bytes = 119504
+sha256 = "02f1a832cd9614038f33911fb0b21451cba7ece6af6fed729b4322feabea7ca9"
+
+[files."page-148.html"]
+bytes = 127784
+sha256 = "38759c50faee62e2c91c4f30b35413e95eb16e8b31148e991b397ffc49f57f5d"
+
+[files."page-149.html"]
+bytes = 120380
+sha256 = "1a68672aa5f2acfb2eaccbd972286c0912d80d048ba1b3153a3e56f182fefe5d"
+
+[files."page-15.html"]
+bytes = 10042
+sha256 = "7a44f154decbd1dcf0682e6d50fc761c7510153f2980a5985198d6f4b1e03260"
+
+[files."page-150.html"]
+bytes = 163544
+sha256 = "6082e3affcb0bec88098d99d2f27c99522e6d5c8507966be768f512a9dc93d5b"
+
+[files."page-151.html"]
+bytes = 122224
+sha256 = "835fbd5bb654d0e9f4cf34c667f21c69cd4e906df93a3f2ed4e68c010a59c516"
+
+[files."page-152.html"]
+bytes = 120688
+sha256 = "9f219e561a9fc8640377eef12e5051d5f3ce660230be036691fa2fc860b6d735"
+
+[files."page-153.html"]
+bytes = 120513
+sha256 = "3eb432d7753c5a7076a308417923c255fad14474edecda1462bd9a1ad5b15e58"
+
+[files."page-154.html"]
+bytes = 117851
+sha256 = "518eb18fbcbdca7491282634519e2186e15d70dc5de2833ae55696a5171744b3"
+
+[files."page-155.html"]
+bytes = 119491
+sha256 = "dca4352e3e3691426c381a1933dc693f2cbbbb20bef9423c46d4f9abd88bfa74"
+
+[files."page-156.html"]
+bytes = 116612
+sha256 = "649a4a18f41d921ff4c196b0cc29179f683b483555e459cfce75d45e0adcbe60"
+
+[files."page-157.html"]
+bytes = 112231
+sha256 = "0a20a2ae7e76a6d59d8192db7c80e097991770b92d323354d41e422fb0b1170b"
+
+[files."page-158.html"]
+bytes = 125528
+sha256 = "27e1bf7f16838eb3fa71e6604c7c36d4d8e9a5c041052bae36dd99f006423924"
+
+[files."page-159.html"]
+bytes = 124204
+sha256 = "25b629d2973f64daaa2bdef5158d8d7ea6751f850fb157398615da131c52b9a2"
+
+[files."page-16.html"]
+bytes = 18261
+sha256 = "c7ea92d60d570cc4401205f18223f97f1a499be3a8d1dee6053711e2a9b4fb0b"
+
+[files."page-160.html"]
+bytes = 125619
+sha256 = "0764a273c7383e9257d50baf59d26ead5ada1492d80c3ea7fa38bbfb37d5567c"
+
+[files."page-161.html"]
+bytes = 122707
+sha256 = "99a71140aab9147130944b8fa98337242a0b3253fa5584557b7d12202fcbb0be"
+
+[files."page-162.html"]
+bytes = 122567
+sha256 = "3c40a5df6977c742ecf2aeb002758e054f82e4945f11feadc948e1c1c7762f65"
+
+[files."page-163.html"]
+bytes = 117988
+sha256 = "7588315085ded87bdd2c1c1be6e8c7bd4b01edaf3c05a8de39c0343fda90e1f3"
+
+[files."page-164.html"]
+bytes = 112581
+sha256 = "35b490b4f59cc84267dca4bfa37a8f47ed083b1a8b6422196af8a848921a0876"
+
+[files."page-165.html"]
+bytes = 120727
+sha256 = "1fb205f56c2142524598b20831266389e7e734e32e2c899f4db9f4a9ac579c5d"
+
+[files."page-166.html"]
+bytes = 122075
+sha256 = "22a18b70707b5d00d3de27c9899fd5bf36afcce8fbc091f4cae87c05be720999"
+
+[files."page-167.html"]
+bytes = 120286
+sha256 = "a21221e89621fb169b98381991761bf6be4d8256c037eb32f7dfb42562cbdac1"
+
+[files."page-168.html"]
+bytes = 125613
+sha256 = "5afe7291787659bc721e852be1bd9782869cb351b3d318e0a5f7679f2ea970b2"
+
+[files."page-169.html"]
+bytes = 122161
+sha256 = "801a916c7b27216bb664f19ec6f23c16e6e1860ab1cdd2389d3a89621d34e81e"
+
+[files."page-17.html"]
+bytes = 15175
+sha256 = "62332908a0ac2c7601e4c6647db9a43f1ab1c35cb04f013fef888ca49a3bab16"
+
+[files."page-170.html"]
+bytes = 121954
+sha256 = "34b1405738f0b988bf3689a03d2107ab4c30eff55425a262784bc83c0c32a1c7"
+
+[files."page-171.html"]
+bytes = 126882
+sha256 = "29839084fd53fd35e931fa4d056ccd0b7c4934a4442c199fe33eb0111e89dc61"
+
+[files."page-172.html"]
+bytes = 117827
+sha256 = "90bf6dc007053d16c133085bc71992d2c884ccb8c701e7ed715e2545cbc13d53"
+
+[files."page-173.html"]
+bytes = 123325
+sha256 = "6474d9b52ef379760b38cbc0bd37280bd52f630c472ce01e64bb207dedbfac67"
+
+[files."page-174.html"]
+bytes = 122527
+sha256 = "d1cc1387dbe32041fac534ea04e50da6de0db24658af21399f9205527a11952b"
+
+[files."page-175.html"]
+bytes = 121063
+sha256 = "8b46f43eae3b28a12e7f12977f2ff61ad30a558be04852b2c2aad531b718e053"
+
+[files."page-176.html"]
+bytes = 140136
+sha256 = "9b85112a3acf79bc7f50d2cdeb36c12178ad1b30ec6222b90b2958cf6f81a22d"
+
+[files."page-177.html"]
+bytes = 120682
+sha256 = "b7dcf040578c8f4cf0a5202628b45395521902459e89c3a64a824e0c2893fac7"
+
+[files."page-178.html"]
+bytes = 64637
+sha256 = "b2968fc8f19186c22039fe31c4a96a76dbfb4ec816b5c2a54528a79b07111d23"
+
+[files."page-179.html"]
+bytes = 125497
+sha256 = "b4f49cae2300ecb29a5ddd620b71985bf47523509980b7c1bb19a9d6b5a488a3"
+
+[files."page-18.html"]
+bytes = 9772
+sha256 = "766316fe719c978ff34199f319d7b4f6c894a0785edeb2740c60b8f761741d0a"
+
+[files."page-180.html"]
+bytes = 131151
+sha256 = "d00c85c0138ccba41745f6f7b29014017362f6c4d013043ea9bd049000a08ba2"
+
+[files."page-181.html"]
+bytes = 160967
+sha256 = "74a75b7940b858d8f5879109f1b82bf51c5f4b1d7ccc62e3ff41fa16bb5617fd"
+
+[files."page-182.html"]
+bytes = 116958
+sha256 = "adf377f4741d7aa8c76623638d39aee4457b4e1e182cecdf2dab9d1a592bddcf"
+
+[files."page-183.html"]
+bytes = 117708
+sha256 = "c343d4f56c85bf19b24da53e985951135fbb1fe9f7796f91e5c3d23c10baeb4a"
+
+[files."page-184.html"]
+bytes = 119373
+sha256 = "8f8179f6bde6a766efebc8709fc3c4fc6fbcdab1a7f204ef007940b8e924a396"
+
+[files."page-185.html"]
+bytes = 115515
+sha256 = "3800d1d2b75bf6401b02f5315736b1f190de07bd0d4adc9a74d02a4336980a09"
+
+[files."page-186.html"]
+bytes = 120265
+sha256 = "d6693654079e7e9e53050f17c7636d677528253dfb120d51fe7b929007ac1fd4"
+
+[files."page-187.html"]
+bytes = 118091
+sha256 = "07bfc9da3e452944a44908aabcdc3889c5ba08a1dd1a6081cd77aa53977c423c"
+
+[files."page-188.html"]
+bytes = 117701
+sha256 = "f60eccdce5cbd1c426522143054f0e51aa874336642a0945d0da541de9e7715d"
+
+[files."page-189.html"]
+bytes = 67146
+sha256 = "4e346289999ba4f0d2c18869e36d9d3f2a6dfed7890f819acac6b16a3b947f39"
+
+[files."page-19.html"]
+bytes = 74001
+sha256 = "97ca505b7459c196636bee3de1ae236a96187cf2b68fd14ce6b31642b27e3784"
+
+[files."page-190.html"]
+bytes = 66268
+sha256 = "6459a791895b924da1d5eeddddd055edb4f1cf7c1e2b8ff71901b3f1f04303c9"
+
+[files."page-191.html"]
+bytes = 66290
+sha256 = "332df5edb876e8cbdb634aa2a0a0d22d50957f94d2945f48a7abc749834c94ff"
+
+[files."page-192.html"]
+bytes = 67229
+sha256 = "5cbfe13e75c4b094e9c3dff610388233ade0776cfe533e09d4af4fb9976d9992"
+
+[files."page-193.html"]
+bytes = 67195
+sha256 = "2505e950875f35ca48bf3d7953f32b2f37d3df9f1a9f4ce62f3fcf8b746452c9"
+
+[files."page-194.html"]
+bytes = 120294
+sha256 = "0c6fedb2ccd3e35d0aa68aa80a5a2686e37e19f1dc991390796a3f0b3c602f40"
+
+[files."page-195.html"]
+bytes = 119643
+sha256 = "3b9708bfcfb52885056758ad5b63df7f84ac0a31c18f409dc0577784e4ce5f1e"
+
+[files."page-196.html"]
+bytes = 56717
+sha256 = "637b6b327e4816558825b3789294701b037d4feedc2ec4a00aa8a9e917b1e55f"
+
+[files."page-197.html"]
+bytes = 43474
+sha256 = "9e6fbfbd8bb604e0e9813d8f75c19151a54c3adb12e52f74a11c6510a838c65a"
+
+[files."page-198.html"]
+bytes = 43750
+sha256 = "2112b80bee03758037003aafbb283735b9eab798056812f08a1c5664eeff2be4"
+
+[files."page-199.html"]
+bytes = 40616
+sha256 = "82a487b351803f78d9fa709fb8b1ac583b013bf7c5d142ab24f34cdc29a37e7e"
+
+[files."page-2.html"]
+bytes = 809
+sha256 = "d05e83809231c44ac9eebd064381beeed3e800832e0e9f3639a8f93447f9e76d"
+
+[files."page-20.html"]
+bytes = 18898
+sha256 = "2ccadd63b26972827e980d61ec91626bf0b10d6f46c4c3e5ef43c65b09c1247e"
+
+[files."page-200.html"]
+bytes = 41197
+sha256 = "7ad2ea249304e5d48badeeb5cba0e04f598ac61c7453936b2c2bc99a5a5179ae"
+
+[files."page-201.html"]
+bytes = 40921
+sha256 = "a5fbe9f49d491849b22ed902c8c32679189354798b8d843c65d275804870211f"
+
+[files."page-202.html"]
+bytes = 38397
+sha256 = "44a737e6487f28f62374d7b201545bd3a51e67f1e2fad48c95c61a16fbe525a6"
+
+[files."page-203.html"]
+bytes = 42532
+sha256 = "e2af2a037ce45f7d118c8161882efb190bbec8a7bf7e968e718d27f357ab1437"
+
+[files."page-204.html"]
+bytes = 42808
+sha256 = "6fea30e7c393aeba7ce33807de8a23d23340cf85db6ba519a642dbde69d6a5be"
+
+[files."page-205.html"]
+bytes = 39746
+sha256 = "ec23a6278eece508bf545ba732350dfb90ad87b9aa111b4cbb2bab1cdb1ff3f2"
+
+[files."page-206.html"]
+bytes = 47927
+sha256 = "70a850eb9be6ba87da995abb5ed605a43cb1137452075aa84f5ac0e03443673c"
+
+[files."page-207.html"]
+bytes = 39667
+sha256 = "fb63f04f9780720f72292a15c82c5cf8f97b7a46b94a423ba26842a2ad957fd5"
+
+[files."page-208.html"]
+bytes = 38162
+sha256 = "a9d454148dcd39558c43f3ce8eec3b1675e6e916b9e72bad2b91c54b894af21f"
+
+[files."page-209.html"]
+bytes = 48203
+sha256 = "fa6da1b6aab0099aa64b23bec84b38e81fa5f1df453cafa7367c496dcbf5a6b0"
+
+[files."page-21.html"]
+bytes = 126973
+sha256 = "8c6e7362fadc33c955e8c58d48a20d745ccdf1f5ad632dff90105e63b527159f"
+
+[files."page-210.html"]
+bytes = 38139
+sha256 = "0bea966892ee79d767847fef59895ac0564673bd282d5c2337884916140d1b7c"
+
+[files."page-211.html"]
+bytes = 46222
+sha256 = "13dabf78065f39f8f6d39970e2756a23f74d122fa956dae9be615302a6b9a747"
+
+[files."page-212.html"]
+bytes = 44595
+sha256 = "1c8f82edffb9c8f4c445f1432e24e7b21426d0ef8fc3f5f021db612bae6b079f"
+
+[files."page-213.html"]
+bytes = 46222
+sha256 = "8319cf417f6f2447ada57d2474bbe06c6087b51cf6b83382a8db860a29ebe57d"
+
+[files."page-214.html"]
+bytes = 38132
+sha256 = "2d7d0a3ab0be0bd04f48a20b3cdfa0596ae2b165c7fad33b2c8719702972b08f"
+
+[files."page-215.html"]
+bytes = 41252
+sha256 = "5f77b6ac464f2ba8f8b3533edc65b78f820f9c91b40946cfaed6100995804376"
+
+[files."page-216.html"]
+bytes = 41528
+sha256 = "08107df004ff7ee30755db204ca79a89bda40d292eaca2cda9469057e3e6b279"
+
+[files."page-217.html"]
+bytes = 38454
+sha256 = "f780876dccb5c92bf781aa6810cfee377a46e1490c8a58eeebab418abf1b5aa6"
+
+[files."page-218.html"]
+bytes = 43386
+sha256 = "11999ba337f4ac48596605509c9f44e40a2ccf7ee5127dd244213f3967614a3f"
+
+[files."page-219.html"]
+bytes = 43386
+sha256 = "50bc82788a1478412f64de25768456c87f8d0c3fcc23310906daef0f0ccff7a7"
+
+[files."page-22.html"]
+bytes = 147479
+sha256 = "56e41f8d222d8da89d2c97794d3fc7fc1dae2c8877723047cd97e7acc21a9f1b"
+
+[files."page-220.html"]
+bytes = 40485
+sha256 = "576bc54f4833251af1a5145abef1c693a9961281c1ced9a1d3f1f99b5608ad86"
+
+[files."page-221.html"]
+bytes = 42186
+sha256 = "d8d16279883713e3708f1d13fde0009f9e1a142b0462eb111e7567286c3d0786"
+
+[files."page-222.html"]
+bytes = 39425
+sha256 = "07498ab4e58b31ef2ff3318cc3be33bf53189488d0cb18ef9e669a466ab81568"
+
+[files."page-223.html"]
+bytes = 52057
+sha256 = "e55415658dd7b9ebfc04a0fb75b239cad0bf4d9146e9097d02591ad378c6c4ba"
+
+[files."page-224.html"]
+bytes = 52051
+sha256 = "934c10a4a192d1a7f4014d151ac246cba52f9ab836b7a14888838fb60c547377"
+
+[files."page-225.html"]
+bytes = 41223
+sha256 = "c33a3682b8ae6a4b04189c93d0308ad8d550fb210c5f4e7910f529ad43ad73b4"
+
+[files."page-226.html"]
+bytes = 38149
+sha256 = "1070b28e3fadb2394fcb8b9e5f40f89c0b74a820f50246332d2c8d719d9efac2"
+
+[files."page-227.html"]
+bytes = 13773
+sha256 = "8a6df84981675e6761bd8dbc903317b96e6d1110b30cd4e884d37a784abc7e86"
+
+[files."page-228.html"]
+bytes = 9573
+sha256 = "757daf6a76f8131de0be480c9226f576ff4e0048308c9d60f0f949ebd60f7e66"
+
+[files."page-229.html"]
+bytes = 9787
+sha256 = "b630216a1544046e064c8d7700415c2a7557ea8e9f2eb0ebc5cc4d0635853bf8"
+
+[files."page-23.html"]
+bytes = 146960
+sha256 = "d6e50621eb45d65d7633a30d5597dc29a08a0b12b5c85f4a10c8021aff394a1a"
+
+[files."page-230.html"]
+bytes = 9946
+sha256 = "07e5f0e0d72c4219691723d465304344b53e006a9f6248777ff3bfedd7ad366c"
+
+[files."page-231.html"]
+bytes = 10171
+sha256 = "5d5dc6489ef3a1d1ea3eb7e706bfd09385a9a151e884107bfa946ec23eda30d5"
+
+[files."page-232.html"]
+bytes = 9904
+sha256 = "dd8590d616b6bef25f919d63d8714a113054ecff57bc16ec0ce5e2780597c45a"
+
+[files."page-233.html"]
+bytes = 9505
+sha256 = "97b6e3061adac3a01b8acd1c041849b802593f70f3b3cc75374b5abbca8ae5d8"
+
+[files."page-234.html"]
+bytes = 9656
+sha256 = "f79d7f01b139ec432974fb1ea08849e576492781aa469ce0baf6f3f1fb1fcd4c"
+
+[files."page-235.html"]
+bytes = 9652
+sha256 = "09904173a5b52b09e740f13328f8a0886853ab774e5b6ff1ae972110fc784570"
+
+[files."page-236.html"]
+bytes = 10112
+sha256 = "33165c3c9e6f34cb79196f0611451e1ea9679d4292f7f1e4ac297aba00e6848b"
+
+[files."page-237.html"]
+bytes = 10572
+sha256 = "5e15d5231a8e1eff4ded92f8dc0ad6f8ccd8386af3774b19dbbd82a21a682991"
+
+[files."page-238.html"]
+bytes = 10252
+sha256 = "d291c9623ded7bda47083f23062dbf41270cd3ff2b76c62c5b15f833f20962b7"
+
+[files."page-239.html"]
+bytes = 10236
+sha256 = "2e5a47055bb44617814b12a3960973e1def962906655a9aaf5b4141cc75b5d00"
+
+[files."page-24.html"]
+bytes = 9382
+sha256 = "d0f1a85cc087dc564da26bed474b1f4ec56de29d3701c1d0e094f612754215b0"
+
+[files."page-240.html"]
+bytes = 9633
+sha256 = "d77338a33e22367eabd8b55a6e68a10ecf5c6812fde752fae0a9bd7e66f370c2"
+
+[files."page-241.html"]
+bytes = 10020
+sha256 = "0f19e7594b769358fcc82c1bd25ac7b4a9734cf72519bee320cc9ddcc348192f"
+
+[files."page-242.html"]
+bytes = 9763
+sha256 = "0d3089b3bdd07f681dfaf88b636359df7bb3d6350c951a364c72fc60466e721a"
+
+[files."page-243.html"]
+bytes = 11790
+sha256 = "3d7566cca3fdb08cbffeba4d4fc98d6b6b129c09342c571594d1ae8fcf892047"
+
+[files."page-244.html"]
+bytes = 10472
+sha256 = "370163f923c5740b9389088aa3eebd3e58f0b468f58a88c3370c4cf5b86ed313"
+
+[files."page-245.html"]
+bytes = 9717
+sha256 = "4f0bfaefda9c80b9092a6ede6ad4690ac11bed8d6755c70e1b4681f1259cbc04"
+
+[files."page-246.html"]
+bytes = 9651
+sha256 = "89d7a778f042e5c7d4f5e3375693ef956635d2f7b062914624f720f95ff144cf"
+
+[files."page-247.html"]
+bytes = 9770
+sha256 = "58f46f9bd289c899a1bc5fc7da93de1b739f1ee2af320dd2f856ca211b972fa8"
+
+[files."page-248.html"]
+bytes = 10299
+sha256 = "19ec336400fb72c295bea6016220584b3db0edd7d48e88f092e1160b380fb54b"
+
+[files."page-249.html"]
+bytes = 10127
+sha256 = "e53a79d450d6683d35f50c7ff88417750ff093227e5feb705be45654bda66598"
+
+[files."page-25.html"]
+bytes = 9530
+sha256 = "804fff887c0b41a46d252ceb5a8581f845598dc3d72dd221b3f13fb2130cebed"
+
+[files."page-250.html"]
+bytes = 10281
+sha256 = "17294cb4605811ee52aa133d342e95cc37d73cfcef9373b29fd03e490d3a1db8"
+
+[files."page-251.html"]
+bytes = 9804
+sha256 = "484f2a793b5c71a7ccb837ca145bfb4c782ffe1f7469e0163cec015db50b5580"
+
+[files."page-252.html"]
+bytes = 9971
+sha256 = "c30c1c47f1e34efff23c8b7e5b40f5f8b0f79da2e64a9f82ee6b552178119ec8"
+
+[files."page-253.html"]
+bytes = 10461
+sha256 = "2abe85b95e1e144dd27ba48e60f56957a0272996f55d1bea7e006a5862d09530"
+
+[files."page-254.html"]
+bytes = 10540
+sha256 = "e143df2f21814efb4aa4681ba51fd6275c1d2f8753dd6455d554a43fe4351f19"
+
+[files."page-255.html"]
+bytes = 9638
+sha256 = "68f8892a1f2df90706f796f8b8f9ab44f6de5251ccc292239655fd3c57274b6e"
+
+[files."page-256.html"]
+bytes = 9766
+sha256 = "0ed628204e640d562f5bb800ffee7a76acc0a8e9b7b50eb79ed4aea8b029bf9a"
+
+[files."page-257.html"]
+bytes = 10284
+sha256 = "46f937727d637130c548a6c9266ebcfc3c3d8eaac1eb04633076a306a64c39bd"
+
+[files."page-258.html"]
+bytes = 9711
+sha256 = "27596672298f6318b9ba3b2ce757fc6a8b0d6a49dab5d53e4f8230c6bdcdef99"
+
+[files."page-259.html"]
+bytes = 10116
+sha256 = "7d0d82928832c13c024bfcfed1b7eb70bf9cd970a80cb9d8e2ea538515d342f2"
+
+[files."page-26.html"]
+bytes = 9529
+sha256 = "0cf8a0f0799545f229d2d7656ce89b2595d16b83c55f479e4e28f4c460e81dcb"
+
+[files."page-260.html"]
+bytes = 9963
+sha256 = "8762652398a7d7c7d0e457e354307c1ce025b6a6d12b39d11b8986810907b085"
+
+[files."page-261.html"]
+bytes = 5146
+sha256 = "21aac8882e2883732d4803ed4ea9a32c93eb9ae2ed7163845c38e162f6565a22"
+
+[files."page-262.html"]
+bytes = 7779
+sha256 = "839fa8523ed05be81847ddcf6b18e5be5b23893f44a995129f6b65649426e128"
+
+[files."page-263.html"]
+bytes = 6651
+sha256 = "9312ec7bf0b0f1dc12e18845ad56cc6f814fb046759d7f710bec5f2c5fec7ce8"
+
+[files."page-264.html"]
+bytes = 7322
+sha256 = "2d7e9cd12d6138138def69e4ce853fd813fa39cd6771c07516ecf0349e74f4f6"
+
+[files."page-265.html"]
+bytes = 7960
+sha256 = "753436de2ca9e2418b10f19a5a34f4efbaecf5e8de6ad94dbed727ffe511ddc0"
+
+[files."page-266.html"]
+bytes = 7320
+sha256 = "9cd7f60c2fbab125d2c1c0c364227a2e923c50f2762f311bb1baa2bdf6ec7376"
+
+[files."page-267.html"]
+bytes = 6442
+sha256 = "0626eb4c858da59589b00a7d4a7cea1523246fd90f230f6bf8883caaed5c7e4c"
+
+[files."page-268.html"]
+bytes = 6303
+sha256 = "e35473972cf318b936398d20c5dcf039b46c4bd7c4e5c14f6c8cefb2bc766756"
+
+[files."page-269.html"]
+bytes = 13293
+sha256 = "12f8719683ffebb49beb4ffbeb8dff637d7620edbeed030ecfd466acfbd71c77"
+
+[files."page-27.html"]
+bytes = 9588
+sha256 = "ce550ecc8f113bf5cf2c64e069666dbe883ba2e4ed537e32fcac2f8a9ad58c58"
+
+[files."page-270.html"]
+bytes = 6209
+sha256 = "3ed2a1c4eec9d8e5af40b3f13edd942af8a23e7dc446045504a30077227c68df"
+
+[files."page-271.html"]
+bytes = 595
+sha256 = "9c2ccb5191e8dd15aede39cf7cf3e9161443708644cbf7f2310046b1678fce97"
+
+[files."page-272.html"]
+bytes = 5126
+sha256 = "1b6879946a7c5d8f61b8b75d15dfe8087e6053606a67ab34b2261897a07d39c6"
+
+[files."page-273.html"]
+bytes = 40320
+sha256 = "b5e85ebc7bcb243d4aeac5592b4c10e05a917920cf0a86f632fb7c10250d88e8"
+
+[files."page-274.html"]
+bytes = 6088
+sha256 = "732d3835ce8fdf41bb04147097429d74e21ad0208130029608e0afaadb9fef13"
+
+[files."page-275.html"]
+bytes = 5116
+sha256 = "0d8f49ac542e7b8752ed8b7b87862b669617e8c8a7fbfefc706933e7598658b6"
+
+[files."page-276.html"]
+bytes = 12277
+sha256 = "eaaecf7fefe4d9b786dbca629323606fd4540d8a19c23eb685e50b2deb37b4b1"
+
+[files."page-277.html"]
+bytes = 50573
+sha256 = "695c98d0c8ee688eda5bf312960b4404d62f885d0fb1fe8a8f345ef9b0bd313e"
+
+[files."page-278.html"]
+bytes = 1609
+sha256 = "2a7c3dca07832e0aeafacbc2c095e17410f0104d0b4bad7c3d3bfee1c00745c9"
+
+[files."page-279.html"]
+bytes = 144052
+sha256 = "cc3cad7d4a715166a81bf4ec73cb5217c3b9d63499f4d344af85611ddba5a000"
+
+[files."page-28.html"]
+bytes = 14790
+sha256 = "22af045f735da4372b768602ca7354f16d428e83212f4c499e9b9262908c9b81"
+
+[files."page-280.html"]
+bytes = 13591
+sha256 = "e470a67064346c09d789a6b832445b7109f8f7184da6242a04e905d50f2ac3b0"
+
+[files."page-281.html"]
+bytes = 1142
+sha256 = "bc3e840207c13b08d9770b877f3cced03b84a64d4507b74f5d5546fe8844e58f"
+
+[files."page-282.html"]
+bytes = 714
+sha256 = "11771c01a3394c279468e223674a5595e90132483e00063e592a6ce8d7822a87"
+
+[files."page-283.html"]
+bytes = 833
+sha256 = "37680688f10102392d149e0f8c4de9b1004bd66cfcea07711a5892996934039f"
+
+[files."page-284.html"]
+bytes = 4967
+sha256 = "3a6eb6840e42dedd3b3656ae17186aee7db2e3503df28a10d0debfc61697dd82"
+
+[files."page-285.html"]
+bytes = 3860
+sha256 = "dfdad7c67f804112bada66d086edf5e9787634603d3c10919e0e670c7c21ef97"
+
+[files."page-286.html"]
+bytes = 4037
+sha256 = "b81519c40c6144ba08748aae715cce39ffc1ed837e2bdc81f682d0a9e65a2bc2"
+
+[files."page-287.html"]
+bytes = 4037
+sha256 = "b81519c40c6144ba08748aae715cce39ffc1ed837e2bdc81f682d0a9e65a2bc2"
+
+[files."page-288.html"]
+bytes = 3860
+sha256 = "dfdad7c67f804112bada66d086edf5e9787634603d3c10919e0e670c7c21ef97"
+
+[files."page-289.html"]
+bytes = 4037
+sha256 = "b81519c40c6144ba08748aae715cce39ffc1ed837e2bdc81f682d0a9e65a2bc2"
+
+[files."page-29.html"]
+bytes = 13545
+sha256 = "64cf5bae7131a2cdbe57a936e554a4bba8b642e5a989bf6e27e3f51672710931"
+
+[files."page-290.html"]
+bytes = 4702
+sha256 = "315038a6407b30a3dcfcd6748b3c323c31f49156806decbdf7c2d7ba2111b1f5"
+
+[files."page-291.html"]
+bytes = 43466
+sha256 = "d68eb175ed26d3850a430b180bea6186196a3f62e21f5bcb0a28bd7f25b22cae"
+
+[files."page-292.html"]
+bytes = 4702
+sha256 = "315038a6407b30a3dcfcd6748b3c323c31f49156806decbdf7c2d7ba2111b1f5"
+
+[files."page-293.html"]
+bytes = 113602
+sha256 = "da4e97c7fbd7152a8f32c3482e67f3931bf32585436f4ed17e7c3a16f2d437cf"
+
+[files."page-294.html"]
+bytes = 1820
+sha256 = "1d503061b3b6d2ec968a90adf310762e3fbe81ee975a24b448da914648f93586"
+
+[files."page-295.html"]
+bytes = 507
+sha256 = "4847af22c80f6716c149f10ed6cc303bb68a9fc28c9afdd5d2b6f99eedd94f89"
+
+[files."page-296.html"]
+bytes = 1723
+sha256 = "c32391d3a269ef5f3baf1480c603833a642e8105302d135b0a42324efada75c6"
+
+[files."page-297.html"]
+bytes = 6588
+sha256 = "25491b598da234540fa752f073743f6db2b20d0a3a364cc057691390f3e9bfd9"
+
+[files."page-298.html"]
+bytes = 8034
+sha256 = "6505b7a8b4229ad9e82b581f8d0d97079c071ef3759a21b30fefa2249b11f60b"
+
+[files."page-299.html"]
+bytes = 6627
+sha256 = "768d53d02ec820a85e7c4e2581f61d08c14bf065e8c44ea46bc832450126b5cd"
+
+[files."page-3.html"]
+bytes = 13746
+sha256 = "8dd56d425e5f5f6487447b6d2acbba70c86c85c603ab4c6cfe8d6641dbd5bf81"
+
+[files."page-30.html"]
+bytes = 9980
+sha256 = "0e7aa6564110d439fb2b95e8a4dc2af432d1779ae8c653caf7cb965c65b03d16"
+
+[files."page-300.html"]
+bytes = 7626
+sha256 = "da6dfc567570326e07b939ba7bf19f43c400149654a9d714bf687ecdee624dbc"
+
+[files."page-301.html"]
+bytes = 6530
+sha256 = "8d01db601e4a737427709a2dc7ae4df27bf0cbbe8e6b6ab00e11bd6d0c19f00f"
+
+[files."page-302.html"]
+bytes = 6307
+sha256 = "88b6eb9f83d3230da930c3b0016c545ed0811bcfc95b0cf46d525d514d63bb7a"
+
+[files."page-303.html"]
+bytes = 7662
+sha256 = "ab9ff4b22ce451fbb87f526fa3ac5bb4d53031fd98ed94f298f83fda8217ff9e"
+
+[files."page-304.html"]
+bytes = 7903
+sha256 = "55cce602da8f098bb361c19082f55c4dbcc185f0bc8205d2175e40ab75b57cbb"
+
+[files."page-305.html"]
+bytes = 7600
+sha256 = "33468d77a25530e70cd09acd52d877073a26c551a8e2ca34e47bffd57785e589"
+
+[files."page-306.html"]
+bytes = 6568
+sha256 = "eb0cd2a67ec4aaa349d3a32310196c794c27baf92491e15fa367a0c830d50222"
+
+[files."page-307.html"]
+bytes = 7117
+sha256 = "6bcc1a136f05f677559dcd758f96ce955ac0ea94ad454ea7adff3c0dce7640e5"
+
+[files."page-308.html"]
+bytes = 14282
+sha256 = "b08152eb7bf6161ee705118c044baae3cb6e8968c308cd44dbd8795847bdbbfe"
+
+[files."page-309.html"]
+bytes = 7366
+sha256 = "260da4b6f39b1d08dffbd88b00cead79bcc40e699d194eeaf4ac3a8cace31bc3"
+
+[files."page-31.html"]
+bytes = 28949
+sha256 = "fbbfde2183997c87119ee94aaba7a84d1157f54a9a4d90ae58af26650da96bbd"
+
+[files."page-310.html"]
+bytes = 9962
+sha256 = "6ff6e20f4a09e88cfcc270091cb88c6122263f746be3eba1c28f001fba6970ed"
+
+[files."page-311.html"]
+bytes = 841
+sha256 = "2b568e5845937811affee38a43e0e854d4d455fcc513c0786e5ff7b55f9c4f7b"
+
+[files."page-312.html"]
+bytes = 772
+sha256 = "6d8e5cda5a2a81c30366aa7bfc53611e0ae22677df863931c5b0b8194b26bb8f"
+
+[files."page-313.html"]
+bytes = 7283
+sha256 = "eb38fe01096c1fc0d4d14654dddf0d049878cac01779fecb82204378528ba114"
+
+[files."page-314.html"]
+bytes = 6827
+sha256 = "b032b761e3c6a57690a581539854a572248e54981b1580d1cb803ff21e58c16e"
+
+[files."page-315.html"]
+bytes = 7909
+sha256 = "c34a604339932d1a89e16e6f43de9e69c6d08c9f0e8b505fd07d6aba17061187"
+
+[files."page-316.html"]
+bytes = 7266
+sha256 = "3c06122644d02b02cd021531e9afde08e19ee13093383e9375a05068be07bc20"
+
+[files."page-317.html"]
+bytes = 6867
+sha256 = "28041996cb8fcedbd22b38b4af2a08caa181a0941e6b1b5cfd9a3e9e1534fa73"
+
+[files."page-318.html"]
+bytes = 6394
+sha256 = "3a0f776539f326146145d56e6445974f5f1ed6596bcbf2a26ce8ca4d0f82e665"
+
+[files."page-319.html"]
+bytes = 6209
+sha256 = "6cbca20a1920031c7d861f0f0ea563c064d641d71cb6a9ff0bc1425ac6275c7d"
+
+[files."page-32.html"]
+bytes = 23160
+sha256 = "f72dc32aaf45ffc768b7eb63c2ab386888e372dec95dd5c684365581bc7dead9"
+
+[files."page-320.html"]
+bytes = 729
+sha256 = "d9ba20bd04bf46617593ce9ff49a889ddd95742c6105ccb8428d99b4e6c19faa"
+
+[files."page-321.html"]
+bytes = 17851
+sha256 = "fd5110596075c58fcd4cdc502486f616903743b13eba430ba416df36021cedf9"
+
+[files."page-322.html"]
+bytes = 1993
+sha256 = "568174722e11dd8aba7e31340303a2b7a3ee0da84ba351ab4d68a2533147b082"
+
+[files."page-323.html"]
+bytes = 422
+sha256 = "c844e0906e533628d62d993dde68465ef5cde1123158dc8123c62436e97eca39"
+
+[files."page-324.html"]
+bytes = 951
+sha256 = "1e235c5779c06433d8aa672bb56a459daf0f1c1d49d5e139f27e12186c22143a"
+
+[files."page-325.html"]
+bytes = 1058
+sha256 = "f2db3217ba65292ad32bcff4bbcba1c3f045bd680b13270cbe921c910f4266f5"
+
+[files."page-326.html"]
+bytes = 855
+sha256 = "f42c164db0ce12ba15f73ba41cc8e39decb2c239d614f82f6607f9039967c813"
+
+[files."page-327.html"]
+bytes = 3786
+sha256 = "40e5fe0aa1146cbba7532c0402556128c3b9bc9a1f548321d68065c4525c5f88"
+
+[files."page-328.html"]
+bytes = 62001
+sha256 = "4ab7c4fb4a9a67ce80c15dc49084a433ee29527accb0544aa5a408db6b454c95"
+
+[files."page-329.html"]
+bytes = 489
+sha256 = "2098b90d5c929c783ed0cddea0596dc32415f6a039c6352f3a0e8622ab10c730"
+
+[files."page-33.html"]
+bytes = 36358
+sha256 = "3d3b04efd2a27504155835546b59a5652312b8fefd746778edac0250ca762e17"
+
+[files."page-34.html"]
+bytes = 10440
+sha256 = "e7427986d00175844adbaa58efb0fd06dd9979a83c11dae2b47dde2e0b1f459f"
+
+[files."page-35.html"]
+bytes = 19721
+sha256 = "497761e4b6068da7a0a3e36c11798ce16ed53c410312b97b74655faa1f5083b5"
+
+[files."page-36.html"]
+bytes = 40975
+sha256 = "0356241c5f807261ea19238b5b812bc2776afd9fbbb95a852c335acf39c7b7d5"
+
+[files."page-37.html"]
+bytes = 54745
+sha256 = "6313e627f30e32e21803ff4a0e90cfc80e47065a821cd429e55ae3dcbbab7180"
+
+[files."page-38.html"]
+bytes = 10120
+sha256 = "c8b6bcf9685350835f63eda614051187549346b18196302831a39e59be6fcbce"
+
+[files."page-39.html"]
+bytes = 10107
+sha256 = "cdf42730d2ba41156510867b6d66aca219b23c89150abdf81b399123d200a93e"
+
+[files."page-4.html"]
+bytes = 941
+sha256 = "7e616b5703604c44073cb2eeea32917bf3980078ee4f06a3d943f6452222445b"
+
+[files."page-40.html"]
+bytes = 14596
+sha256 = "1bf92f7a367706bb7049b45a43423bf997e2206e9ff95490ce568353f8c74343"
+
+[files."page-41.html"]
+bytes = 9507
+sha256 = "9456d35c71c74a76fe2a83beb7ee4256495e9f612245802d77d1ac05976b3a4c"
+
+[files."page-42.html"]
+bytes = 9891
+sha256 = "6846fe4231d2ac36126a563cf17ea5d519a16e38384dddd1525eefb46581e4fc"
+
+[files."page-43.html"]
+bytes = 14229
+sha256 = "0124dc8ae147669ccdd18d2b153204b180f775cb86e5bbc593732f9136ed20e6"
+
+[files."page-44.html"]
+bytes = 36114
+sha256 = "57565312efa2b2cc7681c4882664c06112c4950adc7beca3aedd96edea0dd281"
+
+[files."page-45.html"]
+bytes = 9634
+sha256 = "d5a4496c4d4386a755598abc408c42de23e4d4e0b6d53c3e237813b051c2d71a"
+
+[files."page-46.html"]
+bytes = 15238
+sha256 = "110957565736677fc388e361777788a05b0f77c53d159c6efb45d0db8b4eda69"
+
+[files."page-47.html"]
+bytes = 11745
+sha256 = "ecc0f0d37ccc2b65790c4dd9ea7d97210e39e23baaf33d29f870170a6b5d4ce0"
+
+[files."page-48.html"]
+bytes = 10334
+sha256 = "eb3094c2c1a56110984a9e8c0a1c4dd8717a3ca0c40254b62961dc4f4b3fb0dd"
+
+[files."page-49.html"]
+bytes = 9591
+sha256 = "d1fcf8bdc21edf46cd72c21877050ab792a8614c6df7e85f106f7ddc7cb3e1e4"
+
+[files."page-5.html"]
+bytes = 1416
+sha256 = "237d75692d0b54b0e19a9920d24b2f33eaf3a2a94b3e2c058bb48ff8883caed8"
+
+[files."page-50.html"]
+bytes = 13376
+sha256 = "0d462a347bb2562f30d93dcbebe5cf0f3c65d7c10b59517c87ec6dfe9daa576a"
+
+[files."page-51.html"]
+bytes = 15979
+sha256 = "351295a89acc559c813277f6d2d5b223202db7c3fa0a24a71f1ae3bf7fc25922"
+
+[files."page-52.html"]
+bytes = 9525
+sha256 = "0e8c0ae9f3a192fb72ce6fef20e9ad1c38334db10aeed6571e4286d3446316fe"
+
+[files."page-53.html"]
+bytes = 16566
+sha256 = "3954bad9bfac5db25c68e380d5539276771bf4abee1fdaa505510dfa855469e4"
+
+[files."page-54.html"]
+bytes = 15839
+sha256 = "5b1d6b8ad22782684e00ec8bbae1137ed617c2ca102674b3af7fd1a99d4ca374"
+
+[files."page-55.html"]
+bytes = 9641
+sha256 = "49652e5634a45d76c01d1c55705ca093e6ec83db530dbb9dc47007b7101691d5"
+
+[files."page-56.html"]
+bytes = 9566
+sha256 = "7cc2d0b9ef451cd917e972c2621bd339c8beeb62be0e00e85feb7f6551bb05f9"
+
+[files."page-57.html"]
+bytes = 16029
+sha256 = "38cad95762b68caee8218357673af27be3a1cdda4e0e56c33124adfabc1402c7"
+
+[files."page-58.html"]
+bytes = 10173
+sha256 = "d66ed49f3f6831a6f81c9728f18e53e619776c12aba8ed2c31457b0388f0545d"
+
+[files."page-59.html"]
+bytes = 10001
+sha256 = "09ac370d0fe737a5ac87f9281f41660917f0991b2e5c53c6e01d7f7618cd40db"
+
+[files."page-6.html"]
+bytes = 9453
+sha256 = "59dc3b25a39ddafac62683b087a6a28ad50b1fbe2b131588832727bbf0e8e591"
+
+[files."page-60.html"]
+bytes = 14867
+sha256 = "7e2720f34329ebc25ebfd6a412ea507670819748179f2556522ca49db2559e6a"
+
+[files."page-61.html"]
+bytes = 10152
+sha256 = "c029d600db7f61bc92ed0f05488ef4dfbcb95aab4151ea522b32034196ead569"
+
+[files."page-62.html"]
+bytes = 24858
+sha256 = "b4e1827c6f254b3ff2b593032ba4bffbb8ffdef1f323c329189bdb42d1dce686"
+
+[files."page-63.html"]
+bytes = 25975
+sha256 = "fbd6720a3d156a9d4568a8dfbc338526409dfbf26e9d33df79a48e748dcdf8c2"
+
+[files."page-64.html"]
+bytes = 13028
+sha256 = "afcd8e4baeb73bef489dbef22322271a71f2f5eed81a449ce8f8ba190c2e5056"
+
+[files."page-65.html"]
+bytes = 9675
+sha256 = "404f8e21425109cfd6a5f2a5386893acb984eabc5e3f46f756addb96df077b13"
+
+[files."page-66.html"]
+bytes = 17934
+sha256 = "7a982a08baacf732c865072462fe9c927563200ba6163803579bfadcdf4781a4"
+
+[files."page-67.html"]
+bytes = 14193
+sha256 = "31d9dcbcdc109598378c1ce9c462e68e5ba39b855c5270ee24fd7548a8a5dd3d"
+
+[files."page-68.html"]
+bytes = 9839
+sha256 = "55a4fe6326e6ded518e5b47bad7bce90aa8ac7df61077d538eebe34a154db6ac"
+
+[files."page-69.html"]
+bytes = 10260
+sha256 = "15c630c1410ec0a2c4c35cc367c6965af1be6aa00ecf4e9b8f81817dc233e81c"
+
+[files."page-7.html"]
+bytes = 9658
+sha256 = "e0cb61c35257a8a0719be11fea0a57a758b179e6ab37507e8c40ed659fad7d23"
+
+[files."page-70.html"]
+bytes = 15436
+sha256 = "8b833d139a1c758d40760074b486898363c1f77bb5dbf06fbb647f422b273eab"
+
+[files."page-71.html"]
+bytes = 33463
+sha256 = "a04d72d99664c9de1d6f9ccdf6c31f2a0b08c133b9a3ae7ca8bc8cbe91e2c16a"
+
+[files."page-72.html"]
+bytes = 10335
+sha256 = "63b3da5eda76318940e2ee0f96073464ecdb42f3e5872d604aaf5ba3b9bb6dc0"
+
+[files."page-73.html"]
+bytes = 12177
+sha256 = "8b16d0f36d25d45f15eae3f502cf00d70bf891728627fcc022da1744e1e451ac"
+
+[files."page-74.html"]
+bytes = 10411
+sha256 = "f1f008c8c372b33873e6148b66fe90b5ecc9521f34db7d4baf1d3cd6f7412abd"
+
+[files."page-75.html"]
+bytes = 13262
+sha256 = "b5dc18f30b8073e618d145c2ffd318da382f68911b7f169e94ca0947b489e96b"
+
+[files."page-76.html"]
+bytes = 29220
+sha256 = "b04debe793afe70aecba2a187d3401f4989839265a4d9daebbff305d8776b475"
+
+[files."page-77.html"]
+bytes = 9512
+sha256 = "af92e35f84d58a21a182bbe68682e554b4416c05dd171503da2055fe00f2a71b"
+
+[files."page-78.html"]
+bytes = 11507
+sha256 = "695423d3f92c5f38ddb913fca5a947a32190ec491bf57cb3f8e799db3136dbca"
+
+[files."page-79.html"]
+bytes = 9637
+sha256 = "c24fbe1a90f01cfe0831b2678ed3e3afc054448bd0084c01e66e2a3ec5b9f080"
+
+[files."page-8.html"]
+bytes = 14678
+sha256 = "e16a52653da81981bf3df3cc0440d236cc17d137a90c08eb1f5028d2c6e76a36"
+
+[files."page-80.html"]
+bytes = 14576
+sha256 = "d242a15f4a568f47ce069bbc58ded8dd4b3d13fce021244fc5a0a51a8899761f"
+
+[files."page-81.html"]
+bytes = 24565
+sha256 = "01608dab2d668edb6cc1ace71cdf49522403dcbd00035147f64acac66a64c152"
+
+[files."page-82.html"]
+bytes = 10155
+sha256 = "a8587f55121a6f934edbb6416600450e567d1db5b49b29be25ae616d50a56b5d"
+
+[files."page-83.html"]
+bytes = 10221
+sha256 = "12eb87bbb03f691d13eb2a2758e64e4b8ed4fbcf7cd5ac6862b0153db00a5524"
+
+[files."page-84.html"]
+bytes = 11766
+sha256 = "06b224c393476392a7812cb261b84de6f741fdcf2c29e0b09fd73469eccfca87"
+
+[files."page-85.html"]
+bytes = 9582
+sha256 = "2d4e7da7447d02c43605ff517fb340fd3c753343aa8eadeb582e97572d49e168"
+
+[files."page-86.html"]
+bytes = 13472
+sha256 = "4cf847977318f75704b6beb6110cfa9d856d1e500d23213cbc53aa0c69ae215e"
+
+[files."page-87.html"]
+bytes = 9631
+sha256 = "5f5c83dc0fd998282733f69060a83ed60429c4b7dada7228d47b5fe944d24f91"
+
+[files."page-88.html"]
+bytes = 9981
+sha256 = "ad359654d68d56f23e605bcf89972fa3b1076b02ad6602eec55bdc0b9bf04bf1"
+
+[files."page-89.html"]
+bytes = 9656
+sha256 = "3806faf172019bf07ca9319ada242ed840a9904a73811b821973721a168aaa28"
+
+[files."page-9.html"]
+bytes = 14730
+sha256 = "4a9baba067394a245a72fb5635890fbbaa267577e5590ba0388eead65835e8b1"
+
+[files."page-90.html"]
+bytes = 9834
+sha256 = "44b2485f32bdb69fd2a67bdac898eb10d89e56e5701bd635e7e542697952652c"
+
+[files."page-91.html"]
+bytes = 671
+sha256 = "3b14ff75cda2051b185c544e051bd7189051716005cb2c2b59b0d548c9c88e95"
+
+[files."page-92.html"]
+bytes = 1227
+sha256 = "bd691fe799cf53e150c0120aaf43b571f8c6c447184541489522811baab58ff4"
+
+[files."page-93.html"]
+bytes = 818
+sha256 = "7a184731f0d8d910fbd7addb2264999f096bcbae63a4b3967adb95f2f4178d6e"
+
+[files."page-94.html"]
+bytes = 646
+sha256 = "322a05972b983130077ebf780e3b193477d5e356ebf47fbc7f94bb880cc45dd5"
+
+[files."page-95.html"]
+bytes = 119643
+sha256 = "349f1a721e31431e68653e11378d4b28f99698dfc09f6585495abd9001cb8c6a"
+
+[files."page-96.html"]
+bytes = 187259
+sha256 = "4010fadea6cb68a961ffd8cea48b49fa37d96ef0bd5bb2079cdeac42dbea3ece"
+
+[files."page-97.html"]
+bytes = 173098
+sha256 = "71e96b97d2104e6e3a5a889058e0985c532dd08248f494e1b3eb8582483629d1"
+
+[files."page-98.html"]
+bytes = 121974
+sha256 = "65e3d596859f44ea37df4340038ab9d59607ed7fe7c7807a6c69fcfd0026f224"
+
+[files."page-99.html"]
+bytes = 121979
+sha256 = "81cc6c4ee6399e4808a5d21fedf2fa5bd4194bf2da2f4561219390ccb12169bd"

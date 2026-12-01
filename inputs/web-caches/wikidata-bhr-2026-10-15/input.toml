@@ -1,0 +1,13 @@
+title = "Wikidata: items with a Biographisches Portal der Rabbiner ID (P10405) and their GND numbers (2026-10-15)"
+origin = "A query to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answer as tab-separated values)."
+description = "p10405.tsv: the answer to p10405.rq, every Wikidata item with a Biographisches Portal der Rabbiner ID (P10405, the BHR id of https://www.steinheim-institut.de/cgi-bin/bhr?id=$1, without leading zeros) and its GND numbers (P227), one row per item, id and GND number (1,050 rows, 1,049 items, 1,045 ids)."
+date = "2026-10-15"
+note = "Not published: answers of a third-party service, needed only to make ls-bhr-wikidata again without network access."
+
+[files."p10405.rq"]
+bytes = 119
+sha256 = "987687c1e1d592eed31e51638b300a04718081247b96a7ed9d3c61e5bcdd7782"
+
+[files."p10405.tsv"]
+bytes = 62114
+sha256 = "edd6d1b8b4cd3851c15ee6f601bcf1d4bf325c70be141fe0e3b2f8c343d79ada"

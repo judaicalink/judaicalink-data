@@ -1,0 +1,9 @@
+title = "BIBFRAME LC extensions (RDF/XML)"
+origin = "https://id.loc.gov/ontologies/bflc.rdf"
+description = "The vocabulary as its publisher offers it at https://id.loc.gov/ontologies/bflc.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."bflc.rdf"]
+bytes = 28135
+sha256 = "d396491738c56e645555e08a42827e995c3de3464b210ae6d87a5ff542cdf00e"

@@ -1,0 +1,9 @@
+title = "RDF Schema (Turtle)"
+origin = "https://www.w3.org/2000/01/rdf-schema.ttl"
+description = "The vocabulary as its publisher offers it at https://www.w3.org/2000/01/rdf-schema.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."rdfs.ttl"]
+bytes = 3790
+sha256 = "ecee3a011b7c13ea2a7e40b0a208bfe6be53d69fdd53ee035e09e9f9e5108ad6"

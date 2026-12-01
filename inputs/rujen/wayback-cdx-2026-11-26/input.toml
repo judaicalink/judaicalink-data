@@ -1,0 +1,9 @@
+title = "rujen.ru: the Wayback Machine's index of the article pages"
+origin = "https://web.archive.org/cdx/search/cdx?url=www.rujen.ru/index.php&matchType=prefix"
+description = "Every capture below www.rujen.ru/index.php (prefix, all forms and years, 2009-2026) in the CDX index of the Wayback Machine, fetched 2026-11-26 by generators/rujen/fetch_cdx.py: urlkey, timestamp, original URL, status, MIME type, digest, length, tab-separated; 94,670 captures. rujen.ru and www.rujen.ru give the same captures."
+date = "2026-11-26"
+note = "Not published as such: the dataset links the chosen capture of each article."
+
+[files."wayback-cdx.tsv.gz"]
+bytes = 4513593
+sha256 = "934db6265cf8d590bbe6435e924e6f7b9115743a6ec93ebf4dbe59f6912aa477"

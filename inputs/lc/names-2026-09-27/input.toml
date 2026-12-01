@@ -1,0 +1,13 @@
+title = "LC Name Authority File (MADS/RDF, N-Triples), 2026-09-27"
+origin = "https://id.loc.gov/download/authorities/names.madsrdf.nt.gz"
+description = "The complete LC Name Authority File (LCNAF) in MADS/RDF as N-Triples, bulk export of id.loc.gov (dcterms:issued 2026-09-27, dcterms:modified 2026-09-13 in names.madsrdf.nt.json, which is the description file of the export), downloaded 2026-10-16. One block per authority record (# BEGIN/# END comments) with its Real World Object (rwo/agents) and blank nodes. The SHA-1 stated in the description file (c56cf844…) does not match the downloaded file (37dfc78a…); the archive is intact (gzip -t). Public domain (id.loc.gov/about)."
+date = "2026-09-27"
+note = "Not published: a copy of a public source, the input of the dataset lc (decision 0029)."
+
+[files."names.madsrdf.nt.gz"]
+bytes = 7329753448
+sha256 = "c00a55fd16cfc446b114e29374403ee35ea8d42b3f332153bd5fd21d4f020e08"
+
+[files."names.madsrdf.nt.json"]
+bytes = 946
+sha256 = "0417704d094feeacbe7de52dab949cfe33c85ed6dd6a5832516cb96cac37aa0d"

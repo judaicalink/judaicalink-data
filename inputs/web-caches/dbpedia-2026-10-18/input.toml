@@ -1,0 +1,13 @@
+title = "Wikipedia: the current articles of the titles JudaicaLink names (2026-10-18)"
+origin = "The Wikipedia API (https://en.wikipedia.org/w/api.php, https://de.wikipedia.org/w/api.php: action=query, redirects, prop=pageprops wikibase_item), asked by generators/dbpedia/query.py on 2026-10-18"
+description = "titles-<lang>.jsonl: per title our data names (English 39,939, German 34,714; query.py --use gnd/run-20261018T090659Z lc/run-20261018T090659Z geonames/run-20261018T090659Z viaf/run-20261018T093134Z wikidata/run-20261018T090537Z, and the records of dbpedia-persons 2018-10-24), the normalised title, the redirect followed, the current article (title, page id) or that it is missing, and its Wikidata item. Wikipedia content is CC BY-SA; titles and page properties as given."
+date = "2026-10-18"
+note = "Not published: answers of a third-party service, the input of the dataset dbpedia (decisions 0029, 0031)."
+
+[files."titles-de.jsonl"]
+bytes = 3368583
+sha256 = "c3f47e3fd4c454a574cdd8c53eaa760128b7373b6595c595eae6c4983e714a4b"
+
+[files."titles-en.jsonl"]
+bytes = 3872953
+sha256 = "f0de3f307162824e4b73cdf0b9189ee7b8d48a10d5e18707b624ad7f6f0c1151"

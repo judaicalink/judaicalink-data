@@ -1,0 +1,9 @@
+title = "MADS/RDF (RDF/XML)"
+origin = "https://www.loc.gov/standards/mads/rdf/v1.rdf"
+description = "The vocabulary as its publisher offers it at https://www.loc.gov/standards/mads/rdf/v1.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."madsrdf.rdf"]
+bytes = 91757
+sha256 = "a05c919b7d2d45dbb2a217ff546375613e7647e6eebd5df8f17ff12466761dc1"

@@ -1,0 +1,9 @@
+title = "DCMI Metadata Terms (Turtle)"
+origin = "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl"
+description = "The vocabulary as its publisher offers it at https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."dcterms.ttl"]
+bytes = 47834
+sha256 = "13df401072dd7015bf9d75162f3e41c8138075304b7b9cc1aa1e9c16db976797"

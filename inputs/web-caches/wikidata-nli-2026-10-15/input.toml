@@ -1,0 +1,21 @@
+title = "Wikidata: items with the VIAF and LC numbers of nli-records (2026-10-15)"
+origin = "Queries to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answers as tab-separated values)"
+description = "p214.tsv: for every VIAF number linked by nli-records 2026-10-12 (182,548 numbers), the Wikidata items that state it as VIAF ID (P214), one row per number and item. p244.tsv: the same for the LC name authority numbers (P244, 54,095 numbers). The queries p214.rq and p244.rq, with VALUES_ for the numbers, were sent in batches of 4,000 by generators/ls-nli-wikidata/query.py."
+date = "2026-10-15"
+note = "Not published: answers of a third-party service, needed only to make ls-nli-wikidata again without network access."
+
+[files."p214.rq"]
+bytes = 71
+sha256 = "cc1f88c5d4869886e944abc211d34055fa5c110238f677aaea478b5a23a75229"
+
+[files."p214.tsv"]
+bytes = 918439
+sha256 = "a73eda97923bbb096eadc6d3ef42ca470f9fb1dfec50d290c6816ac85a99a9c3"
+
+[files."p244.rq"]
+bytes = 71
+sha256 = "7a41ea80f59dd09c3871a66e25d90d6c79baf3f00b31ff30899e28d3b42af360"
+
+[files."p244.tsv"]
+bytes = 653773
+sha256 = "ef0a67fa8adb33256510a1090be94612158f84808f8d95123c9ef3f5b252061d"

@@ -1,0 +1,9 @@
+title = "rujen.ru: the crawl of 2014 as RDF"
+origin = "labs VM, /data/archive/data-loading/rujen/rujen.n3 (file of 2017-02-08)"
+description = "The 2014 crawl of rujen.ru (CoffeeScript crawler 84a4b06, writer 954ac14), as loaded in 2017. Its texts equal those of the crawl of 2020 except for 10,404 broken characters (U+FFFD) in 4,252 texts; used to check that the encyclopedia did not change (2026-11-26)."
+date = "2017-02-08"
+note = "Not published: superseded by the crawl of 2020; kept as the record of the check."
+
+[files."rujen.n3"]
+bytes = 44951459
+sha256 = "4cd7371861f39f994f4b5728f2183a8041f2c2f6f4ecd0e06bc5d3b538fa9530"

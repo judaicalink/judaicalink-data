@@ -1,0 +1,9 @@
+title = "FOAF (RDF/XML)"
+origin = "http://xmlns.com/foaf/spec/index.rdf"
+description = "The vocabulary as its publisher offers it at http://xmlns.com/foaf/spec/index.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."foaf.rdf"]
+bytes = 44209
+sha256 = "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5"

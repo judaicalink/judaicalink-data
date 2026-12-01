@@ -1,0 +1,9 @@
+title = "GeoNames ontology 3.3 (RDF/XML)"
+origin = "https://www.geonames.org/ontology/ontology_v3.3.rdf"
+description = "The vocabulary as its publisher offers it at https://www.geonames.org/ontology/ontology_v3.3.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."geonames.rdf"]
+bytes = 532782
+sha256 = "dcd85810b10623520567700e4c6ab560ab9e16bd7f53387b893beee238b9f50c"

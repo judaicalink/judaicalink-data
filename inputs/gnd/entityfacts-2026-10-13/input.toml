@@ -1,0 +1,9 @@
+title = "GND EntityFacts, complete (NDJSON), 2026-10-13"
+origin = "https://data.dnb.de/opendata/authorities-gnd_entityfacts_20261013.ndjson.gz"
+description = "DNB EntityFacts for all GND entities, one JSON-LD object per line, state 2026-10-13, downloaded 2026-10-16: among others the links of each GND entity to other authority files and knowledge bases (sameAs). Licence CC0 1.0 (data.dnb.de/opendata)."
+date = "2026-10-13"
+note = "Not published: a copy of a public source, the input of the dataset gnd (decision 0029)."
+
+[files."authorities-gnd_entityfacts_20261013.ndjson.gz"]
+bytes = 1364213931
+sha256 = "52a8b26cc1fdfdaf9ac6de14e66e77d0c5f027fd4dc3f0399ec0aef5972382e8"

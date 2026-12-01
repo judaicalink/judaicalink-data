@@ -1,0 +1,13 @@
+title = "Wikidata: labels of the properties used in the dataset wikidata"
+origin = "https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels&languages=en|de"
+description = "pids.txt: the 12 properties (wdt:, wdtn:) of the wikidata run run-20261016T210958Z; properties.jsonl: their English and German labels from the Wikidata API (wbgetentities), 2026-10-17."
+date = "2026-10-17"
+note = "Not published: answers of a third-party service."
+
+[files."pids.txt"]
+bytes = 64
+sha256 = "b70da561461805b4dbf0c06430bfd34da93830b092979297ea39875db0f414a5"
+
+[files."properties.jsonl"]
+bytes = 1018
+sha256 = "36fe19b4b6fb76a785f1280827df1b01c804f8dfad1e1763db3fe75ce0f036f5"

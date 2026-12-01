@@ -1,0 +1,13 @@
+title = "GND numbers of the Freimann collection and of the authors of UB Frankfurt (2018)"
+origin = "judaicalink-generators, legacy/gnd-persons/output/Freimann-GND-03.rdf and legacy/gnd-persons/sources/tp-records_gnd-ids.csv"
+description = "Freimann-GND-03.rdf: the persons of the Freimann collection of UB Frankfurt with their GND numbers (2018-02, input of Freimann-GND-enrich.py, gnd-persons 2018-11-29). tp-records_gnd-ids.csv: the GND numbers of the person records (Tp) of UB Frankfurt, with the PPN of the record (2018-07, input of UB-gnd.py). The lists that selected these persons for gnd-persons."
+date = "2018-07-25"
+note = "Not published: inputs of the dataset gnd (its selection rules freimann and ubffm-authors)."
+
+[files."Freimann-GND-03.rdf"]
+bytes = 116362
+sha256 = "b8a3fdca63a865b3a4ac6131cfbcd363eefc8579dd192251c90b0a084b41007c"
+
+[files."tp-records_gnd-ids.csv"]
+bytes = 1361153
+sha256 = "17d5f5300c9c098f0838a637d9c64fdd271694949069da8b9a65751ec418684d"

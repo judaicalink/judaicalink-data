@@ -1,0 +1,81 @@
+title = "rujen: the English translation by Claude (2026-11-28)"
+origin = "Claude Code subagents in the workspace (2026-11-27/28): Claude Haiku 5.5 translated, Claude Sonnet 5.5 corrected the articles an automatic check flagged, normalize.py made forms uniform; reviewed by Claude Opus 5.5"
+description = "rujen-en.txt.gz: the English of all 15,729 texts of rujen 2026-11-26 (15,761 units; articles over 12,000 characters in parts <name>#N), in blocks '=== <name>' and the text, in the order of the 494 work packages; the input of rujen-translation. rujen-en-model-output.txt.gz: the same before normalize.py (headwords, cross-reference targets, name forms; log in changes.tsv, variants.tsv). unsure.tsv: the translators' notes on articles they were unsure of (garbled source, ambiguous names). review/: the blind reviews by Opus (wave one 4.1, final text 4.2 of 5; Google 2020: 1.6) and the automatic check of the final text. method/: guidelines, prompts, scripts and the workflow as used (also in generators/rujen-translation/translation/)."
+date = "2026-11-28"
+note = "Not published: the input of rujen-translation 2026-11-28; the text is published there."
+
+[files."changes.tsv"]
+bytes = 81242
+sha256 = "3d1c94241fa6a87cb79f5305824609968b2bab0a9c965e98802b6f6c7103f410"
+
+[files."method/agent-prompt.md"]
+bytes = 1351
+sha256 = "87e4901d3cdad658ef032a33499f4f32f9fecda2c8ca1bbed54f9dbc82bcf4c4"
+
+[files."method/check.py"]
+bytes = 4779
+sha256 = "02c227f3fa6f4e5a82d1dbe7fefe1bb580c11abeb8e53b10ee4fcb4e3ed76ff8"
+
+[files."method/fix-prompt.md"]
+bytes = 1475
+sha256 = "e8e9adda00f90b5bacbbd3766bb8d7db2a0a2df00e6be6842b7537ec6d216bf2"
+
+[files."method/guidelines.md"]
+bytes = 22651
+sha256 = "3a09b89abae5c98dcdbe82d9c7ae7c5b57f7c724155c9521497da69e33a74a30"
+
+[files."method/make_input.py"]
+bytes = 2134
+sha256 = "7883165d8d502e7a11db3b42a70f1604afdde4ba37d8d269cba159a3d6118862"
+
+[files."method/merge_fixes.py"]
+bytes = 888
+sha256 = "34325e9c2e44ff329c147da650ba52c0bc9817762f79272a43ade60b89ad20ce"
+
+[files."method/normalize.py"]
+bytes = 6112
+sha256 = "f41cb048f75615a35277a299b98f3109073a5f19d6e7b12f90d8549971bd1fbe"
+
+[files."method/prepare.py"]
+bytes = 2204
+sha256 = "76ad4ce667d42e4b87477f7d7ce1ece72c77534f2379d4c63b81dae3686d8769"
+
+[files."method/translit.py"]
+bytes = 929
+sha256 = "005a27aefc39a368a50f9801d8e5e4d4d9e593d316a06b3e3616775181522350"
+
+[files."method/workflow.js"]
+bytes = 2706
+sha256 = "16bb04d2faa5e41c22c1170c1b9a4fbad564ba3ef33c09ea724078c132d28e4d"
+
+[files."review/accepted-flags.txt"]
+bytes = 5435
+sha256 = "c4d29b640d5d7f1be4c255966cc8945642e24bb4f35ac2eae3a0b288d1408a50"
+
+[files."review/check-final.txt"]
+bytes = 18840
+sha256 = "64e59b933ba3fc7c6275b69886610bd0d8985640a884d619ea12a225dacb4f51"
+
+[files."review/final-review.md"]
+bytes = 8554
+sha256 = "9c04fe4af1032c48e53ad073cf7342c7e771fc70991e1b8c8515b8dd815ade78"
+
+[files."review/wave1-review.md"]
+bytes = 16759
+sha256 = "6dde64cbfd2901ab927c55cb57a3560218d00fb876dde6fdd7394fdc51214d25"
+
+[files."rujen-en-model-output.txt.gz"]
+bytes = 5002807
+sha256 = "634966f779e99ce29f8a3cc169949daed2b6adbd67e7e556d6057b63d9949860"
+
+[files."rujen-en.txt.gz"]
+bytes = 5001819
+sha256 = "3b28ff7922eee04f83fde5f473bf242000ecfa590155222d568cdc9029fec1da"
+
+[files."unsure.tsv"]
+bytes = 288395
+sha256 = "d88ef83e8ab62e9ae6115f6fe8db9997cb029bbef164a8e67880741094f5a517"
+
+[files."variants.tsv"]
+bytes = 6204
+sha256 = "566876e2907f7e060868004974799105c7a470636596bbebed8c17898cb7da31"

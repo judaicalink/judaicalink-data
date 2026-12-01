@@ -1,0 +1,29 @@
+title = "Wikidata: items of the geo-coordinates places by GeoNames ID and GND ID, with their Wikipedia articles (2026-10-15)"
+origin = "Queries to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answers as tab-separated values), made by generators/dbp-wiki-geo-linking/fetch_wikidata.py"
+description = "For the places of geo-coordinates 2026-10-12: p1566.tsv, every Wikidata item with one of their GeoNames ids as GeoNames ID (P1566), one row per id and item (2,168 rows); p227.tsv, every item with one of their GND numbers as GND ID (P227) (2,485 rows); sitelinks.tsv, the English, German and Russian Wikipedia articles of all items found (7,457 rows). The .rq files are the query templates; the VALUES were filled in batches of 300 and the rows of all batches sorted."
+date = "2026-10-15"
+note = "Not published: answers of a third-party service, needed only to make dbp-wiki-geo-linking again without network access."
+
+[files."p1566.rq"]
+bytes = 68
+sha256 = "c1e84f3a61e3084fab990dc3c7d17c3397f04990f133d088892c89d7cfb5613e"
+
+[files."p1566.tsv"]
+bytes = 111621
+sha256 = "7e627e5b8d84e45a1755baaca103229ead12aaae7aa6dad90cdca51c962b7440"
+
+[files."p227.rq"]
+bytes = 67
+sha256 = "430ecfbbca219e296025e6fb7783aedebc2f6bcb07a58cd6c9fcfbc231a85183"
+
+[files."p227.tsv"]
+bytes = 130325
+sha256 = "960a001725861c466e6e63fffd63b3bf7c368750eebc265b727365658ea7623b"
+
+[files."sitelinks.rq"]
+bytes = 208
+sha256 = "a9cb41bab99ede3d3c0f00bdec4f7754e7cefa8b82758a570a6b87a828f2b10d"
+
+[files."sitelinks.tsv"]
+bytes = 745362
+sha256 = "b90b3afe8b1f84647ed2e6ed4f60f0f8dc96554c2561c1a37756e1b37f1c7422"

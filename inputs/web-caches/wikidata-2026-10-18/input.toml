@@ -1,0 +1,53 @@
+title = "Wikidata: the items JudaicaLink reaches and their content (2026-10-18)"
+origin = "The Wikidata Query Service (https://query.wikidata.org/sparql) and the Wikidata API (https://www.wikidata.org/w/api.php, wbgetentities), asked by generators/wikidata/query.py on 2026-10-18"
+description = "As 2026-10-16, for the identifiers named by our datasets and the authority datasets of the cascade round of 2026-10-18 (query.py --use gnd/run-20261018T064314Z lc/run-20261018T064314Z viaf/run-20261018T063548Z; jl.authorities). find-<P>.rq/.tsv: the items that state an identifier our data names (P227 GND, P214 VIAF, P244 LC, P1566 GeoNames, P213 ISNI). articles.tsv: the items of the English Wikipedia articles of the DBpedia resources our data names. entities.jsonl.gz: the content of the 121,159 items found, one line per item, reduced to labels (en, de, he, mul), sitelinks (enwiki, dewiki, hewiki) and the statements of P31, P19, P20, P569, P570, P227, P214, P244, P1566, P213, P8189, P8569, P10405, P10278 (rank, value; references P248, P143, P854); a merged item with redirect, a deleted one without entity. Answers of 2026-10-16 were reused from the cache of query.py. Never P13183 or other JudaicaLink properties. Licence of the data: CC0."
+date = "2026-10-18"
+note = "Not published: answers of a third-party service, the input of the dataset wikidata (decision 0029)."
+
+[files."articles.tsv"]
+bytes = 987753
+sha256 = "0c0b0d70e9a522f8e9a3d0501ef96ca0472f601c089d1c5056e795f97db6261a"
+
+[files."entities.jsonl.gz"]
+bytes = 14738670
+sha256 = "7d474a8490c7e2bdfd33a8a02f6f5f88062151c74602cf1c043ca6b1dfd0a358"
+
+[files."find-P1566.rq"]
+bytes = 72
+sha256 = "bea0373ae5423bc9c3627d6c7a31ffec24654b595673d46ce545212ddf8d6e89"
+
+[files."find-P1566.tsv"]
+bytes = 430864
+sha256 = "0c1fa4118e653900e9bc6fd8998459ac2f718f638458799ddbdb1689ead254dd"
+
+[files."find-P213.rq"]
+bytes = 71
+sha256 = "3b2e24909217b803e22d5ae851faab2dedfc56a678884813e337429c3d88a5cb"
+
+[files."find-P213.tsv"]
+bytes = 4215155
+sha256 = "c1e8e4801a15cb5ed4e8a8d2d11ab928c03e6fa2036861a92e0c02185b5df704"
+
+[files."find-P214.rq"]
+bytes = 71
+sha256 = "cc1f88c5d4869886e944abc211d34055fa5c110238f677aaea478b5a23a75229"
+
+[files."find-P214.tsv"]
+bytes = 5599940
+sha256 = "aac46d9fdb395fdb7372d340e69945dbdd3c7dec6387fe1f220a67f7a25df793"
+
+[files."find-P227.rq"]
+bytes = 71
+sha256 = "2bbe2d5532f0878518e8df4c45bd0543f4fb838f22d8dae9b448df40ba2dc507"
+
+[files."find-P227.tsv"]
+bytes = 4834150
+sha256 = "e000e78d5246ef51b230d390727d7159de40e3e40306c5a11b902b362c576f13"
+
+[files."find-P244.rq"]
+bytes = 71
+sha256 = "7a41ea80f59dd09c3871a66e25d90d6c79baf3f00b31ff30899e28d3b42af360"
+
+[files."find-P244.tsv"]
+bytes = 3920088
+sha256 = "a0142aee31e180c3abc26946077b2914f35ae20c5a6aae453f9389574a414300"

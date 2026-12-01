@@ -1,0 +1,17 @@
+title = "Biographisches Portal der Rabbiner: BEACON and the pages of its GND numbers (2026-10-15)"
+origin = "https://www.steinheim-institut.de/daten/projekte/work3/beacon.txt and https://www.steinheim-institut.de/cgi-bin/bhr?gnd=<GND number>, fetched 2026-10-15 by generators/bhr/fetch_portal.py"
+description = "beacon.txt: the BEACON of the Biographisches Portal der Rabbiner (Steinheim-Institut), timestamp 2025-06-05, 805 GND numbers, target bhr?gnd={ID}. gnd-pages.tar.gz: for each number the portal page it leads to, unchanged (gnd/<number>.html). gnd-bhr.tsv: made from the pages by fetch_portal.py: GND number, BHR id (zero-padded, as the page gives it), heading of the page; all 805 numbers lead to a page, each to a different id."
+date = "2026-10-15"
+note = "Not published: answers of a third-party service, needed only to make bhr again without network access."
+
+[files."beacon.txt"]
+bytes = 8859
+sha256 = "636509a8c33c6bf16a78289506e0132687fb8fc796028dd4c7f911bcbb2efe46"
+
+[files."gnd-bhr.tsv"]
+bytes = 33459
+sha256 = "82d055dac7e84d0f1f1701e818fe31a7b2a3b4ddf406f2fbf15db02dd7a2a4ca"
+
+[files."gnd-pages.tar.gz"]
+bytes = 1706028
+sha256 = "fc5f2f0f80ad4c5a7b342bfc07979f0810a167dfa94c68c56a900a1d04e92369"

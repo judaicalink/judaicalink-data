@@ -1,0 +1,9 @@
+title = "Epidat: person table (tsv/epidat_persdata.tsv) at commit 61046f3"
+origin = "https://gitlab.rlp.net/epidat/data/-/blob/61046f34c3e9e898bfc0c43d27cde8dd6abbd28d/tsv/epidat_persdata.tsv"
+description = "tsv/epidat_persdata.tsv of the Epidat research data repository at commit 61046f34c3e9e898bfc0c43d27cde8dd6abbd28d (2026-08-13; the file was added in 2da218ff, 2026-01-28, 'Upload epidat_persdata v01'), downloaded 2026-10-15 through api/v4/projects/49332/repository/files/tsv%2Fepidat_persdata.tsv/raw?ref=61046f34c3e9e898bfc0c43d27cde8dd6abbd28d: 10,441 persons (UTF-8 with BOM, tab-separated, 21 columns: persid, grabid, dates of death and birth, names, childOf/spouseOf as names, gedenkbuchID, yadvashemID, comments). Same commit as epidat/data-2026-08-13. Licence CC BY 4.0 (as the repository)."
+date = "2026-08-13"
+note = "Not published: a copy of a public source, kept to make the dataset epidat reproducibly."
+
+[files."epidat_persdata.tsv"]
+bytes = 2114847
+sha256 = "ab14f304b340db1d46c64d3421398db74eec8077bd3c38b51b434c39a7aa4623"

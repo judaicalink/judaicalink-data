@@ -1,0 +1,37 @@
+title = "rujen: the GeoNames places of the articles the rules leave, judged by an LLM (2026-11-26)"
+origin = "LLM judging (Claude Opus 5.5, Claude Code agents) of the evidence made by generators/rujen-geonames/evidence.py"
+description = "The judgements behind rujen-geonames (decision 0051). First pass: four agents judged 676 articles (evidence-pass1.jsonl, made by the prototype of evidence.py: same rules, but region and district compared by the Russian names only, and the seat of a district sometimes another place of its name) by instruction.md (verdicts-pass1.jsonl, by i: 575 ids, 57 none, 44 undecidable). evidence.jsonl: the cases of evidence.py as committed (679; seat lookup fixed, region and district by all Cyrillic names). Second pass: two agents judged again 247 articles (review.jsonl: the evidence of evidence.jsonl with the first verdict) by instruction-review.md, with the rules the first judges had applied differently (only the evidence of the line, entries less than 2 km apart one place, populated before abandoned or historical, 30 km from the district seat, regions of the past): verdicts-pass2.jsonl. verdicts.jsonl: the final verdict per record (second pass where it judged, else the first; the cases of evidence.jsonl only): 560 ids, 71 none, 48 undecidable."
+date = "2026-11-26"
+note = "Not published as such: the decisions file of the dataset gives the outcome and reason for every place."
+
+[files."evidence-pass1.jsonl"]
+bytes = 798518
+sha256 = "82e9fbad7ee1904bb8bc865a7b8ce98faa2add91eef9e2e5d486bf0e7e5ee6a2"
+
+[files."evidence.jsonl"]
+bytes = 792580
+sha256 = "a825e26c54e8e162d79962cc8f40ee5a110a2f4bc518dce533f77525ac76c565"
+
+[files."instruction-review.md"]
+bytes = 2731
+sha256 = "fc91a4c8b9553449991c3f3744fa3f18bec84c616dfcc4c0414c6ce907988c3b"
+
+[files."instruction.md"]
+bytes = 2530
+sha256 = "64cae60f4fd7b3fbcc9bae84b1f673f2e32e5ce3fffc33f07ed5dcc8fb45710c"
+
+[files."review.jsonl"]
+bytes = 330134
+sha256 = "c211ae006c1a6de9f989fcb66ad937e930877501dfedda0e61b79ee99bba83e0"
+
+[files."verdicts-pass1.jsonl"]
+bytes = 65220
+sha256 = "bc4da2a79cb828524bf1c992322199a43de2050634aa281a32ebb7b4233d0959"
+
+[files."verdicts-pass2.jsonl"]
+bytes = 25425
+sha256 = "af06b5371113492b434763ea9a510294bc361002ccdb5a37547281d146ae617d"
+
+[files."verdicts.jsonl"]
+bytes = 108739
+sha256 = "131f11aff761ebcf33d7bdbbbaf48b8e7ae8c891e3150df150c6a26b849dbbba"

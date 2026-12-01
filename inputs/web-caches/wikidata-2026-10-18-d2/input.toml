@@ -1,0 +1,53 @@
+title = "Wikidata: the items JudaicaLink reaches and their content (2026-10-18, round 2)"
+origin = "The Wikidata Query Service (https://query.wikidata.org/sparql) and the Wikidata API (https://www.wikidata.org/w/api.php, wbgetentities), asked by generators/wikidata/query.py on 2026-10-18"
+description = "As inputs:web-caches/wikidata-2026-10-16 (find-<P>.tsv, articles.tsv, entities.jsonl.gz), for the identifiers named in round 2 of the cascade of the authority datasets (query.py --use dbpedia/run-20261018T172835Z --use geonames/run-20261018T174343Z --use gnd/run-20261018T174343Z --use lc/run-20261018T174343Z --use viaf/run-20261018T174343Z; jl.authorities). Licence of the data: CC0."
+date = "2026-10-18"
+note = "Not published: answers of a third-party service, the input of the dataset wikidata (decision 0029)."
+
+[files."articles.tsv"]
+bytes = 11
+sha256 = "2463df9324a5563371d46a8f8d18a47171d7375936fd466f04ad6f3d3249c968"
+
+[files."entities.jsonl.gz"]
+bytes = 10847180
+sha256 = "d1006128c89deefa0a3cb83c299662dc7892542b2585d79914776d52b50878ba"
+
+[files."find-P1566.rq"]
+bytes = 72
+sha256 = "bea0373ae5423bc9c3627d6c7a31ffec24654b595673d46ce545212ddf8d6e89"
+
+[files."find-P1566.tsv"]
+bytes = 298716
+sha256 = "9830d6501e728a52e263990f3008b86be2c82610ce4ea0d89f6a42d47fb00b39"
+
+[files."find-P213.rq"]
+bytes = 71
+sha256 = "3b2e24909217b803e22d5ae851faab2dedfc56a678884813e337429c3d88a5cb"
+
+[files."find-P213.tsv"]
+bytes = 3713712
+sha256 = "a70a69deff63d4cb2aa72d863717f70d66ece87bcecd082fabb3585027da2a95"
+
+[files."find-P214.rq"]
+bytes = 71
+sha256 = "cc1f88c5d4869886e944abc211d34055fa5c110238f677aaea478b5a23a75229"
+
+[files."find-P214.tsv"]
+bytes = 4348647
+sha256 = "d3631ccf9269d2c1505a2e2ff3868cac7dc056b551dcabfbae6ce13c678f70bf"
+
+[files."find-P227.rq"]
+bytes = 71
+sha256 = "2bbe2d5532f0878518e8df4c45bd0543f4fb838f22d8dae9b448df40ba2dc507"
+
+[files."find-P227.tsv"]
+bytes = 3100431
+sha256 = "41f97e3d059e3535d00f6d1b41625a14f92e299faa26f89177d4bf489cbcb1c2"
+
+[files."find-P244.rq"]
+bytes = 71
+sha256 = "7a41ea80f59dd09c3871a66e25d90d6c79baf3f00b31ff30899e28d3b42af360"
+
+[files."find-P244.tsv"]
+bytes = 3202458
+sha256 = "aea3e790ba23ebfbd352183eb755bd2b6549bf0545fa299d7a0886ccdf87e508"

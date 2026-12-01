@@ -1,0 +1,9 @@
+title = "Agent Relationship Ontology of the DNB (Turtle)"
+origin = "https://d-nb.info/standards/elementset/agrelon.ttl"
+description = "The vocabulary as its publisher offers it at https://d-nb.info/standards/elementset/agrelon.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."agrelon.ttl"]
+bytes = 70691
+sha256 = "b8972b372e9790a0275feaec0b4a95f9c7b4c068bfffff931cf051f34e1045ba"

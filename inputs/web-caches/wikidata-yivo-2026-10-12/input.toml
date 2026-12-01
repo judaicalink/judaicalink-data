@@ -1,0 +1,21 @@
+title = "Wikidata: items with a YIVO Encyclopedia ID (P8569) and the classes of their types (2026-10-12)"
+origin = "Two queries to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-12 (answers as tab-separated values)."
+description = "p8569.tsv: the answer to p8569.rq, every Wikidata item with a YIVO Encyclopedia of Jews in Eastern Europe ID (P8569, the article name of yivoencyclopedia.org/article.aspx/<id>) and its instance-of classes (P31), one row per item and class (1,953 rows, 1,453 items). classes-top.tsv: the answer to classes-top.rq, for the 323 classes found, which of nine upper classes they are subclasses of (P279*): geographic location Q2221906, administrative territorial entity Q56061, human settlement Q486972, organization Q43229, written work Q47461344, periodical Q1002697, creative work Q17537576, family Q8436, group of humans Q16334295."
+date = "2026-10-12"
+note = "Not published: answers of a third-party service, needed only to make ls-yivo-wikidata and record-classes again without network access."
+
+[files."classes-top.rq"]
+bytes = 4009
+sha256 = "e6e692af6cb679424f12122de447af17cdfa005af91d39d395455e6eb8e6869e"
+
+[files."classes-top.tsv"]
+bytes = 92711
+sha256 = "16ffb7bb0e78caf204126b826f385ade3f7dc6cd61cdd232a42b83f8726d149c"
+
+[files."p8569.rq"]
+bytes = 90
+sha256 = "9f0b22621f97c1f187a299372577ac4387e9a5a09ee3677a3f12133cba7fcc24"
+
+[files."p8569.tsv"]
+bytes = 188404
+sha256 = "6800f530d8af9583ab52af0bba4d3c0800db8a30c4266e4a5c30e85f3a602ded"

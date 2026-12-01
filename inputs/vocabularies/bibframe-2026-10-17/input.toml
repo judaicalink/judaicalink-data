@@ -1,0 +1,9 @@
+title = "BIBFRAME 2 (RDF/XML)"
+origin = "https://id.loc.gov/ontologies/bibframe.rdf"
+description = "The vocabulary as its publisher offers it at https://id.loc.gov/ontologies/bibframe.rdf, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."bibframe.rdf"]
+bytes = 228032
+sha256 = "bac76ca817071521f8ef6e49a71cc2044d4ff4b019e7b7fefa1f5847ec6c69ca"

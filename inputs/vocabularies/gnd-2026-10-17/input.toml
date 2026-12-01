@@ -1,0 +1,9 @@
+title = "GND Ontology (Turtle)"
+origin = "https://d-nb.info/standards/elementset/gnd.ttl"
+description = "The vocabulary as its publisher offers it at https://d-nb.info/standards/elementset/gnd.ttl, downloaded 2026-10-17, unchanged. Read for the labels of its terms (dataset judaicalink-terms)."
+date = "2026-10-17"
+note = "Not published: a copy of a public vocabulary."
+
+[files."gnd.ttl"]
+bytes = 182453
+sha256 = "5086e95a1d63ea915ee4b8f06a752284a269254b441f28ed3381167b7b0d671c"

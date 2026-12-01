@@ -1,0 +1,13 @@
+title = "Wikidata: items with an Encyclopedia of Russian Jewry ID (P10278) (2026-10-15)"
+origin = "A query to the Wikidata Query Service, https://query.wikidata.org/sparql, on 2026-10-15 (answer as tab-separated values)."
+description = "p10278.tsv: the answer to p10278.rq, every Wikidata item with an Encyclopedia of Russian Jewry ID (P10278; mostly the page id of rujen.ru, index.php?curid=<id>, sometimes the page name), one row per item and value (28 rows)."
+date = "2026-10-15"
+note = "Not published: answers of a third-party service, needed only to make ls-rujen-wikidata again without network access."
+
+[files."p10278.rq"]
+bytes = 69
+sha256 = "a0536733a70941dd92cbbdec23ae162cd221de6d298bff4814a4a87c549a3b2f"
+
+[files."p10278.tsv"]
+bytes = 1426
+sha256 = "1f7d77a5330c4400f92edde68c01a4aa81b8262bc009e84a85f8ba98277d4d27"
