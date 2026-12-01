@@ -33,9 +33,9 @@ description = "On the authority datasets of 2026-11-26."
 
   [[versions.files]]
   path = "quality-annotations-meta.ttl.gz"
-  bytes = 2577
-  sha256 = "fa87811795bd0f8753c0268abf8a9c78b753fc125befcf6d5c8fc5c043574cfe"
-  triples = 107
+  bytes = 2605
+  sha256 = "a85b69ae382ac725ca8720db91c62aede7b7613a4a809d1bfd05f78ac41030b7"
+  triples = 109
 
 [[versions]]
 version = "2026-11-11"
@@ -51,9 +51,9 @@ commit = "ab71aadc4c0349c853ae424957b2beae398541e0"
 
   [[versions.files]]
   path = "quality-annotations-meta.ttl.gz"
-  bytes = 2563
-  sha256 = "96539305cd1c6421d0b6a9bf09449dfc87f35474758504db5108fe1090dc38ed"
-  triples = 106
+  bytes = 2593
+  sha256 = "fd458340802d18f3e8def2325f3326a51c93857d2e00001f0ab40378eea42a86"
+  triples = 108
 
 [[versions]]
 version = "2026-10-12"
@@ -69,9 +69,9 @@ commit = "75c5921ff58df3ecdb3602144958f703b40e4cff"
 
   [[versions.files]]
   path = "quality-annotations-meta.ttl.gz"
-  bytes = 2735
-  sha256 = "b98e29ebf5f75471ebcc547993e13b263b847ad28bcc7ece476b718b100d11c6"
-  triples = 121
+  bytes = 2772
+  sha256 = "66fe44864dd3c76c6170006cb9cbcb608da621244358d712575b35221c1cf834"
+  triples = 123
 
 [[changelog]]
 date = "2026-11-26"

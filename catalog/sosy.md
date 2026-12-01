@@ -33,9 +33,9 @@ commit = "0e9e6a8837f89b2042d674113dd4cfcb08640034"
 
   [[versions.files]]
   path = "sosy-meta.ttl.gz"
-  bytes = 1694
-  sha256 = "955563c68f0bb1ed5aaa0f826d46983bc2860af9cd5940589eade8b10b0e34df"
-  triples = 60
+  bytes = 1853
+  sha256 = "6dc9e90480f8e36fadaf461e717d4501b1ac4bf1526e7019b79c3efdf7196284"
+  triples = 68
 
 [[versions]]
 version = "2022-07-07"
@@ -51,9 +51,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "sosy-meta.ttl.gz"
-  bytes = 1870
-  sha256 = "9083e2d4d96b96244d3160543c984517e924a1c4f34b25846a1e6944e89322be"
-  triples = 57
+  bytes = 1986
+  sha256 = "478b25c8acf3ce4bb3401893aaed35ad99921cd5051d858a11649836148fdf83"
+  triples = 65
 
 [[changelog]]
 date = "2026-12-01"

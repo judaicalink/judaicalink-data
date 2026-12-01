@@ -33,9 +33,9 @@ description = "On ep 2026-11-26: 3,328 conflicts."
 
   [[versions.files]]
   path = "conflicts-meta.ttl.gz"
-  bytes = 2407
-  sha256 = "3cf406e19583969447fd38833ae94db730014aab36dd44e50b9d0c6f18dba5ff"
-  triples = 121
+  bytes = 2440
+  sha256 = "6c4ad6f17d584f5596f260f535b26c0e9bbf7e05a96f22adecc82fbefd4e8d95"
+  triples = 123
 
 [[versions]]
 version = "2026-11-11"
@@ -51,9 +51,9 @@ commit = "9d7c7190196f44f08a3c8fca0f301225e0a67c58"
 
   [[versions.files]]
   path = "conflicts-meta.ttl.gz"
-  bytes = 2387
-  sha256 = "a2fe66f03ee4fed846cc1c6f71a7a318d7d97e2f354cf3ee53ec70f0828c2b2e"
-  triples = 120
+  bytes = 2420
+  sha256 = "7eafa300616c3947388cea2190207fa380ccc7862336d4a930b192be333a787d"
+  triples = 122
 
 [[versions]]
 version = "2026-11-10"
@@ -69,9 +69,9 @@ commit = "3724aff43da3a4a0a9e3346352774627ce97f7ee"
 
   [[versions.files]]
   path = "conflicts-meta.ttl.gz"
-  bytes = 2395
-  sha256 = "30269402c422b583f193f036526abbddfb53bf4cf0e96abc985db98d098866ca"
-  triples = 120
+  bytes = 2431
+  sha256 = "0acbab3032a7ae4f1a2868bad18f0a574ad084bd098b266c110aa0cbf18c5993"
+  triples = 122
 
 [[changelog]]
 date = "2026-11-26"

@@ -31,9 +31,9 @@ commit = "b8e227c3dc120eeabdda242096eca3683fbc2683"
 
   [[versions.files]]
   path = "cm-ocr-quality-meta.ttl.gz"
-  bytes = 2311
-  sha256 = "46a1ab6660b8972d18867922719d75b71e345729d4da4ba4d8ebcbca50474de2"
-  triples = 60
+  bytes = 2494
+  sha256 = "72a43d024fccd541d13d4e61031664980eb83a40a8d1fd815cfc6235959bbc9b"
+  triples = 77
 
 [[changelog]]
 date = "2026-10-12"

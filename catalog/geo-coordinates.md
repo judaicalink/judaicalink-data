@@ -42,9 +42,9 @@ description = "Made from 2018-08-08 with its places in the namespace geo-coordin
 
   [[versions.files]]
   path = "geo-coordinates-meta.ttl.gz"
-  bytes = 1605
-  sha256 = "296ca25a7607ff1c992596e9d1ed8687aed83ec1adfe8e5ae88f0f987389b2c6"
-  triples = 62
+  bytes = 1819
+  sha256 = "f16ae2b70da4b55e8abaed6a37b5753d98ba50fb2b7ebb757f957b76e85ea6e6"
+  triples = 72
 
 [[versions]]
 version = "2018-08-08"
@@ -60,9 +60,9 @@ description = "Data files of the catalogue state judaicalink-site 81b42a5 (the s
 
   [[versions.files]]
   path = "geo-coordinates-meta.ttl.gz"
-  bytes = 1685
-  sha256 = "efc82260bfc9a0db00ee1e137e50d3c16fd359b256904dfd4c7b237ec982a4d4"
-  triples = 59
+  bytes = 1848
+  sha256 = "2fab599990fbb43b9eaa059123e4adf6e3ced3ba89196caa533c00984fff1385"
+  triples = 68
 
 [[changelog]]
 date = "2026-12-01"
