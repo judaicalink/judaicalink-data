@@ -231,11 +231,6 @@ def check_table(r, where, value, fields, required=()):
             r.error(where, f"'{f}' must be {fields[f][1]}")
 
 
-def _edtf(v):
-    from . import datastate
-    return datastate.valid(v)
-
-
 TEXT = (is_str, "a non-empty string")
 URL = (is_url, "an http(s) URL")
 DATE = (is_date, "a date (YYYY-MM-DD...)")
@@ -260,7 +255,8 @@ VERSION = {"version": (lambda v: isinstance(v, str) and SLUG.match(v),
            "issued": DATE, "author": AUTHOR,
            "commit": (lambda v: isinstance(v, str) and re.match(r"^[0-9a-f]{7,40}$", v), "a commit hash"),
            "description": TEXT, "withdrawn": TEXT, "files": (lambda v: True, ""),
-           "data_state": (lambda v: _edtf(v), "an EDTF date or interval (YYYY[-MM[-DD]][/…], decision 0054)")}
+           "rests_on": (lambda v: is_str_list(v) and len(v) > 0,
+                        "a list of inputs:<source>/<name> and <slug>/<version> (decision 0054)")}
 
 # Dataset fields; tables and lists of tables are checked separately.
 DATASET = {
@@ -470,20 +466,31 @@ def check_version_inputs(r, cat):
 
 
 def check_data_states(r, cat):
-    """A data state by hand (0054) only where the run record gives no bases; every input it names is described."""
+    """`rests_on` (0054) only where the run record names no inputs, and it names described inputs and catalogued
+    versions; every data state can be computed."""
     from . import datastate, inputs
     states = datastate.States(cat)
     for e in cat.entries.values():
         for v in e.versions():
             vid = v.get("version")
+            where = f"{e.path.name} {e.name}/{vid}"
+            rec = states.record(e.name, vid) or {}
+            if v.get("rests_on") and rec.get("inputs"):
+                r.warn(where, "rests_on, but the run record names its inputs: remove it (decision 0054)")
+            for ref in v.get("rests_on") or []:
+                if not isinstance(ref, str):
+                    continue
+                if ref.startswith("inputs:"):
+                    if datastate.input_name(ref) is None:
+                        r.error(where, f"rests_on: {ref}: no such input")
+                elif (ov := datastate.version_ref(ref)) is None or ref.strip("/").count("/") != 1:
+                    r.error(where, f"rests_on: {ref}: give inputs:<source>/<name> or <slug>/<version>")
+                elif cat.get(ov[0]) is None or cat.get(ov[0]).version(ov[1]) is None:
+                    r.error(where, f"rests_on: {ref}: no such version")
             try:
-                derived = states.derived(e.name, vid)
-                if v.get("data_state") and derived:
-                    r.warn(f"{e.path.name} {e.name}/{vid}", "data_state by hand, but the run record names its bases: "
-                                                           "remove it (decision 0054)")
                 states.state(e.name, vid)
             except (inputs.InputError, datastate.StateError) as x:
-                r.error(f"{e.path.name} {e.name}/{vid}", f"data state: {x}")
+                r.error(where, f"data state: {x}")
 
 
 def check_vocabulary(r, cat):

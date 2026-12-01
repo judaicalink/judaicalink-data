@@ -9,6 +9,9 @@
   "identity": "linksets"
  },
  "input_overrides": [],
+ "selection": [
+  "previous"
+ ],
  "started": "2026-11-10T17:48:24Z",
  "use": {
   "geo-enriched": "2026-11-10",

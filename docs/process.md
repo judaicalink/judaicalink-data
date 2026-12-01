@@ -40,7 +40,9 @@ loaded), in the old layout in `/dumps/`; the store (`lokal/store`) goes beside i
    Give its `kind`: `external` (content from outside; `--date` is the state of the source, the day of the export,
    dump, crawl or requests) or `made` (made by us outside the framework; `--from` names what it was made from).
    Inputs the generator reads only to choose records or to keep or replace IRIs go into its `SELECTION`: they are no
-   bases of the data state ([0054](decisions/0054-data-state-from-external-inputs.md)).
+   bases of the data state ([0054](decisions/0054-data-state-from-external-inputs.md)). A version made outside the
+   framework names what it rests on in its version table, `rests_on = ["inputs:<source>/<name>", "<slug>/<version>"]`;
+   describe its sources as external inputs, also when nothing of them is on file.
 4. **Run, compare, check**: `jl generate <slug>` (a run in the build area), `jl compare` with the kept version,
    `jl show-canonical`; load into the local endpoint where useful (counts, examples, effect on the entity pages,
    dashboard). Fix and rerun until the numbers are understood. No versions while working: runs only.

@@ -326,6 +326,18 @@ def render(entry, version, files, record, stats, registry, states=None):
                 f"Input not published ({name}, {len(files)} file{'s' if len(files) != 1 else ''}, {size:,} bytes; "
                 f"named by checksum in the run record): {d.get('title', '').strip()}. {d.get('description', '').strip()} "
                 f"Origin: {d.get('origin', '').strip()}")))
+    rests_on = [] if record and record.get("inputs") else version.get("rests_on") or []
+    if states is not None and rests_on:
+        # made outside the framework: what it rests on, from the version table (0054)
+        G = IRI(f"{V}/generation") if record and record.get("mode") == "import" else None
+        names = sorted({datastate.input_name(r) for r in rests_on} - {None})
+        for n in names:
+            t.append((G, PROV.used, input_iri(n)) if G else (V, PROV.wasDerivedFrom, input_iri(n)))
+        for r in rests_on:
+            v = datastate.version_ref(r)
+            if v:
+                t.append((V, PROV.wasDerivedFrom, version_iri(*v)))
+        t += describe_inputs(names, states)
     return t
 
 

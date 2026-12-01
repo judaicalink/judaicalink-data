@@ -2,12 +2,13 @@
 
 An input of the inputs area is external (content from outside: exports, dumps, crawls, API answers, vocabularies of
 others; its date is the state of the source) or made (made by us outside the framework; it names what it was made
-from, `from`, and its date is not part of the data state). The bases of a version are found from its run record: its
-external inputs, the external inputs reached through its made inputs, and the versions of our datasets it used,
-directly or through made inputs (the walk stops at our datasets). The data state is the interval from the earliest to
-the latest date of the bases: the dates of the external inputs and the data states of the versions, so it goes up the
-chain. A version without a run record that names inputs (legacy versions) has its data state by hand in the version
-table of its entry, `data_state`.
+from, `from`, and its date is not part of the data state). What a version used directly is in its run record, or, for
+a version made outside the framework (legacy versions), in `rests_on` of its version table (the same references as
+`from`). The bases of a version are its external inputs, the external inputs reached through its made inputs, and the
+versions of other datasets it used, directly or through made inputs (the walk stops at other datasets). An earlier
+version of the same dataset is never a basis: if the version was made from it, its bases are those of the version;
+if the generator only read it for its IRIs, it is no basis at all; either way it is noted. The data state is the
+interval from the earliest to the latest date of everything reachable, so it goes up the chain.
 
 Dates are a subset of EDTF (level 0): YYYY, YYYY-MM, YYYY-MM-DD, or an interval of two of them, "A/B".
 """
@@ -119,14 +120,28 @@ class States:
             self._inputs[name] = inputs.load(name, self.descs)
         return self._inputs[name]
 
-    def direct(self, slug, vid):
-        """What a version used directly, from its run record: ([input names], [(slug, version)])."""
+    def rests_on(self, slug, vid):
+        """`rests_on` of the version table (versions made outside the framework), or []."""
+        e = self.cat.get(slug)
+        v = e.version(vid) if e else None
+        return (v.get("rests_on") or []) if v is not None else []
+
+    def refs(self, slug, vid):
+        """What a version used: [(input name, ref)] of its run record, else its `rests_on` as [(None, ref)]."""
         rec = self.record(slug, vid) or {}
-        selection = rec.get("selection") or ()
+        out = [(str(i.get("name", "")), i.get("ref")) for i in rec.get("inputs") or [] if isinstance(i, dict)]
+        return out or [(None, r) for r in self.rests_on(slug, vid)]
+
+    def _selected(self, slug, vid, name):
+        rec = self.record(slug, vid) or {}
+        return name is not None and any(fnmatch.fnmatchcase(name, pat) for pat in rec.get("selection") or ())
+
+    def direct(self, slug, vid):
+        """What a version used directly, besides what it read only to choose records or keep IRIs:
+        ([input names], [(slug, version)])."""
         names, versions = [], []
-        for i in rec.get("inputs") or []:
-            ref = i.get("ref") if isinstance(i, dict) else None
-            if any(fnmatch.fnmatchcase(str(i.get("name", "")), pat) for pat in selection):
+        for name, ref in self.refs(slug, vid):
+            if self._selected(slug, vid, name):
                 continue
             n, v = input_name(ref, self.descs), version_ref(ref)
             if n and n not in names:
@@ -134,6 +149,17 @@ class States:
             if v and v not in versions:
                 versions.append(v)
         return names, versions
+
+    def notes(self, slug, vid):
+        """The earlier versions of the same dataset a version used: [{"version", "use": "made from" | "iris"}]."""
+        out = []
+        for name, ref in self.refs(slug, vid):
+            v = version_ref(ref)
+            if v and v[0] == slug and v[1] != vid:
+                use = "iris" if self._selected(slug, vid, name) else "made from"
+                if not any(o["version"] == v[1] for o in out):
+                    out.append({"version": v[1], "use": use})
+        return out
 
     def walk(self, names):
         """The inputs reached from these inputs through `from` (these included), and the versions they name:
@@ -155,14 +181,11 @@ class States:
                             versions.append(v)
         return seen, versions
 
-    def derived(self, slug, vid):
-        """Whether the data state of a version is derived from its run record (it names inputs or versions)."""
-        names, versions = self.direct(slug, vid)
-        return bool(names or versions)
-
-    def bases(self, slug, vid):
+    def bases(self, slug, vid, _seen=None):
         """The bases of a version: [{"input": name, "title", "date"}] (external inputs, also through made ones) and
-        [{"version": (slug, version), "state"}] (our datasets, directly or through made inputs)."""
+        [{"version": (slug, version), "state"}] (other datasets, directly or through made inputs). An earlier
+        version of the same dataset it was made from gives its own bases instead."""
+        seen = (_seen or set()) | {(slug, vid)}
         names, versions = self.direct(slug, vid)
         reached, through = self.walk(names)
         out = []
@@ -171,19 +194,23 @@ class States:
             if d.get("kind") == "external":
                 out.append({"input": n, "title": d.get("title"), "date": d.get("date")})
         for v in versions + [v for v in through if v not in versions]:
-            out.append({"version": v, "state": self.state(*v)})
-        return out
-
-    def manual(self, slug, vid):
-        """The data state given by hand in the version table (legacy versions), or None."""
-        e = self.cat.get(slug)
-        v = e.version(vid) if e else None
-        return v.get("data_state") if v is not None else None
+            if v[0] == slug:
+                if v not in seen:
+                    out += self.bases(*v, _seen=seen)
+            else:
+                out.append({"version": v, "state": self.state(*v)})
+        uniq, keys = [], set()
+        for b in out:
+            k = b.get("input") or b.get("version")
+            if k not in keys:
+                keys.add(k)
+                uniq.append(b)
+        return uniq
 
     def state(self, slug, vid):
         """The data state of a version (an EDTF date or interval), or None if it has no dated bases: the interval of
-        the dates of everything reachable from it, the external inputs and the versions with a data state by hand.
-        Datasets made together that read each other (the authority datasets) share their bases."""
+        the dates of the external inputs reachable from it. Datasets made together that read each other (the
+        authority datasets) share their bases."""
         key = (slug, vid)
         if key not in self._state:
             dates, seen, todo = [], set(), [key]
@@ -192,9 +219,6 @@ class States:
                 if k in seen:
                     continue
                 seen.add(k)
-                if self.manual(*k):
-                    dates.append(self.manual(*k))
-                    continue
                 names, versions = self.direct(*k)
                 reached, through = self.walk(names)
                 dates += [self.input(n).get("date") for n in reached if self.input(n).get("kind") == "external"]
@@ -212,10 +236,6 @@ class States:
                 continue
             done.add((s, v))
             slugs.add(s)
-            e = self.cat.get(s)
-            ver = e.version(v) if e else None
-            if ver is not None and ver.get("data_state"):
-                continue
             direct, versions = self.direct(s, v)
             reached, through = self.walk(direct)
             names.update(reached)

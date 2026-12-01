@@ -64,8 +64,11 @@ class States(unittest.TestCase):
                           "from": ["inputs:cm/ocr-xml", "inputs:cm/mods"]})
         w("wp/dump", ext("2023"))
         w("x/lists", ext("2018"))
+        w("old/crawl", ext("2014/2018-10-22"))
         self.cat = Cat({"cm": Entry([{"version": "2026"}]), "tagme": Entry([{"version": "2026"}]),
-                        "old": Entry([{"version": "2019", "data_state": "2014/2018-10-22"}]),
+                        "old": Entry([{"version": "2019", "rests_on": ["inputs:old/crawl"]}]),
+                        "re": Entry([{"version": "1", "rests_on": ["inputs:wp/dump", "old/2019"]}, {"version": "2"},
+                                     {"version": "3"}]),
                         "fix": Entry([{"version": "1"}]), "auth": Entry([{"version": "1"}]),
                         "a": Entry([{"version": "1"}]), "b": Entry([{"version": "1"}])})
         self.records = {
@@ -79,6 +82,9 @@ class States(unittest.TestCase):
                                        {"name": "linked_old", "ref": "old/2019/old.ttl.gz"},
                                        {"name": "lists", "ref": "inputs:x/lists/l.csv"}],
                             "selection": ["linked_*", "lists"]},
+            ("re", "2"): {"inputs": [{"name": "previous", "ref": "re/1/re.ttl.gz"}]},
+            ("re", "3"): {"inputs": [{"name": "previous", "ref": "re/2/re.ttl.gz"},
+                                     {"name": "lists", "ref": "inputs:x/lists/l.csv"}], "selection": ["previous"]},
             ("a", "1"): {"inputs": [{"name": "o", "ref": "b/1/b.ttl.gz"}, {"name": "d", "ref": "inputs:x/lists/"}]},
             ("b", "1"): {"inputs": [{"name": "o", "ref": "a/1/a.ttl.gz"}, {"name": "d", "ref": "inputs:wp/dump/"}]},
         }
@@ -94,7 +100,18 @@ class States(unittest.TestCase):
                          ["cm/mods", "cm/ocr-xml"])
         # the state goes up the chain: tagme rests on cm (2020-06-15) and a dump of 2023
         self.assertEqual(self.s.state("tagme", "2026"), "2020-06-15/2023")
-        self.assertEqual(self.s.state("old", "2019"), "2014/2018-10-22")   # by hand
+        self.assertEqual(self.s.state("old", "2019"), "2014/2018-10-22")   # rests_on of the version table
+
+    def test_own_versions(self):
+        # made from an earlier version of the same dataset: its bases, noted, never the version itself
+        self.assertEqual(self.s.state("re", "2"), "2014/2023")
+        self.assertEqual([b.get("input") or b.get("version") for b in self.s.bases("re", "2")],
+                         ["wp/dump", ("old", "2019")])
+        self.assertEqual(self.s.notes("re", "2"), [{"version": "1", "use": "made from"}])
+        # read only for its IRIs: no basis, noted
+        self.assertEqual(self.s.state("re", "3"), "2018")
+        self.assertEqual([b.get("input") for b in self.s.bases("re", "3")], ["x/lists"])
+        self.assertEqual(self.s.notes("re", "3"), [{"version": "2", "use": "iris"}])
 
     def test_selection(self):
         self.assertEqual(self.s.state("auth", "1"), "2023")

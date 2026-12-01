@@ -116,8 +116,9 @@ UNLISTED = """
 
 
 def datastates(cat):
-    """{slug: {version: {"state", "bases": [{"input", "title", "date"} | {"dataset", "version", "title", "state"}]}}}:
-    the data state of every version and what it rests on (0054); made inputs are left out (they are in the -meta)."""
+    """{slug: {version: {"state", "bases": [{"input", "title", "date"} | {"dataset", "version", "title", "state"}],
+    "notes": [{"version", "use"}]}}}: the data state of every version, what it rests on, and the earlier versions of
+    the same dataset it used (0054); made inputs are left out (they are in the -meta)."""
     from . import datastate
     states = datastate.States(cat)
     out = {}
@@ -125,16 +126,16 @@ def datastates(cat):
         for v in e.versions():
             vid = v["version"]
             bases = []
-            if not v.get("data_state"):
-                for b in states.bases(slug, vid):
-                    if "input" in b:
-                        bases.append({"input": b["input"], "title": b["title"], "date": b["date"]})
-                    else:
-                        s2, v2 = b["version"]
-                        other = cat.get(s2)
-                        bases.append({"dataset": s2, "version": v2, "title": other.title if other else s2,
-                                      "state": b["state"]})
-            out.setdefault(slug, {})[vid] = {"state": states.state(slug, vid), "bases": bases}
+            for b in states.bases(slug, vid):
+                if "input" in b:
+                    bases.append({"input": b["input"], "title": b["title"], "date": b["date"]})
+                else:
+                    s2, v2 = b["version"]
+                    other = cat.get(s2)
+                    bases.append({"dataset": s2, "version": v2, "title": other.title if other else s2,
+                                  "state": b["state"]})
+            out.setdefault(slug, {})[vid] = {"state": states.state(slug, vid), "bases": bases,
+                                             "notes": states.notes(slug, vid)}
     return out
 
 

@@ -9,6 +9,9 @@
   "identity": "linksets"
  },
  "input_overrides": [],
+ "selection": [
+  "previous"
+ ],
  "started": "2026-10-26T11:02:42Z",
  "inputs": [
   {
