@@ -2,7 +2,7 @@ title = "haskala.net: the archived pages (Internet Archive)"
 kind = "external"
 origin = "https://web.archive.org/web/*/haskala.net/*"
 description = "The captures of haskala.net (2003-2018, three generations of the site; the domain is parked now) in the Wayback Machine of the Internet Archive: cdx.json is the list of all captures (CDX API, 1,901 captures); for each of the 329 addresses (url keys) the latest capture with status 200 and type text/html, saved as archived (id_ form, without the archive's frame) as page-<n>.html, numbered in the order of the url keys; manifest.tsv lists n, url key, capture time, original URL, archived URL and sha256. Fetched on 2026-11-12 by generators/haskala-net/fetch.py (one request per second)."
-date = "2005-01-27/2026-07-14"
+date = "2026-11-12"
 note = "Not published: copies of archived web pages, kept to make the dataset haskala-net reproducibly."
 
 [files."cdx.json"]

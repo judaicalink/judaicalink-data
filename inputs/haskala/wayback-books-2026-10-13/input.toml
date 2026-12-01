@@ -2,7 +2,7 @@ title = "Library of Haskala: archived book pages of haskala-library.net (Interne
 kind = "external"
 origin = "https://web.archive.org/web/*/haskala-library.net/books/*"
 description = "The page of every one of the 525 books of the Library of Haskala as archived by the Wayback Machine of the Internet Archive (captures of 2016-2025, the earliest capture with status 200 of each book's address), as archived (id_ form, without the archive's frame): book-<node id>.html; manifest.tsv lists node id, address, capture time, archived URL and sha256. Fetched on 2026-10-13 by generators/haskala/fetch_wayback.py (CDX API, one request per second). They show how the site grouped the fields of a book page into sections, which the database does not store."
-date = "2016-09-19/2022-07-06"
+date = "2026-10-13"
 note = "Not published: copies of archived web pages, kept to make the dataset haskala reproducibly."
 
 [files."book-1952.html"]

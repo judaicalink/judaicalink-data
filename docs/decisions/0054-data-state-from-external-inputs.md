@@ -21,7 +21,10 @@ state (no "outdated") nor promise updates.
 - **Two kinds of inputs** (`kind` in `input.toml`, required):
   - `external`: content that comes from outside, delivered, crawled or fetched from an API (exports, dumps, crawls,
     API answers, vocabularies of others). Its `date` is the state of the source: the date of the export or dump, the
-    day of the crawl or of the requests; for archived pages, the times of the captures. An EDTF date or interval
+    day of the crawl or of the requests. Pages fetched from a web archive (the Wayback Machine) are a crawl of the
+    archive: their date is the day we fetched them; the times of the captures belong to the content, like the date of
+    an article, and stay in the manifest and in the archived IRIs (changed on 2026-12-01: first the times of the
+    captures, which dated haskala-net back to 2005). An EDTF date or interval
     (`"2014"`, `"2018-02/2018-07"`, `"2026-10-19/2026-10-20"`).
   - `made`: made by us outside the framework (the full-text bundle, the list of OCR files, the cascades of the
     authority datasets, the verdicts of language models, the translation of rujen). It names what its content was
