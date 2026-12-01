@@ -34,7 +34,13 @@ loaded), in the old layout in `/dumps/`; the store (`lokal/store`) goes beside i
 3. **Write the generator** `generators/<slug>/generate.py` in `judaicalink-data` (standard library Python,
    deterministic, ignoring its own earlier output, web answers cached: [0011](decisions/0011-reproducible-generation.md);
    interface: [0018](decisions/0018-generator-framework.md)). It writes the data files (`<slug>.ttl.gz`), never
-   metadata.
+   metadata. Inputs that are not published go into the inputs area with `jl add-input <source>/<name> <files…>`
+   ([0021](decisions/0021-store-and-inputs-area.md)): the files stay there, the description goes to
+   `inputs/<source>/<name>/input.toml` of this repository and is committed ([0055](decisions/0055-input-descriptions-in-the-repository.md)).
+   Give its `kind`: `external` (content from outside; `--date` is the state of the source, the day of the export,
+   dump, crawl or requests) or `made` (made by us outside the framework; `--from` names what it was made from).
+   Inputs the generator reads only to choose records or to keep or replace IRIs go into its `SELECTION`: they are no
+   bases of the data state ([0054](decisions/0054-data-state-from-external-inputs.md)).
 4. **Run, compare, check**: `jl generate <slug>` (a run in the build area), `jl compare` with the kept version,
    `jl show-canonical`; load into the local endpoint where useful (counts, examples, effect on the entity pages,
    dashboard). Fix and rerun until the numbers are understood. No versions while working: runs only.
@@ -45,7 +51,9 @@ loaded), in the old layout in `/dumps/`; the store (`lokal/store`) goes beside i
    the measured statistics), the run record `generators/<slug>/runs/<version>.json`, the version and a changelog
    entry in the catalogue, the files in the store. Review and commit; move `stable` by hand when it is the
    recommended version. `jl render-meta <slug>/<version>` renders the `-meta` again after the entry changed: commit the
-   change first, since the `-meta` names the commit, then commit the rendered `-meta` (0053).
+   change first, since the `-meta` names the commit, then commit the rendered `-meta` (0053). The same holds for the
+   descriptions of the inputs (0055) and for everything the data state of a version rests on (0054): after correcting
+   the date or kind of an input, commit, then `jl render-meta --all` (it renders in the order of the dependencies).
    One version per piece of work; then `jl clean-runs` deletes the runs that did not become it.
 
 ## 2. Entity-page runs
@@ -80,7 +88,10 @@ input changes (`jl check-authorities` lists the identifiers an authority dataset
    dumps are read through indexes built once per dump in `<build>/_index/`, Wikidata and Wikipedia are asked online
    with caches in the work dir. Selections only grow. With the indexes in place, a cascade takes about two minutes
    (2026-10-19: 8 rounds).
-2. `jl add-input cascade/<date> <dir>/* --move` and set `CASCADE` in `src/jl/cascade.py` to it: the authority
+2. Describe the answers of Wikidata and Wikipedia the cascade used as an external input without files,
+   `inputs/web-caches/cascade-<date>/input.toml` (date: from the start of the lookups' cache to the day of the
+   cascade; written by hand, after the five of 2026-10/11), then `jl add-input cascade/<date> <dir>/* --move --kind
+   made --from inputs:web-caches/cascade-<date>` and set `CASCADE` in `src/jl/cascade.py` to it: the authority
    generators read their selection (`<slug>-selection.tsv.gz`) and the answers (`entities.jsonl.gz`,
    `titles-<lang>.jsonl`) from this input.
 3. `jl generate <slug>` once for each authority dataset, then the linksets (`ls-gnd`, …, `ls-dbpedia`) with
@@ -127,6 +138,8 @@ stays), its files move to the private pruned area.
 
 - [ ] Slug, namespace, kind of change decided; decision record written if a convention is set
 - [ ] Generator in the repository, deterministic, committed; run compared and checked
+- [ ] New inputs described in `inputs/` (kind, date of the source, `from` for made ones) and committed;
+      `jl check-inputs`; inputs read only to choose records in the generator's `SELECTION`
 - [ ] Version added explicitly (on request) with `jl add-version` (`-meta`, run record, catalogue version and
       changelog); `stable` moved if it is the recommended version; `jl check-catalog`, `update-dataindex`, `sync-site`
 - [ ] Entity pages rebuilt if records changed
