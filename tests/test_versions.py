@@ -133,6 +133,7 @@ class Versions(unittest.TestCase):
                         mock.patch.object(catalog, "GENERATORS", gens),
                         mock.patch.object(generator, "code_state", lambda slug, files=(): CLEAN),
                         mock.patch.object(versions, "framework_state", lambda: CLEAN),
+                        mock.patch.object(versions, "catalog_state", lambda slugs: []),
                         mock.patch.object(versions, "git_user", lambda: "Ann Example")]
         for p in self.patches:
             p.start()
@@ -205,6 +206,13 @@ class Versions(unittest.TestCase):
         meta_file = next(f for f in e.version(vid)["files"] if f["path"] == "test-meta.ttl.gz")
         self.assertEqual(meta_file["sha256"], catalog.sha256(target / "test-meta.ttl.gz"))
         self.assertEqual(versions.render_meta(self.cfg, "test", vid)[0], "unchanged")
+        # --force writes it again although only its provenance changes
+        self.assertEqual(versions.render_meta(self.cfg, "test", vid, force=True)[0], "written")
+        # uncommitted changes to what the -meta is rendered from are refused (not for --dry-run)
+        with mock.patch.object(versions, "catalog_state", lambda slugs: [f"catalog/{s}.md" for s in slugs]):
+            with self.assertRaisesRegex(versions.VersionError, "catalog/test.md"):
+                versions.render_meta(self.cfg, "test", vid, force=True)
+            self.assertEqual(versions.render_meta(self.cfg, "test", vid, dry_run=True)[0], "unchanged")
         # an unpublished development version (latest, not stable) can be removed again, confirmed
         with self.assertRaises(versions.VersionError):
             versions.remove_version(self.cfg, "test", vid, warn=lambda m: None)
@@ -466,3 +474,44 @@ class LinkQuality(unittest.TestCase):
                 '{"i": 0, "verdict": "correct"}\n{"i": 1, "verdict": "wrong"}\n{"i": 2, "verdict": "undecidable"}\n')
             (u, c, acc, ci), = linkquality.report(d)
             self.assertEqual((c["correct"], c["wrong"], c["undecidable"], acc), (1, 1, 1, 0.5))
+
+
+ENTRY_CHANGED = '''+++
+slug = "x"
+kind = "complement"
+
+[[versions]]
+version = "2020-01-01"
+
+  [[versions.files]]
+  path = "x.ttl.gz"
+  bytes = 10
+  sha256 = "aa"
+  triples = 1
+
+  [[versions.files]]
+  path = "x-meta.ttl.gz"
+  bytes = 20
+  sha256 = "bb"
+  triples = 2
++++
+
+Text.
+'''
+
+
+class EntryChanged(unittest.TestCase):
+    """What counts as an uncommitted change of an entry before add-version and render-meta."""
+
+    def test_entry_changed(self):
+        c = ENTRY_CHANGED
+        self.assertFalse(versions.entry_changed("x", c, c))
+        # the -meta file's size, checksum and triples are written by the framework itself
+        meta_only = c.replace("bytes = 20", "bytes = 21").replace('"bb"', '"cc"').replace("triples = 2", "triples = 3")
+        self.assertFalse(versions.entry_changed("x", c, meta_only))
+        # everything else counts: values of the entry, the files of the data, the description, a new entry
+        self.assertTrue(versions.entry_changed("x", c, c.replace('"complement"', '"support"')))
+        self.assertTrue(versions.entry_changed("x", c, c.replace('"aa"', '"ab"')))
+        self.assertTrue(versions.entry_changed("x", c, c.replace("Text.", "Other text.")))
+        self.assertTrue(versions.entry_changed("x", None, c))
+        self.assertTrue(versions.entry_changed("x", c, "no front matter"))

@@ -685,7 +685,7 @@ def cmd_render_meta(args, cfg):
     if args.all:
         if args.id or args.out:
             return fail("--all renders every version; give no <slug>/<version> and no --out")
-        counts = versions.render_meta_all(cfg, dry_run=args.dry_run)
+        counts = versions.render_meta_all(cfg, dry_run=args.dry_run, force=args.force)
         print(", ".join(f"{n} {k}" for k, n in sorted(counts.items())), file=sys.stderr)
         return 0
     if not args.id:
@@ -693,7 +693,7 @@ def cmd_render_meta(args, cfg):
     slug, vid = split_id(args.id)
     if not vid:
         return fail("give <slug>/<version>")
-    status, info = versions.render_meta(cfg, slug, vid, dry_run=args.dry_run, out=args.out)
+    status, info = versions.render_meta(cfg, slug, vid, dry_run=args.dry_run, out=args.out, force=args.force)
     print(f"{slug}/{vid}: {status}" + (f" ({info['triples']} triples, {info['bytes']:,} bytes)" if info else ""))
     return 0
 
@@ -857,6 +857,8 @@ def parser():
         (("--all",), {"action": "store_true", "help": "every version of the catalogue"}),
         (("--dry-run",), {"action": "store_true", "help": "only say whether it would change"}),
         (("--out",), {"metavar": "FILE", "type": Path, "help": "write the -meta to FILE; nothing else changes"}),
+        (("--force",), {"action": "store_true",
+                        "help": "write it also when only its provenance (commit, time) would change"}),
         json_out=False)
     add("add-input", cmd_add_input, "put files into the inputs area and describe them (input.toml, decision 0021)",
         (("name",), {"metavar": "<source>/<name>"}),

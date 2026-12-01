@@ -44,7 +44,8 @@ loaded), in the old layout in `/dumps/`; the store (`lokal/store`) goes beside i
    `--dry-run` first): header comments, the `-meta` (VoID/DCAT/PROV, rendered from the entry, the run record and
    the measured statistics), the run record `generators/<slug>/runs/<version>.json`, the version and a changelog
    entry in the catalogue, the files in the store. Review and commit; move `stable` by hand when it is the
-   recommended version. `jl render-meta <slug>/<version>` renders the `-meta` again after the entry changed.
+   recommended version. `jl render-meta <slug>/<version>` renders the `-meta` again after the entry changed: commit the
+   change first, since the `-meta` names the commit, then commit the rendered `-meta` (0052).
    One version per piece of work; then `jl clean-runs` deletes the runs that did not become it.
 
 ## 2. Entity-page runs

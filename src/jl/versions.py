@@ -9,7 +9,11 @@ the files as they are in the version); adds the version and a changelog entry to
 the files into the store <slug>/<version>/. It does not move `stable` and publishes nothing.
 
 render-meta <slug>/<version>: renders the -meta again and replaces it (and its size and checksum in the
-entry) only when its content changed (0018).
+entry) only when its content changed (0018), or always with --force (to correct the commit it names).
+
+Both refuse uncommitted changes to what the -meta is rendered from, since it names the commit: the framework, the
+catalogue entry (apart from the size, checksum and triples of its -meta files, which they write themselves), the
+kind and method values, the agents registry and the run records of the versions.
 
 The catalogue entry is edited as text (comments and layout stay); every edit is checked by parsing the result
 and comparing it with the expected data.
@@ -42,6 +46,67 @@ def framework_state():
     commit = generator.git("rev-parse", "HEAD")
     status = generator.git("status", "--porcelain", "--", "src/jl", "jl") or ""
     return commit, [line[3:] for line in status.splitlines()]
+
+
+def _entry_content(text, slug):
+    """(front matter without the size, checksum and triples of the -meta files, body) of an entry text, or None
+    if it cannot be read. Those three values are written by add-version and render-meta themselves."""
+    m = catalog.FRONT_MATTER.match(text)
+    if not m:
+        return None
+    try:
+        data = tomllib.loads(m.group(1))
+    except tomllib.TOMLDecodeError:
+        return None
+    mp = meta.meta_path(slug)
+    for v in data.get("versions") or []:
+        for f in (v.get("files") or []) if isinstance(v, dict) else []:
+            if isinstance(f, dict) and f.get("path") == mp:
+                for k in ("bytes", "sha256", "triples"):
+                    f.pop(k, None)
+    return data, text[m.end():]
+
+
+def entry_changed(slug, committed, text):
+    """Whether an entry differs from its committed text in anything a -meta is rendered from: everything but the
+    size, checksum and triples of the -meta files. committed is None for an entry that is not committed."""
+    if committed == text:
+        return False
+    if committed is None:
+        return True
+    a, b = _entry_content(committed, slug), _entry_content(text, slug)
+    return a is None or b is None or a != b
+
+
+def committed_text(rel):
+    """The text of a file of this repository as committed in HEAD, or None (not committed, or no git)."""
+    try:
+        out = subprocess.run(["git", "-C", str(ROOT), "show", f"HEAD:{rel}"], capture_output=True, timeout=30)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return out.stdout.decode("utf-8") if out.returncode == 0 else None
+
+
+def catalog_state(slugs):
+    """Uncommitted changes, besides the framework, to what the -meta of these datasets is rendered from: their
+    catalogue entries (compared with HEAD, see entry_changed), the kind and method values, the agents registry and
+    the run records of their versions. The -meta names the commit, so these must be committed first."""
+    dirty = []
+    for slug in sorted(set(slugs)):
+        rel = f"catalog/{slug}.md"
+        path = ROOT / rel
+        text = path.read_text(encoding="utf-8") if path.is_file() else None
+        if entry_changed(slug, committed_text(rel), text):
+            dirty.append(rel)
+    paths = ["catalog/vocabulary.toml", "catalog/agents.toml"] + [f"generators/{s}/runs" for s in sorted(set(slugs))]
+    status = generator.git("status", "--porcelain", "--untracked-files=all", "--", *paths) or ""
+    return dirty + [line[3:] for line in status.splitlines()]
+
+
+def uncommitted_sources(slugs):
+    """(commit, uncommitted paths) of everything a -meta of these datasets is rendered from."""
+    commit, dirty = framework_state()
+    return commit, dirty + catalog_state(slugs)
 
 
 def git_user():
@@ -242,9 +307,10 @@ def add_versions(cfg, items, version=None, author=None, description=None, text=N
         raise VersionError("one run per dataset")
     batch = dict(items)
     store = cfg.require("store")
-    commit, dirty = framework_state()
+    commit, dirty = uncommitted_sources(batch)
     if dirty and not dry_run:
-        raise VersionError(f"the framework has uncommitted changes ({', '.join(dirty)}); the -meta names its commit")
+        raise VersionError(f"uncommitted changes to the framework or the catalogue ({', '.join(dirty)}); the -meta "
+                           "names the commit it was rendered from: commit them first")
     registry = Registry()
     author = author or git_user()
     if not author:
@@ -427,17 +493,19 @@ def finish(j, dry_run):
 
 # --- render-meta -----------------------------------------------------------------------------------
 
-def render_meta(cfg, slug, vid, dry_run=False, out=None):
+def render_meta(cfg, slug, vid, dry_run=False, out=None, force=False):
     """Render the -meta of a version again. Returns (status, info): 'unchanged', 'written' or 'would write'.
-    With out, the -meta is written to that file instead (nothing else changes)."""
+    With out, the -meta is written to that file instead (nothing else changes). force: write it also when only
+    the provenance of the metadata would change (its commit and time), e.g. to correct the commit it names."""
     cat = catalog.Catalog()
     e = cat.get(slug)
     v = e.version(vid) if e else None
     if v is None:
         raise VersionError(f"no version {slug}/{vid} in the catalogue")
-    commit, dirty = framework_state()
+    commit, dirty = uncommitted_sources([slug])
     if dirty and not (dry_run or out):
-        raise VersionError(f"the framework has uncommitted changes ({', '.join(dirty)}); the -meta names its commit")
+        raise VersionError(f"uncommitted changes to the framework or the catalogue ({', '.join(dirty)}); the -meta "
+                           "names the commit it was rendered from: commit them first")
     base = cfg.require("store") / slug / vid
     mp = meta.meta_path(slug)
     public = [{k: f.get(k) for k in ("path", "bytes", "sha256", "triples", "description")}
@@ -450,7 +518,7 @@ def render_meta(cfg, slug, vid, dry_run=False, out=None):
     registry = Registry()
     content = meta.content_lines(meta.render(e, v, public, rec, stats, registry), slug, vid)
     existing = base / mp
-    if out is None and existing.is_file() and meta.read_content(existing, slug, vid) == content:
+    if out is None and not force and existing.is_file() and meta.read_content(existing, slug, vid) == content:
         return "unchanged", None
     if out is not None:
         return "written", write_meta(out, e, v, public, rec, stats, registry, commit)
@@ -465,14 +533,14 @@ def render_meta(cfg, slug, vid, dry_run=False, out=None):
     return "written", info
 
 
-def render_meta_all(cfg, dry_run=False, log=print):
+def render_meta_all(cfg, dry_run=False, log=print, force=False):
     """render-meta for every version of the catalogue that has files. Returns {status: count}."""
     counts = {}
     for slug, e in sorted(catalog.Catalog().entries.items()):
         for v in e.versions():
             if not any(isinstance(f, dict) and f.get("path") != meta.meta_path(slug) for f in v.get("files", [])):
                 continue
-            status, info = render_meta(cfg, slug, v["version"], dry_run=dry_run)
+            status, info = render_meta(cfg, slug, v["version"], dry_run=dry_run, force=force)
             counts[status] = counts.get(status, 0) + 1
             log(f"{slug}/{v['version']}: {status}" + (f" ({info['triples']} triples)" if info else ""))
     return counts
