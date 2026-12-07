@@ -19,6 +19,13 @@ solved is in the decisions, the changelogs of the versions and the git history.
   and one IRI can stand for two articles (the English Manfred_Hausmann is another person). Fix: a new `dbpedia`
   version stating `dbpedia/<title>` `dcterms:isReplacedBy` `dbpedia/de/<title>` for these; where dbpedia-persons
   used the same title for an English article, check whether both are one person before replacing.
+- **Wikipedia titles that became disambiguation pages** (found 2026-12-07, with the above): 0031 follows redirects,
+  but a moved article whose old title became a disambiguation page is no redirect. `dbpedia/Adolf_Neubauer`
+  (cm-entities) meant the Hebraist; the title was moved to "Adolf Neubauer (Hebraist)" (Q363483) on 2021-04-17 and
+  is now a disambiguation page, so its Wikidata link (Q106525422) is the disambiguation item. Of 53 Wikipedia links
+  in the ESWC annotation sets, 5 are disambiguation pages now. Fix: check the `dbpedia` records against the
+  disambiguation flag (API `pageprops`), and for those find the article meant (move log of the title, the date the
+  record was made); deprecate the title where it cannot be resolved.
 - **rujen cross-references** ("…, см. …", 2,165 of the places, also persons): records of alternative names that point
   to another article (`jl:referTo`); not matched by rujen-geonames. Whether they are the same entity as their target
   (and should join it) is open.
