@@ -12,6 +12,13 @@ solved is in the decisions, the changelogs of the versions and the git history.
   (Cyrillic, and romanized as the GND writes it) and birth year, then death year, places and occupation; the rest
   judged as for the places (`generators/rujen-geonames/` as the model), a dataset `rujen-gnd`, a cascade round.
   Expect fewer matches (many Soviet-era persons are not in the GND) and more namesakes.
+- **Bare `dbpedia/<title>` IRIs of cm-entities** (found 2026-12-07; fix after 2026-12-17): cm-entities coins
+  4,757 IRIs `data/dbpedia/<title>` with German Wikipedia titles (TagMe on the German Wikipedia), e.g.
+  `dbpedia/Manfred_Hausmann` (`isPrimaryTopicOf` de.wikipedia). None is replaced by its record `dbpedia/de/<title>`:
+  0031 replaced only the records of dbpedia-persons (English titles), so the bare namespace is shared (against 0050)
+  and one IRI can stand for two articles (the English Manfred_Hausmann is another person). Fix: a new `dbpedia`
+  version stating `dbpedia/<title>` `dcterms:isReplacedBy` `dbpedia/de/<title>` for these; where dbpedia-persons
+  used the same title for an English article, check whether both are one person before replacing.
 - **rujen cross-references** ("…, см. …", 2,165 of the places, also persons): records of alternative names that point
   to another article (`jl:referTo`); not matched by rujen-geonames. Whether they are the same entity as their target
   (and should join it) is open.
