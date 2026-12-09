@@ -5,6 +5,7 @@ The VIAF clusters JudaicaLink uses (decision 0029), made from the yearly VIAF du
 ## History
 
 - 2026-10-19 (Kai Eckert): new dataset.
+- 2026-12-09 (Kai Eckert): the preferred names also from `schema:name` (half the clusters had no name).
 
 ## Inputs
 
@@ -27,7 +28,8 @@ cluster made after the dump is not in it either, so a missing number gets no suc
 
 Each selected cluster of the dump is a record `data/viaf/<n>`: `owl:sameAs <https://viaf.org/viaf/<n>>` (the
 canonical form); the class of the common layer for `schema:Person`, `schema:Organization`, `schema:Place` and
-`schema:CreativeWork`; `skos:prefLabel` the preferred names as VIAF gives them (one per source library, with its
+`schema:CreativeWork`; `skos:prefLabel` the preferred names as VIAF gives them (`skos:prefLabel` or `schema:name`: the dump
+uses either for a cluster, about half each; one per source library, with its
 language tag); `skos:altLabel` the `schema:alternateName`; `jl:birthDate` and `jl:deathDate` as given; `owl:sameAs`
 the records of the sources VIAF names (`schema:sameAs`: GND, LC, Wikidata, ISNI, BnF, …; canonical forms);
 `owl:differentFrom` as given. Left out: IRIs without a path, which name no record (`http://data.bnf.fr/#foaf:Person`),

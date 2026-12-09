@@ -8,7 +8,8 @@
 2. The data (viaf.ttl.gz): every selected cluster of the dump as a record data/viaf/<n>: owl:sameAs
    <https://viaf.org/viaf/<n>> (the canonical form, viaf.org/en/viaf/data); the class of the common layer for
    schema:Person, schema:Organization, schema:Place and schema:CreativeWork (jl.classes); skos:prefLabel the
-   preferred names as VIAF gives them (one per source library, with its language tag); skos:altLabel the
+   preferred names as VIAF gives them (skos:prefLabel or schema:name, one per source library, with its language tag; the
+   dump uses either for a cluster, about half each); skos:altLabel the
    schema:alternateName; jl:birthDate and jl:deathDate as given (schema:birthDate, schema:deathDate); owl:sameAs the
    records of the sources VIAF names (schema:sameAs: GND, LC, Wikidata, ISNI, BnF, …; canonical forms, jl.iris;
    left out: IRIs without a path, which name no record, e.g. http://data.bnf.fr/#foaf:Person for 8,141 clusters);
@@ -40,7 +41,7 @@ SCHEMA = "http://schema.org/"
 JLO, SKOS, OWL = PREFIXES["jl"], PREFIXES["skos"], PREFIXES["owl"]
 CLASSES = {SCHEMA + "Person": classes.PERSON, SCHEMA + "Organization": classes.ORGANISATION,
            SCHEMA + "Place": classes.PLACE, SCHEMA + "CreativeWork": classes.WORK}
-KEEP = {RDF_TYPE, SKOS + "prefLabel", SCHEMA + "alternateName", SCHEMA + "birthDate", SCHEMA + "deathDate",
+KEEP = {RDF_TYPE, SKOS + "prefLabel", SCHEMA + "name", SCHEMA + "alternateName", SCHEMA + "birthDate", SCHEMA + "deathDate",
         SCHEMA + "sameAs", OWL + "differentFrom"}
 SUBJECT = re.compile(r"^<http://viaf\.org/viaf/([0-9]+)> <([^>]+)>")
 NO_PATH = re.compile(r"^https?://[^/]+/?(#.*)?$")   # names no record (VIAF: http://data.bnf.fr/#foaf:Person)
@@ -76,7 +77,7 @@ def generate(run):
             if p == RDF_TYPE:
                 if o in CLASSES:
                     t.add((rec, IRI(RDF_TYPE), IRI(CLASSES[o])))
-            elif p == SKOS + "prefLabel" and isinstance(o, Literal):
+            elif p in (SKOS + "prefLabel", SCHEMA + "name") and isinstance(o, Literal):   # the dump gives a cluster's names in either
                 t.add((rec, IRI(SKOS + "prefLabel"), Literal(o.value, None, o.lang)))
             elif p == SCHEMA + "alternateName" and isinstance(o, Literal):
                 t.add((rec, IRI(SKOS + "altLabel"), Literal(o.value, None, o.lang)))
