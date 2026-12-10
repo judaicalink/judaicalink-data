@@ -1,0 +1,108 @@
+{
+ "slug": "viaf",
+ "run": "run-20261209T205248Z",
+ "generator": "generators/viaf/generate.py",
+ "commit": "92039884e36dbc2b7fb6107e1f0385da27ce4306",
+ "uncommitted": [],
+ "python": "3.14.8",
+ "params": {},
+ "input_overrides": [],
+ "started": "2026-12-09T20:52:48Z",
+ "selection": [
+  "selection"
+ ],
+ "inputs": [
+  {
+   "name": "dump",
+   "ref": "inputs:viaf/clusters-2024-08-04/viaf-20240804-clusters-rdf.nt.gz",
+   "file": "viaf-20240804-clusters-rdf.nt.gz",
+   "sha256": "e3e3f46fae45a82dbeffa464eb5c38d1314e766b01188ab46b36b6c06bc3f217",
+   "bytes": 14653578835
+  },
+  {
+   "name": "selection",
+   "ref": "inputs:cascade/2026-11-26/viaf-selection.tsv.gz",
+   "file": "viaf-selection.tsv.gz",
+   "sha256": "2100b59a4bb013c945b391ec4ab20f98d10cb976bffa4e93db33b3b0719278fc",
+   "bytes": 2445756
+  }
+ ],
+ "input_descriptions": {
+  "inputs:viaf/clusters-2024-08-04": {
+   "title": "VIAF clusters (RDF, N-Triples), 2024-08-04",
+   "kind": "external",
+   "origin": "https://downloads.viaf.org/download/yearly/viaf-20240804-clusters-rdf.nt.gz",
+   "description": "The yearly VIAF dump of 2024-08-04, all clusters in RDF as N-Triples, sorted by line, as offered on https://viaf.org/en/viaf/data (the only RDF file of the dump). Downloaded on the labs VM 2026-10-17/18 (downloads.viaf.org ignores byte ranges, so interrupted downloads cannot be resumed), copied here, unchanged; SHA-256 checked against the copy on the labs VM. Licence ODC Attribution 1.0 (viaf.org/en/viaf/data).",
+   "date": "2024-08-04",
+   "note": "Not published: a copy of a public source, the input of the dataset viaf (decision 0029)."
+  },
+  "inputs:cascade/2026-11-26": {
+   "title": "The cascade of the authority datasets, 2026-11-26",
+   "kind": "made",
+   "origin": "jl cascade (src/jl/cascade.py) on the stable versions of 2026-11-26 (rujen and rujen-translation 2026-11-26 new) and the run of rujen-geonames (run-20261126T101948Z, its first version), with the lookups of generators/<slug>/lookup.py: the indexes of the GND, LC, VIAF and GeoNames dumps (the inputs of those generators) and the Wikidata and Wikipedia APIs (answers cached)",
+   "description": "<slug>-selection.tsv.gz: the selection of each authority dataset (gnd, lc, geonames, viaf, wikidata, dbpedia; source, identifier, current identifier, reason, detail); entities.jsonl.gz, find-<P>.tsv: the Wikidata answers for the selected items; titles-<lang>.jsonl: the Wikipedia answers for the selected titles; cascade.json: rounds and sizes.",
+   "date": "2026-11-26",
+   "note": "Not published: the intermediate result the authority generators read (decision 0029).",
+   "from": [
+    "inputs:web-caches/cascade-2026-11-26"
+   ]
+  }
+ },
+ "corrections": [
+  {
+   "ref": "corrections-links/2026-11-26/corrections-links-deletions.ru.gz",
+   "sha256": "63ca6b0e332f1c98d32a10a67769c7d3e3ac26e8a2866383b62640e5bfd12cf1",
+   "deletions": 80
+  }
+ ],
+ "status": "ok",
+ "finished": "2026-12-09T20:59:02Z",
+ "seconds": 373.3,
+ "notes": [
+  "214,460 clusters of 232,454 linked VIAF numbers; 17,994 not in the dump; lines that are not valid N-Triples, left out 21; links without an identifier left out (e.g. http://data.bnf.fr/#foaf:Person) 8,473."
+ ],
+ "files": [
+  {
+   "path": "viaf-selection.tsv.gz",
+   "bytes": 2374584,
+   "sha256": "be40f3ce38af09622622eed3530c2911274cdef57696581356be60975938397a"
+  },
+  {
+   "path": "viaf.ttl.gz",
+   "bytes": 26958151,
+   "sha256": "9d724a453a4a33aeafdb0eafdd28d85d6b2250fd678e8e39eb04dc87b1c10cec",
+   "triples": 3649566
+  }
+ ],
+ "authority_links": {
+  "gnd": {
+   "dataset": "gnd",
+   "named": 66670,
+   "new": 0,
+   "examples": [],
+   "selection": "gnd/2026-11-26"
+  },
+  "lc": {
+   "dataset": "lc",
+   "named": 89663,
+   "new": 0,
+   "examples": [],
+   "selection": "lc/2026-11-26"
+  },
+  "wikidata": {
+   "dataset": "wikidata",
+   "named": 59743,
+   "new": 0,
+   "examples": [],
+   "selection": "wikidata/2026-11-26"
+  },
+  "dbpedia (wikipedia-en)": {
+   "dataset": "dbpedia",
+   "named": 31855,
+   "new": 0,
+   "examples": [],
+   "selection": "dbpedia/2026-11-26"
+  }
+ },
+ "version": "2026-12-09"
+}
