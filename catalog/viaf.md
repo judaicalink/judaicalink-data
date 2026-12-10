@@ -6,7 +6,7 @@ date = "2026-10-18"
 website = "https://viaf.org/en/viaf/data"
 example = "http://data.judaicalink.org/data/viaf/54984961"
 kind = "authority"
-stable = "2026-11-26"
+stable = "2026-12-09"
 method = ["converted"]
 namespaces = ["viaf"]
 
