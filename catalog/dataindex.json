@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T20:33:11Z",
+ "checked": "2026-12-10T06:52:31Z",
  "locations": {
   "dumps": {
    "archive": "https://archive.judaicalink.org/store/",
@@ -32,7 +32,8 @@
        "bytes": 2702,
        "sha256": "4dac87394421edf75d5b18153be1df0428826405ff516c7a5ade34c5765d819d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -40,7 +41,8 @@
        "bytes": 11969,
        "sha256": "4c7ee1066add43bee481ee455e924e1a91780373012ac48c83e89bc5d929bb47",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -48,7 +50,8 @@
        "bytes": 4476,
        "sha256": "3258bd51a563e6aef2d16f5b8ae8950905f31ae1a8ba8c44096e85fb3b09b335",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -56,7 +59,8 @@
        "bytes": 162,
        "sha256": "f36270156a8c546fe5d4ceb682f3adac9cd6f8ac6d5d2c5a615f4a325269e3ed",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -64,7 +68,8 @@
        "bytes": 21632,
        "sha256": "69c26528fe5d89d3431875a0cca888e53368a1c221aa8f0635d604981a03672c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -72,7 +77,8 @@
        "bytes": 1924,
        "sha256": "53f7cdaeb7822512b995d637f0147f9c1310b6a5340ae8ac22e7a03d0d8d3830",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -80,7 +86,8 @@
        "bytes": 219,
        "sha256": "15d54066aeba47fdb6b78d24f5d72e3dbedcfc245ec1d8ae4a1dc98e60901f70",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -88,7 +95,8 @@
        "bytes": 2587,
        "sha256": "adc6d56266031dca7d39274ead2ffa53758dd31fddc7deba716a87044f41e5a4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -96,7 +104,8 @@
        "bytes": 16298,
        "sha256": "c1b43258c3e65638c5f6771a8d02ebc52eea054719a90a3212d2bff29822bda4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -104,7 +113,8 @@
        "bytes": 3120,
        "sha256": "92253f54a2eff23c2d9c1e1c41b24bf156ef27dae39b534e13ccebc45492180a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -112,7 +122,8 @@
        "bytes": 1449,
        "sha256": "094621c68cbe5064768383e11d9daa295a3936bb05e454f922e9f00db384a378",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -120,7 +131,8 @@
        "bytes": 1737,
        "sha256": "0fe4baed200349ab17768732f527cf15f3eb0c69df525ce7ed4e2ea0145632b1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -128,7 +140,8 @@
        "bytes": 2689,
        "sha256": "4cd6acb3e381a52542f65342ce71a780472114b2134fcd71846394d24c0c93ae",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -143,7 +156,8 @@
        "bytes": 13296,
        "sha256": "5f87ec7a23815f9346f130bf708e6c3edf524bee26c8181897d004c006e478b7",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -151,7 +165,8 @@
        "bytes": 162,
        "sha256": "f36270156a8c546fe5d4ceb682f3adac9cd6f8ac6d5d2c5a615f4a325269e3ed",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -159,7 +174,8 @@
        "bytes": 2702,
        "sha256": "4dac87394421edf75d5b18153be1df0428826405ff516c7a5ade34c5765d819d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -167,7 +183,8 @@
        "bytes": 13996,
        "sha256": "12c91e33c318241207f8711baf81ffa3937d41385f6191aa1dc576013dac26ef",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -175,7 +192,8 @@
        "bytes": 23403,
        "sha256": "a41271ec6ab405451bae60f6a587248152b60521de1ec103e5c7d64ba09d2c5d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -183,7 +201,8 @@
        "bytes": 16298,
        "sha256": "c1b43258c3e65638c5f6771a8d02ebc52eea054719a90a3212d2bff29822bda4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -191,7 +210,8 @@
        "bytes": 1924,
        "sha256": "53f7cdaeb7822512b995d637f0147f9c1310b6a5340ae8ac22e7a03d0d8d3830",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -199,7 +219,8 @@
        "bytes": 219,
        "sha256": "15d54066aeba47fdb6b78d24f5d72e3dbedcfc245ec1d8ae4a1dc98e60901f70",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -207,7 +228,8 @@
        "bytes": 3120,
        "sha256": "92253f54a2eff23c2d9c1e1c41b24bf156ef27dae39b534e13ccebc45492180a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -215,7 +237,8 @@
        "bytes": 1737,
        "sha256": "0fe4baed200349ab17768732f527cf15f3eb0c69df525ce7ed4e2ea0145632b1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -223,7 +246,8 @@
        "bytes": 2587,
        "sha256": "adc6d56266031dca7d39274ead2ffa53758dd31fddc7deba716a87044f41e5a4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -231,7 +255,8 @@
        "bytes": 1449,
        "sha256": "094621c68cbe5064768383e11d9daa295a3936bb05e454f922e9f00db384a378",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -239,7 +264,8 @@
        "bytes": 2908,
        "sha256": "a4c6add8f2d01ba3bb011331c2456b16467209f1fcee9639736f48d6b9c09074",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -267,7 +293,8 @@
        "bytes": 6684,
        "sha256": "4474eeebbd4469688fc9d63c4dc2c1a88afd6ff46e968fb1439d4bc59b4ed0ea",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -275,7 +302,8 @@
        "bytes": 563,
        "sha256": "0b660e99e29cc378b22266a949a27d77897d120ff342a302e01f3678a08dbf2b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -283,7 +311,8 @@
        "bytes": 2352277,
        "sha256": "d623747814a001ba82bf00617872d840a0d01ab3c794b17453afa4569f0affa3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -291,7 +320,8 @@
        "bytes": 3034,
        "sha256": "0791e5495a41e4c5eb46252ce57ea5a2431682869343bb1c05d5e4d6707be508",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -306,7 +336,8 @@
        "bytes": 6684,
        "sha256": "5378c6f76daf2980afaaca4409bfb0bd88755b9d337ba40afa218120bc173047",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -314,7 +345,8 @@
        "bytes": 528,
        "sha256": "d9c4c0ad89e44d435c814c36a7e35abcd644c3dd510603b3bcd88a9c3c2eb996",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -322,7 +354,8 @@
        "bytes": 2352277,
        "sha256": "f03b2b1e257128434830ef1aed146e509a4b2f4b49983bc918bf421611f20d64",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -330,7 +363,8 @@
        "bytes": 3063,
        "sha256": "8cad671e4a9b71ec21fc950643ab23b3c312780293adb04655a966c9f6bc2690",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -345,7 +379,8 @@
        "bytes": 29596,
        "sha256": "9f62e0d592c89b796aa3873cec32dfb45fbd91ad8262568a08008c5461a33962",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -353,7 +388,8 @@
        "bytes": 1439067,
        "sha256": "333b321a0641f753dc528a15d928243bf8aeeefcb5b6fae4a2ae54cb8c6a4519",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -361,7 +397,8 @@
        "bytes": 2561,
        "sha256": "0711c540e6edd30b60aab0adb9a29df3d9805fa23ff517f6a6961248d2ce58be",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -376,7 +413,8 @@
        "bytes": 1516250,
        "sha256": "a64d950ecc572e9fb8bceb9d289647857fcc68bad0363b60ecc6f0625f5c959f",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -384,7 +422,8 @@
        "bytes": 32483,
        "sha256": "2f1706d67e03b34d204a6c578b0e2f421104a55b144a0afe2f99bfc1039602f4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -392,7 +431,8 @@
        "bytes": 2952,
        "sha256": "7a08de04c49b2ff26219a4eb88a84cde2c03cba7679faf5ec183f54747df2f16",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -406,7 +446,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -419,7 +460,8 @@
        "bytes": 151858,
        "sha256": "cd0544b62161b4ecc6a84a9e9918562328587106f60585db81472fde3a9d5967",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -427,7 +469,8 @@
        "bytes": 273155,
        "sha256": "8e0d443a9eaa07fe89e68e51c6d35e642e0c034328058d930ada90a0fea20c5c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -435,7 +478,8 @@
        "bytes": 3633,
        "sha256": "649e9800af5f9347296bf7116e8ab6a2bb3d64e444b01181e26f79f2c3c7080b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -449,7 +493,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -462,7 +507,8 @@
        "bytes": 7353618,
        "sha256": "50de7954aa34356a4e7795d7ada520065bfb3756969fb50e53bb6f4829207afb",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -470,7 +516,8 @@
        "bytes": 2494,
        "sha256": "72a43d024fccd541d13d4e61031664980eb83a40a8d1fd815cfc6235959bbc9b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -498,7 +545,8 @@
        "bytes": 3034326,
        "sha256": "ae42fdcf74c9b33452dad9110fe6f94aee67cda8a50852812cb448412da56379",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -506,7 +554,8 @@
        "bytes": 29040075,
        "sha256": "bbf4bb9aab99408eb4e229ac776b4519910411c2e480a0b6ab44694ea7bf4d2e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -514,7 +563,8 @@
        "bytes": 2076,
        "sha256": "58853a482098d6d859c93ef321ed317394738cb4dbe6b609e48cc242d6b6be6c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -542,7 +592,8 @@
        "bytes": 29685,
        "sha256": "a772acceb7afcec44e37c253d64b9bef74e7ecf655353d9436311248e1ee5cb3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -550,7 +601,8 @@
        "bytes": 11842228,
        "sha256": "f6a8f335d9fc4e7b03c9ac9b29eabc3f81307f1fe382682701caaef251fef04c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -558,7 +610,8 @@
        "bytes": 3508,
        "sha256": "252a855449727d61fd4ee10d2d8b6445322e6a789ad5eeb738665c3cbe5786f1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -573,7 +626,8 @@
        "bytes": 3908853,
        "sha256": "6c6bbedb82547dd4b06d8969760b312a03b0b7233b6b6620e334a8d69adb0874",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -581,7 +635,8 @@
        "bytes": 2118,
        "sha256": "24e927029eed2695e97b5064ede14dfce50db301e4a79a11af644ccf47c1c694",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -609,7 +664,8 @@
        "bytes": 13111336,
        "sha256": "7affff32c1da8451ffc536db0cb526d39b09848dfcb59fa70b820493616fcd08",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -617,7 +673,8 @@
        "bytes": 1671,
        "sha256": "e156eff1dd2ea7b09301ae44708164371218a89cc7497ba5409df230a12a887d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -712,7 +769,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -771,7 +829,8 @@
        "bytes": 3291,
        "sha256": "e84a2cd9a6b8f2970a90be28747415512755603018c491802c1414582837c79c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -779,7 +838,8 @@
        "bytes": 2153,
        "sha256": "a5e60b972c8c3752f83658b79c83482373f09c8f6497f99eb456962409faca9b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -794,7 +854,8 @@
        "bytes": 2548,
        "sha256": "54a4866666912964a3f0bbbf537ef9f5fcdc03333a38eeb08329dda24c5617ce",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -802,7 +863,8 @@
        "bytes": 2110,
        "sha256": "70fadc4281c4fe0f725c6887e4c39d64572f0473aff0faa643ec44a5c91caca1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -832,7 +894,8 @@
        "bytes": 803216,
        "sha256": "5d697577d5b4fcf35bdb3b5e504475f46de9c7c45c208a09915620230ad2d9ec",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -840,7 +903,8 @@
        "bytes": 1942,
        "sha256": "a6e76da8c4a012319b1c0a0574e018394b38d5d61d2714027c3306b673204122",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -868,7 +932,8 @@
        "bytes": 515033,
        "sha256": "25a8e0ea9d3a2eb06f5ffcfad3929328322c252454707398f28a7e5ecefd5236",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -876,7 +941,8 @@
        "bytes": 1973,
        "sha256": "ca590d23b4a2beedd7f373a2534043f649d4ddd35ab320efd5e9d7d49fcd385d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -892,7 +958,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -967,7 +1034,8 @@
        "bytes": 1161625,
        "sha256": "cd33ac17b120d72b581a5ab5fba4df6b9e49c87ae6632161e23e8b27aa603420",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -975,7 +1043,8 @@
        "bytes": 2814391,
        "sha256": "c2cf9aaa512fd9f9a73f7470a70cd6c9eb6d5b5b18e55c72c0f6031b312db2b1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -983,7 +1052,8 @@
        "bytes": 2601,
        "sha256": "b8977142b6998ed72322426a72e1f0889ae5093c012abfb0e7afb12593f13a82",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -998,7 +1068,8 @@
        "bytes": 1179326,
        "sha256": "7818536858b8f75bb53aea1034fcddce29c3e7d79ae43b905db6f517c0c0aa53",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1006,7 +1077,8 @@
        "bytes": 2842576,
        "sha256": "cfcc39933cf57817014cb104a1279103ebfefd7c1ba6a67b77e4dc4872431a98",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1014,7 +1086,8 @@
        "bytes": 2583,
        "sha256": "f49ea5cd00789cd0b75266bbbea46a1639957335c7af1aa6558c9f9957de7de0",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1044,7 +1117,8 @@
        "bytes": 710023,
        "sha256": "34e353fd9b7bf20e8c53a673503eeeb400e4bef4c14a6f532041fde3191c96b3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1052,7 +1126,8 @@
        "bytes": 30570,
        "sha256": "e8d8cdab643f0b98840c5181299b7c6a00ea0274331ffd3420b2fe9ff68392f8",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1060,7 +1135,8 @@
        "bytes": 135800,
        "sha256": "c1ff0f22f44f0c244aec4f609822cccc5710b706ca1b4b21e8c68ab750844105",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1068,7 +1144,8 @@
        "bytes": 2482,
        "sha256": "182104d676f2813f3dc4a3f51185ee3f998dfa20cbc8692d16a8a83f363f1d1b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1096,7 +1173,8 @@
        "bytes": 104832,
        "sha256": "b77f295c62f8687a18a4a14783add3a952248a4182d13573a3e6a8e5419e7019",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1104,7 +1182,8 @@
        "bytes": 2386,
        "sha256": "6d09397045051f5335881e5de58d4d8d0e67571c84ff87b625bdac7c58080eb6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1225,7 +1304,8 @@
        "bytes": 4417177,
        "sha256": "258fe03a6f3b435c58b6b92d834a156452268f0c6de6cabf2909aed140ea417a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1233,7 +1313,8 @@
        "bytes": 55523249,
        "sha256": "f7e9e10b015c3ffd22167e71f40722f39336584d0433acd4a41dc68c31e73ec3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1241,7 +1322,8 @@
        "bytes": 3774,
        "sha256": "2813590c142d5a3a4602ecb7f83cc01a4c971f8ac5cbdb5d68686a95df8522b4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1256,7 +1338,8 @@
        "bytes": 4417180,
        "sha256": "0e078dc45e5897d38d77191f01ea36866bc97fc443238e4c64022feed0ed8945",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1264,7 +1347,8 @@
        "bytes": 54803605,
        "sha256": "824a00358794e02b85fa0dfa56904e4e152404516f9091ddb51ac712a9e2a523",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1272,7 +1356,8 @@
        "bytes": 3762,
        "sha256": "cf8d97c8defa3e410fe4ec6284b4a89fa428bc93e6096ff7c0383eedd67da028",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1287,7 +1372,8 @@
        "bytes": 25813822,
        "sha256": "06e4fc3e870e565b4c97db5f4d38ae97cba3c9fc5b15ba81264fda86a42420ea",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1295,7 +1381,8 @@
        "bytes": 6962357,
        "sha256": "44e5dec550100dbd5356033a128e2698488e43bb8cb99cef90be040f97590210",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1303,7 +1390,8 @@
        "bytes": 183635,
        "sha256": "b035b3b2198b7ab304c5ebbf8c8eecda951b263563b295e02116516fa7ade718",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1311,7 +1399,8 @@
        "bytes": 14948404,
        "sha256": "c5c8053f54ab758531eb1be05d0c7da7a7926da9e405bff98550c39c76cf3519",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1319,7 +1408,8 @@
        "bytes": 7708440,
        "sha256": "e2364f9703a864a9a9c2e80e3550d43ccd93c33aed1f48d0b9e1b2b0af5785e2",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1327,7 +1417,8 @@
        "bytes": 19243049,
        "sha256": "8b1d205a7d5a27ee2605afb8fc0e2d8cbf334ee702b55f48915838b02ec4935c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1335,7 +1426,8 @@
        "bytes": 3656,
        "sha256": "0d9bd3efff6636ea8414cb4fad34b37fb34443df4ad873ff552d68bfafc69172",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1363,7 +1455,8 @@
        "bytes": 1848653,
        "sha256": "cd108ec89541404736dc13ae0b4875a008762f72790f82b40883e3f22019beee",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1371,7 +1464,8 @@
        "bytes": 3598,
        "sha256": "6f0a93a2f0cb2aa2c8b0ff8c6fabe31ddba9195623c3f24c18c7ddb88ee8a1e9",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1386,7 +1480,8 @@
        "bytes": 1832757,
        "sha256": "435146d4c6df73e5f3b7f4eaa40917cd2697689a40e0d5a3122fd24ac859d076",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1394,7 +1489,8 @@
        "bytes": 3615,
        "sha256": "1eba9139bb0861bf92b9008186d9b0af234c5f23dfc90359daa96d9d0581d1da",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1409,7 +1505,8 @@
        "bytes": 1727646,
        "sha256": "825eae34c778cb84412e00877da8b1995a5bb062828a77ecee365d8cf094bee6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1417,7 +1514,8 @@
        "bytes": 2874,
        "sha256": "fc7115c7a12d94f29db152ea7781ae72ebba44d463bf21388f734bc20d8f9ab6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1432,7 +1530,8 @@
        "bytes": 1533441,
        "sha256": "0aea2e25ff18d0fa193b62a49ce923bcd5dcc87732d81b38350f0011b166718a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1440,7 +1539,8 @@
        "bytes": 2355,
        "sha256": "7c31d09feac33a85249c3c186efe1be507cebb3a3ba5187cd29a2556bf30c41c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1468,7 +1568,8 @@
        "bytes": 1623,
        "sha256": "3a631b4c790e6c477b39a9d4dd97e07bf702bc9b869c800782c4f0c0fbfd57be",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1476,7 +1577,8 @@
        "bytes": 5548113,
        "sha256": "a8c3f82c7ccf32b52c97f7d0325689767974c3db8bd9481c3c8d6e013797f659",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1484,7 +1586,8 @@
        "bytes": 3417,
        "sha256": "7be61031239b06fd0b702aa60889075ef79c0e23fa8337c3eabd63dcecfd31e9",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1499,7 +1602,8 @@
        "bytes": 1623,
        "sha256": "692d9631989bbe4c11d04f4bdf645dd91e11b489d9dcad37c5204e70e0214add",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1507,7 +1611,8 @@
        "bytes": 5533393,
        "sha256": "c4c2c21ae0a2664267b66b9cf06b863e5202daa16f5175747fbf6accc23faa8b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1515,7 +1620,8 @@
        "bytes": 3428,
        "sha256": "c10402099789fcaefad2282db1c8a0a572c3da89ce77512753f7cac35d24ae48",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1530,7 +1636,8 @@
        "bytes": 1257277,
        "sha256": "31fc38e2552f719c8cd5bf65d3336bf722deb1311ef505c3ea304b6ba9581df3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1538,7 +1645,8 @@
        "bytes": 2702,
        "sha256": "482da2b16da458dd48a72486915b4f2369063c69d93d472ce8e344ab791ea5b0",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1553,7 +1661,8 @@
        "bytes": 445278,
        "sha256": "01973c29750d5dcb8b9557d75b861639d82d25246140c0c5f696b85b07c3dbe3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1561,7 +1670,8 @@
        "bytes": 2669,
        "sha256": "5cb8e6cbfc001cd0080d4b7a301c266685b129d6b23be3ad4b852313db4d0d7a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1576,7 +1686,8 @@
        "bytes": 1347325,
        "sha256": "a5d06cb5f3c5aee2216f7cae92060a194d1598730ecd7f822f50f01ab4781deb",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1584,7 +1695,8 @@
        "bytes": 2680,
        "sha256": "84507babe8ac857e0a409c05386c3b5055ece3bc10646a1d566ca0862159f479",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1612,7 +1724,8 @@
        "bytes": 2981,
        "sha256": "ae7d84aeba44e09a0c937676129e554b12879c75f1dc070bd83189d8ce71667a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1620,7 +1733,8 @@
        "bytes": 2622,
        "sha256": "e4aa3267723329d01ca914395eb6210f88c37597545a98a925f2bff886222bb0",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1635,7 +1749,8 @@
        "bytes": 2937,
        "sha256": "33fe2d67b4c621c75a7386429c3acd1b15435b2e41b3dfdf9dd2ba74a938192d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1643,7 +1758,8 @@
        "bytes": 2428,
        "sha256": "c56c9b545f1b11604e3f289bfaabe9d0c05ed2eb9fe15bace10c0ac0066b1015",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1671,7 +1787,8 @@
        "bytes": 155920,
        "sha256": "b059aeb643db2567c8f9988cc4df0080d62494006fc55ede2a93fc2b4ab01ad2",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1679,7 +1796,8 @@
        "bytes": 1819,
        "sha256": "f16ae2b70da4b55e8abaed6a37b5753d98ba50fb2b7ebb757f957b76e85ea6e6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1694,7 +1812,8 @@
        "bytes": 142001,
        "sha256": "c4fdf74620e2023a938bbab11103b1af87c5cef0daf5f8ae40b0c74d1ab18004",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1702,7 +1821,8 @@
        "bytes": 1961,
        "sha256": "c23e3fe4daf9e1c71483d3301b3f4c1cd93d3baeb33f69aba87eea38c6b53954",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1799,7 +1919,8 @@
        "bytes": 270321,
        "sha256": "b1b5783f1669b50cadf1fb46e7492ba9644d5ecc20ba5578c4a30c2473c246e9",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1807,7 +1928,8 @@
        "bytes": 3258,
        "sha256": "e2c54fa8f7aa361e01d81d67e73f7a62c53bf42b69114d34bf17702640819fd2",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1822,7 +1944,8 @@
        "bytes": 68032,
        "sha256": "c41abb0ec2f45696f990ae09318d4b8f12d09b327e5fe1963407c172f3ec5ad7",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1830,7 +1953,8 @@
        "bytes": 30333,
        "sha256": "0eea649ea56a43abcd44aaa39999e9fc4b1949ed2bcab26fdb6084711d70eb69",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1838,7 +1962,8 @@
        "bytes": 78222,
        "sha256": "502517c89ff6e122c7a5cc44614ff9b9cbbde352ad860f24b4e83ba27041c798",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1846,7 +1971,8 @@
        "bytes": 390,
        "sha256": "61e0ab29fb2f6c76e5016a81cd1a4e4959152c9e746fb1591f1c60629773d12d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1854,7 +1980,8 @@
        "bytes": 6226,
        "sha256": "ff5bca2dbbabaccfa0cb3f8ead851ed497973b82e680b96cb8582890d2a74f19",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1862,7 +1989,8 @@
        "bytes": 121351,
        "sha256": "129bc5e805971128c7b123d113da5934295ad15e0b185e0c37bcf412e1f7f810",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1870,7 +1998,8 @@
        "bytes": 676542,
        "sha256": "e6352d602c21aabf682932734f8c292b91b73cff02e32c3ac3c731571ef26621",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1878,7 +2007,8 @@
        "bytes": 2843,
        "sha256": "617ad6b94209335728d1eb4c3aab91add0ddbaadf6267d7ccf8288c82147f1d3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1892,7 +2022,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -1967,7 +2098,8 @@
        "bytes": 90144,
        "sha256": "fc223c4e8b6897d3ebfc3d6d4e2fee4496a65b956cbbe490f1b48759a8d6c593",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1975,7 +2107,8 @@
        "bytes": 1592035,
        "sha256": "e21e9c5e334d55f105fe6f372d022230793242e5ed79d7a1a3dbfba610c695b5",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -1983,7 +2116,8 @@
        "bytes": 3114,
        "sha256": "dfc94fb72b89f61a0810c72b1977221de7796822fc77d474208e5ed16e053dfc",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -1998,7 +2132,8 @@
        "bytes": 87904,
        "sha256": "96ca6325f185b2ce795a08f814b6248f6a50a9bcfaca47ad5c3bea4554315bcd",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2006,7 +2141,8 @@
        "bytes": 1657845,
        "sha256": "78c12f6670eefacc21cdd73484276b99b2defbd57c23923f26c1f69011705f99",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2014,7 +2150,8 @@
        "bytes": 3089,
        "sha256": "d0243b2f9ed3cb5b65277ea23a272b5a74fd09f3ed8ba5c68c69eb30704561b6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2029,7 +2166,8 @@
        "bytes": 52476,
        "sha256": "1cb51b58b6d958dec2e7956c19d556626881266c0181f761db7964a24360b046",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2037,7 +2175,8 @@
        "bytes": 1324246,
        "sha256": "f4cd218c7c5b4f8c6524ef16644799d4c4b0074506f63182f9c5f992767d89b7",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2045,7 +2184,8 @@
        "bytes": 3571,
        "sha256": "defcb737c68d8dddecfce9ef4db848fe8ae3e01c8215cdb28b3076c5ed35e4a2",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2062,7 +2202,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -2137,7 +2278,8 @@
        "bytes": 1105497,
        "sha256": "948928754a64558a8b54a648dbf3eb26a50c79bdcd9eacfc4fa3ec163db4b79f",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2145,7 +2287,8 @@
        "bytes": 20114835,
        "sha256": "29029a47c2c99a2f383f1106d014d2254f7db0e119b1802ce6c347b1dfe4e4a9",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2153,7 +2296,8 @@
        "bytes": 4617,
        "sha256": "80f68cf9d30a2b9ca83e830734abc97c652be4ae0749ac20b112bb387a0651a3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2168,7 +2312,8 @@
        "bytes": 1105497,
        "sha256": "44d10d20339bd826ae7b8955d24d82b28455e3973df4adf3ac33e4f1e6e2fbd7",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2176,7 +2321,8 @@
        "bytes": 18968733,
        "sha256": "4bc54107d96609c956b457bbd5a0998ee32cc28ce383713e4e184d59f7db0de1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2184,7 +2330,8 @@
        "bytes": 4593,
        "sha256": "a8c4d53ae4d3ba8869e30832e7019e3f2531cd0aeaeac3bdc95824b7886a5155",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2199,7 +2346,8 @@
        "bytes": 1108247,
        "sha256": "9ccc5150d3890bdf4526780eafb62553d43ccc1a9729b9f8f874b6de64580cc5",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2207,7 +2355,8 @@
        "bytes": 19032050,
        "sha256": "92c5ba1df648c7f52267afc32287ad8b6a2f5f70d73b5adb8f3a51ccc850b514",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2215,7 +2364,8 @@
        "bytes": 4624,
        "sha256": "3d26570376bf138b351a2e925f16e795063484608b28f98c19f36067ba88f896",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2230,7 +2380,8 @@
        "bytes": 594947,
        "sha256": "192c67a6609be89af0cb233b5c33ba5c877d00603886b347498ec74a4e37361c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2238,7 +2389,8 @@
        "bytes": 11973998,
        "sha256": "553d87cf4518115fc5114a9f74eb2f73fafc0128187d0c667fa53f2702db2be9",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2246,7 +2398,8 @@
        "bytes": 4377,
        "sha256": "40ef08ef5583e7efcc057adcb958f9a46ddb74e639805bd54d49048c39f00cf8",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2276,7 +2429,8 @@
        "bytes": 288346,
        "sha256": "ab4565b96130b30f1a73ec7ce18f1d2a0ba63e51d9e0d24577147a20bf5ea55c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2284,7 +2438,8 @@
        "bytes": 339726,
        "sha256": "a0e44d4858926dede65493f4b4da23df8137d4fca6ac03a382920323ffc3672e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2292,7 +2447,8 @@
        "bytes": 35454,
        "sha256": "c47cba2d316625202e97e2328266e0e1d6289af70ae1303292da2a9c83c1dcb2",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2300,7 +2456,8 @@
        "bytes": 2407331,
        "sha256": "1399b7c2b1695b151917f398f63e78fa7207e475d0ef256bc8173112597046e3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2308,7 +2465,8 @@
        "bytes": 1907589,
        "sha256": "3f41408595864abfd4b1d01baebc3f08fb61799f4ba73642a4140bcd9e6f8fcd",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2316,7 +2474,8 @@
        "bytes": 213523,
        "sha256": "b13b59fa8113da1d0f6105f34efebba0a9b5e7c8fa7981e98c29c2c24b2ca6f5",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2324,7 +2483,8 @@
        "bytes": 35142,
        "sha256": "4c5f08614b7689d04b0aae34e1828d69c5c1a3b62f724943bf29e2729e7459bf",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2332,7 +2492,8 @@
        "bytes": 5731,
        "sha256": "58dc19daf6495f84e78110c0c3472692736f4b2ff911caa4b3b82eba2c73b1d9",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2340,7 +2501,8 @@
        "bytes": 3500,
        "sha256": "6fd5953284304a18304fbdf8b589976ddb7a221e75aa73066d83d404848d4ce4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2356,7 +2518,8 @@
    ],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -2369,7 +2532,8 @@
        "bytes": 177847,
        "sha256": "bb81e6c05aab03e7fdff23e745becc6495d070562724d1e2231576272ab06a11",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2377,7 +2541,8 @@
        "bytes": 2476,
        "sha256": "beaf67e06e3d4df3ef53b5c48fce496a302bad5f99f0d6b3476a08025cf0e2fd",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2405,7 +2570,8 @@
        "bytes": 1257,
        "sha256": "1d96ec95b4954865b0c2a912e5db1fc9ce352328b6eb4b07a9ef7c6afcd7f0f7",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2413,7 +2579,8 @@
        "bytes": 5941,
        "sha256": "d2b6283f9ea5e15d426aeaa2ecbb983d4afd3389ca9d43762c471457e92c7cbc",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2421,7 +2588,8 @@
        "bytes": 13093,
        "sha256": "2bc6a01ce4bb316b4efd715533899be52bfdd273b78619f8499268b79f179440",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2429,7 +2597,8 @@
        "bytes": 871677,
        "sha256": "03c3c988a5abf8cd72c3fa9f963345cfa3798f77f8c5ce3482e900a874d26b2a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2437,7 +2606,8 @@
        "bytes": 4882,
        "sha256": "74f8377c55cc067db9d56f1f97d29a4c89afc38b518026ce05783a1527bef91d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2452,7 +2622,8 @@
        "bytes": 19519,
        "sha256": "c167c1ef7719d90963c0b5d2ffb01cb4c62ce9c7f95670e38e2a46d2fa7dff85",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2460,7 +2631,8 @@
        "bytes": 2824,
        "sha256": "79a450e29adb2cfc747f9ba5b8bde98901f657c05c74af7f3af15ce3d3b538b1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2468,7 +2640,8 @@
        "bytes": 3782,
        "sha256": "4b319e068a9210bd774decd580424efaa68bd242783b5d0c68054f0b78d99b6a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2483,7 +2656,8 @@
        "bytes": 34911,
        "sha256": "b024ce78236af00ba1480dd63eff33a5f42e0c22c8c0251b0e760fb7e7d7049b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2491,7 +2665,8 @@
        "bytes": 3632,
        "sha256": "0ec0377622bb92aae1b0935f6aba30b0c4e40e6d722d159f170cddf9caf34798",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2563,7 +2738,8 @@
        "bytes": 258738,
        "sha256": "e36abbab400c9a32d21e705fa625289ef110358ef0fec6a4bd472a94fa2ac489",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2571,7 +2747,8 @@
        "bytes": 2494,
        "sha256": "5dfcf77c5659fd7df55f310cbc37169056defb5e590d97f2ed7a1b40f6ebe828",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2586,7 +2763,8 @@
        "bytes": 156824,
        "sha256": "2d912a077e7c53ff363d16f4b37882714373205efcc13abdb2f428ea400ce445",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2594,7 +2772,8 @@
        "bytes": 2021,
        "sha256": "0538e089be13e47de5efa33ef84cb67e4d2c213971f7cd9352b03b616c48b288",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2622,7 +2801,8 @@
        "bytes": 4656,
        "sha256": "3e0d15737004352dd8aa63d3a82ec40b4ff4de2de329734ffa10adc94210919e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2630,7 +2810,8 @@
        "bytes": 2251,
        "sha256": "c3208b415d84d75894e92c82ababf9aafc1a66ce0a5ca0feb80b561750d7451c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2658,7 +2839,8 @@
        "bytes": 1903,
        "sha256": "c9935e962444296c896ee094226ff4641532c8fc72d0c54bb8e9da7e797cc466",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2666,7 +2848,8 @@
        "bytes": 35667,
        "sha256": "06363cc99920fb6eb2aed740b209a5514ab80867ec053774499c09bc91839bad",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2674,7 +2857,8 @@
        "bytes": 2253,
        "sha256": "07fcaa62a5d2f079715c783a56ef974a5fc5f115214371cf923291e884e224dd",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2702,7 +2886,8 @@
        "bytes": 12926,
        "sha256": "938de30400eef55d65f129553a8c1e0156ac57aa2e1b81fb373f883bc464c932",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2710,7 +2895,8 @@
        "bytes": 2618,
        "sha256": "836432fa2802332d43513b249c97b18f93b1421a2b7c976d5b631b191703e4df",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2724,7 +2910,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -2737,7 +2924,8 @@
        "bytes": 415,
        "sha256": "d5c7c890aae44ad056fc896db04d3a36fe969e85f05844e31354d33e17c2da16",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2745,12 +2933,24 @@
        "bytes": 1538,
        "sha256": "d178b7c35eb2e2046f73f1a768132ba7c42908cb336ab27bb7acdcc4b8dc23bc",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
     }
    ]
+  },
+  "judaicalink-terms": {
+   "title": "Labels of the terms used in JudaicaLink",
+   "stable": null,
+   "replaces": [],
+   "replaced_by": [],
+   "withdrawn": null,
+   "catalogues": [
+    "portal"
+   ],
+   "versions": []
   },
   "judaicalink-vocabulary": {
    "title": "JudaicaLink dataset vocabulary",
@@ -2759,7 +2959,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -2772,7 +2973,8 @@
        "bytes": 2102,
        "sha256": "1c8b4613559884c9e28bef6b1c71fb0cc6148cb0f1b988771a4d90763cc5f502",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2780,7 +2982,8 @@
        "bytes": 1621,
        "sha256": "a460236e6c9de6d48af59285267dae848060481f5aa24fbe5219adafe8c4e059",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2795,7 +2998,8 @@
        "bytes": 1866,
        "sha256": "07e6b26a7c26afbca1c6694da50ff8eb37a357b86cd8054f549ea247a6d6ac6c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2803,7 +3007,8 @@
        "bytes": 1623,
        "sha256": "73a56cf69b8e1af59d9167cce55170e5e8e230939b9b49fec1805c40567358f6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2817,7 +3022,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -2892,7 +3098,8 @@
        "bytes": 1240053,
        "sha256": "dfa5133d8fb9175306c6d18efe212806e0a7e47e1298d19486c9213434600d83",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2900,7 +3107,8 @@
        "bytes": 10639997,
        "sha256": "18de75081066102d1066fd9e8a68f4c195a8872fa9e8930843e7ce9c50a6506c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2908,7 +3116,8 @@
        "bytes": 3144,
        "sha256": "2b65b8d24f216372ddf8b1376b304fbff181f8afc231b6a899dd3fa2c4e3d59a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2923,7 +3132,8 @@
        "bytes": 1238030,
        "sha256": "bc6140c8e84704c7cb1c53dd4294803708b7b12ad5bc8cc30276420fc16f8b13",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2931,7 +3141,8 @@
        "bytes": 10663248,
        "sha256": "26c237b2c3e9a133f12696309b613d19b23a4354b41868d62da74d6839a7de51",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2939,7 +3150,8 @@
        "bytes": 3141,
        "sha256": "bceab88693d5ebb3812463c6ff296eddfd45caf257d0f958deb19b20d97f89f6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2954,7 +3166,8 @@
        "bytes": 669590,
        "sha256": "859d9c9dbe96c591c97fda5c3e4b8fb437a06d30906318d99886a363e1ed5483",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2962,7 +3175,8 @@
        "bytes": 9233750,
        "sha256": "8d79b2af56f36706457c18f4d1556d4600af7903b969e6651cc80417d7e806ca",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -2970,7 +3184,8 @@
        "bytes": 3614,
        "sha256": "dc855706ea6da536d5dc0d800d3e9b1af2b34a39cb70ba21a2a8040c3b0d8483",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -2984,7 +3199,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3043,7 +3259,8 @@
        "bytes": 2073530,
        "sha256": "8e261113f2662a71197549fd5fbe4f128e249cc87c19978d7f105c7ede044dcd",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3051,7 +3268,8 @@
        "bytes": 2571,
        "sha256": "5b7281bfe57aaad7a83b090205e19eea51f1688c2cc6da95766abf456a3ee86c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3066,7 +3284,8 @@
        "bytes": 2091351,
        "sha256": "14f33e195a1f52de88122243f06f72a264827e315fca591cd22325bc88adefd4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3074,7 +3293,8 @@
        "bytes": 2707,
        "sha256": "b7c65138723057c8fc6e7abef385a93ad5a1739babaf70fa95d84698f393620d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3088,7 +3308,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3163,7 +3384,8 @@
        "bytes": 53017,
        "sha256": "4eacc8a8763b5427a0466392ce12968ed534bef48370497ddf90f3fbc3b10c45",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3171,7 +3393,8 @@
        "bytes": 11000,
        "sha256": "61b64b5c2ba49da42472374bf47e2ec5a7734613f55c72d111a092165321218a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3179,7 +3402,8 @@
        "bytes": 2648,
        "sha256": "b302ad0e6d26a711d9998465f3f37546982c7a6fc17b832e13077e0d7595806b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3193,7 +3417,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3252,7 +3477,8 @@
        "bytes": 141102,
        "sha256": "216a7b8e9d4c7fab44dae324e8eeb8925f6441a9fd50f3806f4b693067e15481",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3260,7 +3486,8 @@
        "bytes": 2532,
        "sha256": "f736cc218ec0e54e3d21664d12a8226bda10246e6aee4eab09316f1a1bb1365e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3275,7 +3502,8 @@
        "bytes": 136596,
        "sha256": "96eb2fceab9c2fc9242c4a3c9fe302328df111cc97820a615a9c264eec665d5b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3283,7 +3511,8 @@
        "bytes": 2644,
        "sha256": "5880390ce1d36ca9b1f93262e56aab2cebb5dcc0826ef9e86fddd98b5906566c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3297,7 +3526,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3356,7 +3586,8 @@
        "bytes": 1379136,
        "sha256": "a3aa80bc45cd6748a9ad0ce739c455a0557b076e24a2437d1329d44b1b477ace",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3364,7 +3595,8 @@
        "bytes": 2679,
        "sha256": "d0e83150d5ea5ebaa9f24866cf495e45c981943f1c4bb9cadc6e1d89aca42030",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3379,7 +3611,8 @@
        "bytes": 1384243,
        "sha256": "536817e13cea4f8cf1eb8602f836aaf0cead2ecbdf8c35dccfe5009bf7c0e09f",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3387,7 +3620,8 @@
        "bytes": 2787,
        "sha256": "87689aa2980ff9834b95ea890a040c6374450eb159f740ca8a1ee1de7bfb1bdb",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3401,7 +3635,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3460,7 +3695,8 @@
        "bytes": 3239431,
        "sha256": "72bb6b9400946258d27613c3a7cae4a9e26f4cc1cd2697be02d6686ee5d137cb",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3468,7 +3704,8 @@
        "bytes": 2595,
        "sha256": "3c5d0fac1a452cb9d50660e1d30378e0fa646749c8d4c7c93ed73a1da5f8ffc1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3483,7 +3720,8 @@
        "bytes": 3244011,
        "sha256": "ebab6bce12c790df7b28f4da8f5b5ea91632526fe8c62c589453e8d1655d1947",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3491,7 +3729,8 @@
        "bytes": 2712,
        "sha256": "6358ed13fa573ded2c66284cabd818ef8299acfb7f9f073e3eab91b0e756db31",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3505,7 +3744,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3518,7 +3758,8 @@
        "bytes": 4821113,
        "sha256": "5e0554fe573efd5006f1c9e154d49b01b25d7fb62f7dab5f24b069407a8f5888",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3526,7 +3767,8 @@
        "bytes": 2489,
        "sha256": "a08ba615d45c304417258d5a2b6aa56e8462bb1d60328a036feea627acc7fc53",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3540,7 +3782,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3599,7 +3842,8 @@
        "bytes": 4966363,
        "sha256": "54ed2c4b423b58a67bf5cf6926eab52697e8d6c44a550d9542a66ef542fa1b5d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3607,7 +3851,8 @@
        "bytes": 2741,
        "sha256": "892465b1063bf3909f4d346d4da7e7b480aebb2715c10e7be79dd852928d8947",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3622,7 +3867,8 @@
        "bytes": 4971636,
        "sha256": "b3177010d107092a8b091d04ec70b2066834bbcf2d101d46353d0a4734fccd9c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3630,7 +3876,8 @@
        "bytes": 2843,
        "sha256": "06533ddb7ad2b2a33b9751cd36ad679f94aa33082ad95dceaf2d9556639bb30b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3646,7 +3893,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3705,7 +3953,8 @@
        "bytes": 2208999,
        "sha256": "4a91d644da2404e50ff7c68cc0b4364102f918b2886db5f65626a56dc65f9cd0",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3713,7 +3962,8 @@
        "bytes": 2790,
        "sha256": "79d0ed0db8705b55df9077482ecc71c8365019c11e659bd58c79b350f7f1e213",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3728,7 +3978,8 @@
        "bytes": 2226494,
        "sha256": "5c52dd8ea2345afe5cc20f32ff13db8722c13611fdae7d8bca2e119d77d85a32",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3736,7 +3987,8 @@
        "bytes": 2894,
        "sha256": "51dd4390828ab44d26c8aa5229a01e145a959f93e3498b849ec89cc2c273583b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3752,7 +4004,8 @@
    ],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3765,7 +4018,8 @@
        "bytes": 20313,
        "sha256": "0bc5a37278a875ecc95d36800ebe5b79dcc92ca9b8332fabebc18c0a36cf5c7d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3773,7 +4027,8 @@
        "bytes": 2235,
        "sha256": "3428b0abe7c5335dcd7f61d05cdcaff4d153dd79d15723cfe2ece4104c802d25",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3803,7 +4058,8 @@
        "bytes": 4145903,
        "sha256": "4483d52aeabd8e2c52a58442db4cfbf6458f0579831653379dd31a7553b0b599",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3811,7 +4067,8 @@
        "bytes": 1871,
        "sha256": "59f33189c71078409f542217623b5db26197eb1cb4d7449cc4d223664e808387",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3827,7 +4084,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -3840,7 +4098,8 @@
        "bytes": 10690626,
        "sha256": "bd276fe6239583d8e2e6f44108add9dacb282cf4ad24ab3e8e871b5ffed5f93e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3848,7 +4107,8 @@
        "bytes": 2624,
        "sha256": "787f29c025a291f020ee0fe70c46ddea2d9f1a6e06c69093fad9541c45b3361b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3876,7 +4136,8 @@
        "bytes": 361897,
        "sha256": "215ea3c4060b9aed6b472b63c0a9d5d9b6d78180480e5d7abb58821418a63e37",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3884,7 +4145,8 @@
        "bytes": 2508,
        "sha256": "226d7ea8ad5e052062d4cefec28ab02070619ea60e3a12fe1370e8acf9f1c09e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3899,7 +4161,8 @@
        "bytes": 371256,
        "sha256": "08f2b63608d13f203b4a1c81f97227849585923049e0f1be7b1d9d62408ab466",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3907,7 +4170,8 @@
        "bytes": 2240,
        "sha256": "93e08f6fd6d571925acd7226a719ae883c023fdb369cbde6ed6910cff23a4f37",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -3981,7 +4245,8 @@
        "bytes": 87268,
        "sha256": "ff4350dc706d166346a99a055d7dca939562445abc31adf26fc6f78c502954ad",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -3989,7 +4254,8 @@
        "bytes": 2454,
        "sha256": "e659594fb45b8ea68b00518d90ad8b3aae176e3aef03d5e589ec65bb4a8290bb",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4040,7 +4306,8 @@
        "bytes": 8965,
        "sha256": "0b83e3fe9565fbc94e63ce127c314a1a54ef1485649c28c17de4575371ba75b6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4048,7 +4315,8 @@
        "bytes": 1687,
        "sha256": "2030e77ceb021e3f84354e63e4099c72fce17d5c7290cc8c909a2740cc5831fa",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4063,7 +4331,8 @@
        "bytes": 2802,
        "sha256": "272c3c59db7b705a452793f8c152e7e739e79d17383f56a1fdb68af9315af09a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4071,7 +4340,8 @@
        "bytes": 1773,
        "sha256": "0437663d9492631b7293f16808cbf473a8417e4f9bddfa967f7116298c1fe4a2",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4085,7 +4355,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -4144,7 +4415,8 @@
        "bytes": 19695,
        "sha256": "9892e67e77e923f1ecf9a1bb6ebbe4057828d3f4e414df28b36c4228a3ce0747",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4152,7 +4424,8 @@
        "bytes": 2772,
        "sha256": "853c8c2e69d81b43592e2a512eb129e82848ffd22fc0e2c059507e786c49d1a9",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4166,7 +4439,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -4225,7 +4499,8 @@
        "bytes": 51080,
        "sha256": "fe59603fca41f2a9f8e012d221e8ecd98573fe909424da66ca8ea41e5d4568a0",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4233,7 +4508,8 @@
        "bytes": 2739,
        "sha256": "23baef9e9c90b1fc830d289f2c8955cdf346f9aa8f0f718f080449cfbff3bcea",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4248,7 +4524,8 @@
        "bytes": 16207,
        "sha256": "dceebb5945367771d4a535051f1916c9fc29bb0e4e0522d634cedbafbfa5e642",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4256,7 +4533,8 @@
        "bytes": 2609,
        "sha256": "ec7211395ae0b34d34f13316a3a5e4bc27165f0981b73d2fc282e146016f556a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4272,7 +4550,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -4402,7 +4681,8 @@
        "bytes": 1267235,
        "sha256": "5733c1c9a71acd00d20664059acb2b30c3b9443ae97131ae77b523c586cf8bd6",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4410,7 +4690,8 @@
        "bytes": 143562,
        "sha256": "15c49b9def03590c9431be3a61abd5e079d91d956c13c2c09e4554e027a2fa7a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4418,7 +4699,8 @@
        "bytes": 234987,
        "sha256": "d6c57ed715e8bffcd4d24e4b0c1e69721cf61852c7a11e83164bb4fdeac00654",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4426,7 +4708,8 @@
        "bytes": 3480,
        "sha256": "ad082f0c8618ff3266bd4faa9e5461d8d50c28255d5c8d60273208a43cfe963a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4485,7 +4768,8 @@
        "bytes": 7829862,
        "sha256": "2ded560739a06d39eee86c0506aa093d961a144491a246efc09755f1d49b3d6e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4493,7 +4777,8 @@
        "bytes": 6832950,
        "sha256": "1ac2da8a90f3abc79b02708fb289a71ee154daccdaef388e8455961409a311b7",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4501,7 +4786,8 @@
        "bytes": 2109,
        "sha256": "e9e271eca6db80c67f7bbbccd66815f0ce2288682a37808d05cee3782be14c5d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4516,7 +4802,8 @@
        "bytes": 7829862,
        "sha256": "2ded560739a06d39eee86c0506aa093d961a144491a246efc09755f1d49b3d6e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4524,7 +4811,8 @@
        "bytes": 6829500,
        "sha256": "3e68c0aa3f47c0d7f8e7fe29f085c8f70118c54c2cba2b288a6fb32fd48b5c11",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4532,7 +4820,8 @@
        "bytes": 2119,
        "sha256": "b65ff3de4afeda33dfabd2b16291a6eaa000c1d14406a316de2a4a6adfb6c4c7",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4547,7 +4836,8 @@
        "bytes": 6783508,
        "sha256": "66b4fed0d221d93c85ee58934365310bc8fd230a4b15729362d3be2f7e8f7c82",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4555,7 +4845,8 @@
        "bytes": 7829862,
        "sha256": "2ded560739a06d39eee86c0506aa093d961a144491a246efc09755f1d49b3d6e",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4563,7 +4854,8 @@
        "bytes": 2322,
        "sha256": "046c6c377b3ea3ca25a7119fb0475ba64515ce2102b97237a2e5b23f286b2e1c",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4728,7 +5020,8 @@
        "bytes": 14104749,
        "sha256": "7f0cb7250ec9e4990d1ec7c7ac776bc978188b136e25ba36a8300fdb7b6669c5",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4736,7 +5029,8 @@
        "bytes": 1534116,
        "sha256": "e3e70a8bbe6c1a572122cba5eb34a9402d90e829ba281d288a74845daab06465",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4744,7 +5038,8 @@
        "bytes": 13384228,
        "sha256": "6387e7a974fbfd095707de0374e2aa2616e405020233569beb0a2c4649b7f042",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4752,7 +5047,8 @@
        "bytes": 1531668,
        "sha256": "01d0e12173a9d03759da2c016ec887e3f88f48d9766140acdfd1f9edd847aa93",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4760,7 +5056,8 @@
        "bytes": 2008,
        "sha256": "2ac7fcb7246b9422aff368191f296487b5869306ff5e72c60b56d146e9ba047b",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4775,7 +5072,8 @@
        "bytes": 17238866,
        "sha256": "856b871da06ebc338095f945ac79e9011db52475db6ae541fc4deb8adf7ba5ec",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4783,7 +5081,8 @@
        "bytes": 1531668,
        "sha256": "01d0e12173a9d03759da2c016ec887e3f88f48d9766140acdfd1f9edd847aa93",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4791,7 +5090,8 @@
        "bytes": 17807166,
        "sha256": "f507eb37509345598ee09089256c459ab89ad3899196ffd1aff2320a09c95a55",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4799,7 +5099,8 @@
        "bytes": 1534116,
        "sha256": "e3e70a8bbe6c1a572122cba5eb34a9402d90e829ba281d288a74845daab06465",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4807,7 +5108,8 @@
        "bytes": 2240,
        "sha256": "81c1ec8e7ea62a7fb2d83a8a53f79efe08b64d8f1c30a337a681f0e9ae6032e1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4835,7 +5137,8 @@
        "bytes": 12555,
        "sha256": "c16c4f706682012415cc6234024018e525d071197dc3198d9dc0f2b24ec93484",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4843,7 +5146,8 @@
        "bytes": 1853,
        "sha256": "6dc9e90480f8e36fadaf461e717d4501b1ac4bf1526e7019b79c3efdf7196284",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4858,7 +5162,8 @@
        "bytes": 12497,
        "sha256": "89890dd8b42bb09afd30809e8b8f963abf0e07a5ba402ecdf13e36fb295297d8",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4866,7 +5171,8 @@
        "bytes": 2037,
        "sha256": "d44420b65505dc6fc38c504c27edbfd6cc831601137073dc365c03818e9b42d3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4880,7 +5186,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -4893,7 +5200,8 @@
        "bytes": 9314,
        "sha256": "f00d52fdf756ab50694750a31d960ee0c5aace0a42e889169a4182d5efe63266",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4901,7 +5209,8 @@
        "bytes": 13665,
        "sha256": "40add27011df4c3ae69f71a0d538e560dacb1cf2ac3613a5fcef8510f4e59a26",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4909,7 +5218,8 @@
        "bytes": 2595,
        "sha256": "42f9fdef4c9aeb522ba77439ff5abeb61b2234cc6ffe0e170e8f2fe00b37cc15",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4924,7 +5234,8 @@
        "bytes": 13048,
        "sha256": "d266cff15a2a60f627e97c14c9c33303eb955a6969db777aae71a2d712d4d4ec",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4932,7 +5243,8 @@
        "bytes": 2408,
        "sha256": "724a865c3f2c6aefc9020e4b8eaa533a3342e867206a19d59968e7fe2ee44349",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4960,7 +5272,8 @@
        "bytes": 505187,
        "sha256": "6cc3ae3df6bb6972230cb77c87a269cc9cffd0d63047f62164a77ba3771f0364",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4968,7 +5281,8 @@
        "bytes": 408010,
        "sha256": "a6ab1fe57f453fe962fdc0066cca216207a55e0f45d35d7ad0eb526b3cce50e2",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -4976,7 +5290,8 @@
        "bytes": 2088,
        "sha256": "ae23aa561cf843b9d47dff8d78ed73f7e87c44d429ed99695a505945708b7c42",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -4985,18 +5300,50 @@
   },
   "viaf": {
    "title": "VIAF: the clusters JudaicaLink uses",
-   "stable": "2026-11-26",
+   "stable": "2026-12-09",
    "replaces": [],
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
+     "version": "2026-12-09",
+     "issued": "2026-12-09",
+     "status": "stable",
+     "files": [
+      {
+       "path": "viaf-selection.tsv.gz",
+       "bytes": 2374584,
+       "sha256": "be40f3ce38af09622622eed3530c2911274cdef57696581356be60975938397a",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "viaf.ttl.gz",
+       "bytes": 26958151,
+       "sha256": "9d724a453a4a33aeafdb0eafdd28d85d6b2250fd678e8e39eb04dc87b1c10cec",
+       "locations": [
+        "archive"
+       ]
+      },
+      {
+       "path": "viaf-meta.ttl.gz",
+       "bytes": 2909,
+       "sha256": "af966fc630f405cb50f9598a7a7356ca8645c342f46f2f589b6344870d204d1f",
+       "locations": [
+        "archive"
+       ]
+      }
+     ]
+    },
+    {
      "version": "2026-11-26",
      "issued": "2026-11-26",
-     "status": "stable",
+     "status": "older",
      "files": [
       {
        "path": "viaf-selection.tsv.gz",
@@ -5065,7 +5412,8 @@
        "bytes": 2346608,
        "sha256": "61db926f3a5d8f3aa56f87fd08e0988e8fcbfc91031dce4f362dbb61d5bf1011",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5073,7 +5421,8 @@
        "bytes": 22731604,
        "sha256": "c33131702b851856b18f4d970c6ade3d091cae8852cef0b11bcbd6a9078f7b88",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5081,7 +5430,8 @@
        "bytes": 2867,
        "sha256": "546f6f474aa708ab56d34da11a77eb9a840f88a4838e17d1eb8b588ef1ab9c74",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -5096,7 +5446,8 @@
        "bytes": 2346416,
        "sha256": "846baaf184f816a2a18aeba05b4124932f8a81c505a2557321d5086db5ceb36a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5104,7 +5455,8 @@
        "bytes": 22825972,
        "sha256": "efa37ab23f4906295dd74d8632808f6c5dae30ba7ce90c8f50a5371343116485",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5112,7 +5464,8 @@
        "bytes": 2843,
        "sha256": "f900c0c28765face6e9bb05aa26825989f233b298a6bd4266ad61db77a0e5fb4",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -5126,7 +5479,8 @@
    "replaced_by": [],
    "withdrawn": null,
    "catalogues": [
-    "web"
+    "web",
+    "portal"
    ],
    "versions": [
     {
@@ -5201,7 +5555,8 @@
        "bytes": 3372888,
        "sha256": "67888a98aafee282496ef4404f6b719bb6e4dc6a71c367820dab1fc887f7d323",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5209,7 +5564,8 @@
        "bytes": 8301951,
        "sha256": "344890bf1892128ade051abaf6199efe28614fde16fbd05bf2ad200705a272dd",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5217,7 +5573,8 @@
        "bytes": 2958,
        "sha256": "5ef8ea178e45176d131447a1338716ac9333cae3f69122088ab0fa231b00ffac",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -5232,7 +5589,8 @@
        "bytes": 3356513,
        "sha256": "bca1ac788f2d2a50330e9cb783645644b2ba597a68dd0ec149e58ae0d5dd2c0a",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5240,7 +5598,8 @@
        "bytes": 8341919,
        "sha256": "82d7500fc193c8ea093ee6a0c3e18cc412b37e2d94539382d4040e56b4ce0943",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5248,7 +5607,8 @@
        "bytes": 2939,
        "sha256": "0c34e8b2649c2f8a8feea4abd50758806e4d77b1db53709e300cc93efb66306d",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
@@ -5276,7 +5636,8 @@
        "bytes": 695155,
        "sha256": "a81c03d366a2eaa103f5864e401e90386dd9cf6e08ba6c181f8c1a5152a1e842",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5284,7 +5645,8 @@
        "bytes": 913257,
        "sha256": "d86ff6504e24f869ae1e286e533b175c289b033ed735107add218f31269be6c1",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       },
       {
@@ -5292,7 +5654,8 @@
        "bytes": 2264,
        "sha256": "0d245244a9182cdc50fadffb1a9398e1b5bcfcd33d90476f8194833231c8e4d3",
        "locations": [
-        "archive"
+        "archive",
+        "data"
        ]
       }
      ]
